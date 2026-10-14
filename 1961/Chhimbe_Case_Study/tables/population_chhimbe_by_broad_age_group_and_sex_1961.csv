@@ -1,0 +1,5 @@
+age_group,males,females,total,sex_ratio_females_per_1000_males,percent_of_males,percent_of_females,percent_of_total
+0-14,459,441,900,961,40.84,41.22,41.02
+15-44,444,475,919,1070,39.5,44.39,41.89
+45 and above,221,154,375,697,19.66,14.39,17.09
+Total,1124,1070,2194,952,100,100,100

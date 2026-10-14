@@ -1,0 +1,6 @@
+file,pdf_pages_in_original_scan,reason_included
+chhimbe_birth_order_and_education_table_pdf_page_38.pdf,38,"Sparse sample table (dots and blanks); cell positions not reliably legible, so not converted to CSV"
+chhimbe_time_lapse_marriage_to_muklawa_table_pdf_page_53.pdf,53,"Sparse sample table; cell positions not reliably legible, so not converted to CSV"
+chhimbe_literacy_diagrams_pdf_pages_35-36.pdf,35-36,Graphical diagrams (pie/bar) with no usable OCR text; the same figures are in the literacy table CSV
+chhimbe_workers_diagrams_pdf_pages_41-42.pdf,41-42,Graphical diagrams with no usable OCR text; the same figures are in the workers CSV
+chhimbe_household_composition_and_family_table_pdf_page_17.pdf,17,"Household-composition sample table in Chapter 4 (Family and inheritance), a chapter not selected; included for reference"

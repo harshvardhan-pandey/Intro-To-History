@@ -1,0 +1,12 @@
+implement,use,cost_rs,duration,note
+Drat,Cutting firewood,2.0,4 years,"read from OCR text, not image-checked"
+Gaan,Weeding maize fields,5.0,10 years,"read from OCR text, not image-checked"
+Hoe,Weeding,3.0,5 years,"read from OCR text, not image-checked"
+Gainti,Digging,8.0,10 years,"read from OCR text, not image-checked"
+Jhabal,Digging stones,8.0,15 years,"read from OCR text, not image-checked"
+Khilni (small hoe),Weeding,2.0,4 years,"read from OCR text, not image-checked"
+Leveller,,6.0,7 years,"read from OCR text, not image-checked"
+Phalli,Paddy cultivation,10.0,8 years,"read from OCR text, not image-checked"
+Plough,Ploughing,6.0,4 years,"read from OCR text, not image-checked"
+Sickle,Harvesting and cutting grass,1.5,3 years,"read from OCR text, not image-checked"
+Yoke,,3.0,5 years,"read from OCR text, not image-checked"

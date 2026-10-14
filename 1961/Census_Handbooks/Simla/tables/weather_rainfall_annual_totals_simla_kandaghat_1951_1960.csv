@@ -1,0 +1,16 @@
+station,year,total_rainfall_inches,total_rainfall_cm,total_rainy_days,ocr_flag
+Simla,1951,64.88,164.7,69,
+Simla,1952,44.84,113.9,81,
+Simla,1953,60.47,153.5,78,
+Simla,1954,71.6,181.8,85,
+Simla,1955,67.6,171.7,95,
+Simla,1956,65.98,167.5,108,
+Simla,1957,61.02,154.9,88,
+Simla,1958,63.31,160.9,85,sum of printed monthly values (63.37) differs from printed total (63.31): an OCR digit error in one month is likely
+Simla,1959,62.83,159.6,103,
+Simla,1960,58.64,148.9,77,
+Kandaghat,1956,65.95,167.5,93,
+Kandaghat,1957,62.41,158.5,72,
+Kandaghat,1958,51.53,130.9,71,
+Kandaghat,1959,44.11,112.0,59,
+Kandaghat,1960,41.32,104.9,49,

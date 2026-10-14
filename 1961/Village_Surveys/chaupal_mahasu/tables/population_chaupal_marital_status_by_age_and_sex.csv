@@ -1,0 +1,9 @@
+sex,age_group,unmarried,married,widowed,divorced,total
+Males,0-14,63,,,,63
+Males,15-34,20,39,1,2,62
+Males,35-59,,39,,2,41
+Males,60 and above,1,5,4,,10
+Females,0-14,53,,,,53
+Females,15-34,1,38,,1,40
+Females,35-59,,26,8,2,36
+Females,60 and above,,2,2,1,5

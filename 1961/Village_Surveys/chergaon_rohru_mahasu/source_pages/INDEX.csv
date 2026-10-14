@@ -1,0 +1,14 @@
+file,pdf_pages_in_original_scan,reason_included
+rainfall_and_area_tables_pdf_pages_17-18.pdf,"17, 18","Source of the rainfall (mixed inches and millimetres), household-size and area CSVs"
+household_goods_rooms_and_furniture_tables_5_to_7_pdf_pages_26-28.pdf,"26, 27, 28","Rooms, furniture and utensil price tables: not converted"
+food_habit_tables_8_to_10_pdf_pages_31-32.pdf,"31, 32","Individual family diets, sugar/tea habits and meals per day: sparse grids, not converted"
+land_classification_and_utilisation_tables_11_12_pdf_pages_39-40.pdf,"39, 40",Table 11 is in the CSVs; the full land-utilisation statement (Table 12) was not converted
+land_possession_table_18_pdf_pages_43-43.pdf,43,Households by size of land holding and caste: not converted
+jinswar_kharif_and_rabi_statements_tables_19_20_pdf_pages_45-46.pdf,"45, 46",Crop-area statements 1952-62: not converted (OCR digits unreliable)
+implements_calendar_prices_nautor_mortgage_tables_21_to_28_pdf_pages_48-55.pdf,"48, 49, 50, 52, 53, 54, 55","Implements, pests, calendar, reciprocal aid, land price, nautor and mortgage tables: not converted"
+craft_price_tables_31_to_33_pdf_pages_58-60.pdf,"58, 59, 60",Jewellery and craft article cost tables: not converted (the craft household table is in the CSVs)
+occupational_mobility_tables_34_to_36_pdf_pages_64-64.pdf,64,Occupational mobility tables: not converted
+income_and_expenditure_tables_39_to_44_pdf_pages_67-71.pdf,"67, 68, 69, 70, 71","Income by occupation and caste, caste-wise expenditure and case studies: not converted (income by caste is in the CSVs)"
+family_structure_table_51_pdf_pages_77-77.pdf,77,Types of families by caste: not converted
+panchayat_and_block_development_tables_52_53_pdf_pages_89-91.pdf,"89, 91",Panchayat function opinions and block development activities: not converted
+page_images_behind_population_education_and_vital_tables_pdf_pages_72-76.pdf,"72, 73, 74, 75, 76","Source of the age-sex, marital status, births, deaths, education, treatment-belief and migration CSVs"

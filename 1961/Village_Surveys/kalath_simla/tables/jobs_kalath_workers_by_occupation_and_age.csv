@@ -1,0 +1,6 @@
+age_group,agriculture_males_main,agriculture_males_subsidiary,agriculture_females_main,agriculture_females_subsidiary,masonry_males_main,masonry_males_subsidiary,masonry_females_main,masonry_females_subsidiary,unskilled_labour_males_main,unskilled_labour_males_subsidiary,unskilled_labour_females_main,unskilled_labour_females_subsidiary,cattle_grazing_males_main,cattle_grazing_males_subsidiary,cattle_grazing_females_main,cattle_grazing_females_subsidiary,service_males_main,service_males_subsidiary,tailoring_males_main,tailoring_males_subsidiary
+0-14,1,,,,,,,,,,,,3,,2,,,,,
+15-34,4,,6,,,3,,,,1,,,,,,,2,,,1
+35-59,3,,4,,,,,,,1,,,,,,,,,,
+60 and over,2,,,,,1,,,2,1,,,,,,,,,,
+Total,10,,10,,,4,,,2,3,,,3,,2,,2,,,1

@@ -1,0 +1,13 @@
+industrial_category,workers_males,workers_females,workers_total,percent_males,percent_females,percent_total
+Total population,1124,1070,2194,,,
+Total workers,627,437,1064,55.78,40.84,48.5
+Cultivators,324,359,683,51.67,82.15,64.19
+Agricultural labourers,2,5,7,0.32,1.14,0.66
+"Mining, quarrying, forestry, livestock, fishing, orchards and allied activities",1,,1,0.16,,0.09
+Household industry,123,41,164,19.62,9.38,15.41
+Manufacturing other than household industry,18,2,20,2.87,0.46,1.88
+Construction,8,,8,1.28,,0.75
+Trade and commerce,9,1,10,1.43,0.23,0.94
+"Transport, storage and communication",4,,4,0.64,,0.38
+Other services,138,29,167,22.01,6.64,15.7
+Scavenging/sweeping (shown as a separate line; not additive: categories above sum to total workers without it),5,,5,0.8,,0.47

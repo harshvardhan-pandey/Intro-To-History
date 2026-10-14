@@ -1,0 +1,12 @@
+caste,sub_caste_gotra,households,males,females,persons
+Rajput,Kashyap,1,4,3,7
+Rajput,Garg,1,1,,1
+Rajput,Kaundal,2,5,7,12
+Ramdasi,Sahote,1,5,7,12
+Ramdasi,Bhatti,1,1,1,2
+Ramdasi,Bains,1,8,5,13
+Brahman,Vashistha,1,2,2,4
+Total Rajput,,4,10,10,20
+Total Ramdasi,,3,14,13,27
+Total Brahman,,1,2,2,4
+Total,,8,26,25,51

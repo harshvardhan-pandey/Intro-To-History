@@ -1,0 +1,18 @@
+# Chapter 6 - Education
+
+> Selected for: lifestyle (schooling, library) and literacy.
+> Source: Census of India 1961, Village Survey of Basal (Solon Tehsil, Mahasu District, Himachal Pradesh), Part VI No. 19, Vol. XX (PDF pages 55-56). Pages are printed in two columns and were read column by column. Text is raw OCR and may contain recognition errors; tables not converted to CSV are kept verbatim in `text` blocks (see source_pages/).
+
+6. Education Table No. XIV shows the education in-different 2.ge-groups. There are 83 persons- 53 males and 30 females who are just lite-rates. They can read and write a letter. 57 persons--47 l11ales and 10 females have completed primary school education. Twelve males and one female have passed their matriculation or higher secondary examina-
+
+*[Table extracted to tables/education_basal_literacy_and_education_by_age_group.csv]*
+
+tion. Two males are Intermediates. This brings the total number of literate persons to 155-114 males and 41 females. Calculat-ed in terms of percentage, it comes to twenty-five per cent. This percentage of literacy apppears to be quite satisfactory as compared to the nineteen per cent literacy for the whole of Mahasu District.
+
+Primary School BasaL A primary School where boys and girls study together -was started in Basal in 1952. There were 62 students-22 girls and 40 boys on roll at the time of investigation in 1965. Class-wise break-up is:
+
+### Class Girls ~oys Total
+
+### Total 22 40 62
+
+There are two more primary schools in the neighbourhood. One is located in Chambaghat, and the' other in Gugaghat. So the children of the nearby villages do not come to the Primary School Basal, and all the stu~ dents studying here are from the village, There are twelve scheduled caste students of, which nine are boys and three are girls. Two lady teachers run the school, one of them , is a trained teacheress. Spinning and knitting) are some of the crafts taught to the children. The games played are kabadi, gulli danda, tug of war and hide ;and seek. In the BasaL Fair, the children give cultural programmes, and take part in games. School building-The School is housed in a government building. It is a three room<;d kacha building with G.!. Sheet roofing. A bIg' verandah is attached to it. One room is used for the office, and in the other two rooms, lilElUCATION fourth and fifth classes are held. The remaining classes are conducted in 'the verandah. There 'is a play-ground attached to the school building. This building was constructed by the villagers in 1953 through Sharamdan. and, was later handed over to the government. The Panchayat is considering to add one more room to this bU,ilding so that all the classes are held in door. Commul\ity library A village library -was opened in 1955. Mostly there are Hindi Books which villagers frequently borrow. Daily newspapers, two Hindi papers "Nav Bharat Times" and "Hindustan" and third a Urdu paper "Urdu Milap" are purchased. Magazines "Hindus-tan Saptahik", "Dharamyugn , "Chanda-mama" and "Balbharati'" are also subscrib~ ed. A community listening set is there in Library- which is played in the morning and evening. The villagers enjoy different programmes. The Library provides other amenities which include certain games like carrum-board, chess, cards, badminton and volley-ball. For conducting dramas, it provides musical instruments like tabla, chimta, harmonium, khartaal. There are curtains and petromax lamps. Library Building-It is housed in a three roomed rented building. One serves as a reading room. There is big table, different magazines and neVV"spapers are placed. Second room is the office of the Libra-pan, where he sits and issues books. Third is a store room. '

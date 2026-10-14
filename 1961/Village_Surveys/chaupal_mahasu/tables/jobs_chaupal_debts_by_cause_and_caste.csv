@@ -1,0 +1,7 @@
+cause_of_debt,brahmin,chamar,tarkhan,rajput,rehar,koli,turi,amount_of_debt_rs,families_in_debt,note
+Ordinary wants,1,2,1,1,1,2,1,2500,9,
+Medical,1,,,1,,,,500,2,
+Housing construction,,3,,,,2,,7300,5,
+Marriage and house construction,,,,,,1,,700,1,caste from the text (a Koli took a Rs. 700 loan)
+Ordinary wants and house construction,,,,1,,,,2000,1,caste from the text (a Rajput family)
+Total,,,,,,,,13000,18,"18 of 80 households in debt, as in the text"

@@ -1,0 +1,8 @@
+file,pdf_pages_in_original_scan,reason_included
+infant_mortality_births_deaths_and_deaths_by_cause_tables_29_30_pdf_page_80.pdf,80,Source of the infant mortality columns (Table 30) and births/deaths (Table 29); page image was also used to verify values
+census_table_b_i_workers_and_non_workers_by_age_pdf_pages_137-138.pdf,137-138,OCR too corrupted/scrambled to parse reliably (left and right halves on separate pages)
+census_tables_b_iii_to_b_v_industry_and_occupation_pdf_pages_139-165.pdf,139-165,OCR too corrupted/scrambled to parse reliably
+census_tables_b_vi_to_b_ix_pdf_pages_166-176.pdf,166-176,OCR too corrupted/scrambled to parse reliably
+census_tables_b_x_to_b_xvii_households_pdf_pages_177-196.pdf,177-196,OCR too corrupted/scrambled to parse reliably
+housing_tables_e_i_to_e_iv_pdf_pages_207-212.pdf,207-212,OCR too corrupted/scrambled to parse reliably
+fairs_and_festivals_table_50_pdf_pages_93-100.pdf,93-100,Only left half parseable; right-hand columns not extracted

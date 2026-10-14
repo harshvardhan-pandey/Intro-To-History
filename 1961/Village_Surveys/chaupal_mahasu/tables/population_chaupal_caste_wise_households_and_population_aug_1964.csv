@@ -1,0 +1,15 @@
+religion,caste,households,males,females,persons
+Hindu,Brahmin,16,28,13,41
+Hindu,Chamar,5,21,22,43
+Hindu,Khatri,7,10,2,12
+Hindu,Koli,6,19,19,38
+Hindu,Lohar,2,5,5,10
+Hindu,Rajput,28,50,32,82
+Hindu,Rehar,2,8,4,12
+Hindu,Sunar,4,18,15,33
+Hindu,Tarkhan,4,7,13,20
+Hindu,Turi,2,5,7,12
+Hindu,Vaish,2,2,0,2
+Islam,Muslim,1,1,0,1
+Sikh,Sikh,1,2,2,4
+,Total,80,176,134,310

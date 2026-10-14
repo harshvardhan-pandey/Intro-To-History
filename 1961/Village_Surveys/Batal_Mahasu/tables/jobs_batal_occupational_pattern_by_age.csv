@@ -1,0 +1,6 @@
+age_group,agriculture_persons,agriculture_males,agriculture_females,shopkeeping_persons,shopkeeping_males,shopkeeping_females,service_persons,service_males,service_females,shoe_making_persons,shoe_making_males,shoe_making_females,vaid_ayurveda_persons,vaid_ayurveda_males,vaid_ayurveda_females,labour_persons,labour_males,labour_females,pottery_persons,pottery_males,pottery_females
+All ages,520,207,313,3,3,,79,78,1,6,6,,2,2,,2,2,,3,3,
+0-14,22,5,17,,,,,,,,,,,,,,,,,,
+15-34,276,103,173,1,1,,44,43,1,5,5,,1,1,,1,1,,,,
+35-59,161,62,99,2,2,,35,35,,1,1,,1,1,,1,1,,2,2,
+60 and over,61,37,24,,,,,,,,,,,,,,,,1,1,

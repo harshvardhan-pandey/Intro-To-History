@@ -1,0 +1,7 @@
+monthly_income_group,total_households,households_in_debt,percent_in_debt_as_printed,note
+Rs. 25 and below,,,,
+Rs. 50 and below,56,15,8.0,"printed percentage 8% does not equal 15/56 (26.8%): source misprint, kept as printed"
+Rs. 51-75,25,5,20.0,
+Rs. 76-100,7,1,14.29,
+Rs. 101 and over,47,11,23.4,
+Total,135,32,24.0,printed 24%; 32/135 = 23.7%

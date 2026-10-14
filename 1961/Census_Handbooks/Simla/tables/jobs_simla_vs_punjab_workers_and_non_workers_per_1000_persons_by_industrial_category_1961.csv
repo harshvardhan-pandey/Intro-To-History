@@ -1,0 +1,13 @@
+industrial_category,simla_persons,simla_males,simla_females,punjab_persons,punjab_males,punjab_females,ocr_flag
+Total population,1000,1000,1000,1000,1000,1000,
+Non-workers,494,347,694,650,471,858,
+Workers,506,653,306,350,529,142,
+As cultivator,230,215,251,197,274,107,
+As agricultural labourer,4,6,1,27,44,6,
+"In mining, quarrying, etc.",8,12,2,3,6,1,
+At household industry,27,27,26,27,39,13,"Punjab females 13 printed as ""}3"" in OCR; value inferred so that worker categories sum to 142"
+In manufacturing,16,28,1,17,31,2,
+In construction,18,31,1,7,12,1,
+In trade and commerce,25,43,1,19,35,0,"Punjab females: printed ""N"" (negligible), stored as 0"
+In transport,21,35,1,7,13,0,"Punjab females: printed ""N"" (negligible), stored as 0"
+In other services,157,256,22,46,75,12,

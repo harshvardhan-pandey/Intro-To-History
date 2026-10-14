@@ -1,0 +1,7 @@
+household_size,households,percent_of_households,persons,males,females
+1 member,39,48.75,39,38,1
+2-3 members,17,21.25,39,23,16
+4-6 members,8,10.0,44,26,18
+7-9 members,9,11.25,70,32,38
+10 members and above,7,8.75,118,57,61
+Total,80,100.0,310,176,134

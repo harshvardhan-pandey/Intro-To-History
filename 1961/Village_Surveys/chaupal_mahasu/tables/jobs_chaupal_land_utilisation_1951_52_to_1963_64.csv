@@ -1,0 +1,14 @@
+year,total_area_acres,forest,barren_unculturable,non_agricultural_use,culturable_waste,permanent_pastures_grazing,misc_trees_crops_groves,current_fallow,other_fallow,net_area_sown,total_cropped_area,area_sown_more_than_once,note
+1951-52,178,,9,8,5,72,,8,,73,85,12,"land-use columns add to 175, not 178 (source inconsistency)"
+1952-53,178,,9,8,8,72,,13,,58,61,13,"land-use columns add to 168; net sown 58 + sown more than once 13 = 71, printed total cropped 61"
+1953-54,178,,9,8,8,70,,15,,68,83,15,
+1954-55,178,,9,8,7,80,,4,,79,92,13,"land-use columns add to 187, not 178 (source inconsistency)"
+1955-56,178,,9,8,8,70,,22,,61,75,14,
+1956-57,178,,9,8,8,70,,25,,58,86,28,
+1957-58,178,,9,8,8,70,,25,,58,95,37,
+1958-59,178,,9,8,8,70,,25,,58,95,37,
+1959-60,178,,9,8,8,70,,12,,71,110,39,
+1960-61,178,,9,8,8,70,,16,,67,91,24,
+1961-62,178,,9,8,4,70,,20,,67,115,48,
+1962-63,178,,9,8,4,70,,11,1,75,111,36,
+1963-64,178,,9,8,4,70,,11,1,75,107,32,

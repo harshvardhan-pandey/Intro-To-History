@@ -1,0 +1,6 @@
+age_group,non_workers_persons,non_workers_males,non_workers_females,students_males,students_females,household_activities_males,household_activities_females,dependents_infants_children_not_in_school_or_disabled_males,dependents_infants_children_not_in_school_or_disabled_females
+All ages,132,69,63,27,6,,8,42,49
+0-14,108,61,47,22,6,,,39,41
+15-34,12,5,7,5,,,6,,1
+35-59,6,,6,,,,2,,4
+60 and over,6,3,3,,,,,3,3

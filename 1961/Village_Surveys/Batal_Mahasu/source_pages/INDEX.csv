@@ -1,0 +1,10 @@
+file,pdf_pages_in_original_scan,reason_included
+rainfall_table_arki_1958_1960_pdf_page_10.pdf,10,Source of the rainfall CSV: units printed C.M. for four 1958 cells; one smudged digit (August 1959)
+village_amenities_table_pdf_pages_12-13.pdf,"12, 13","Village amenities table (communications, institutions, co-operatives, crafts by settlement): sparse text grid, not converted"
+income_and_expenditure_by_caste_tables_pdf_pages_35-37.pdf,"35, 36, 37","Caste-wise income and expenditure tables: long multi-line grids, not converted (indebtedness tables on p. 37 are in the CSVs)"
+jinswar_crop_area_statements_pdf_page_40.pdf,40,Kharif and rabi area statements 1953-62: not converted (OCR digits unreliable)
+land_price_table_pdf_page_41.pdf,41,"Price-of-land table: column sum did not reconcile with the printed total (Rs. 24,472), so not converted (land-holding table on the same page is in the CSVs)"
+craft_price_and_jewellery_tables_pdf_pages_44-45.pdf,"44, 45",Pottery price list and jewellery weight/cost table: not converted
+festival_calendar_table_pdf_page_51.pdf,51,"Calendar of important days: wide text table, not converted (festival descriptions are in chapter 4)"
+panchayat_villages_and_finance_tables_pdf_pages_53-54.pdf,"53, 54","Panchayat villages, income and expenditure tables: not converted (not on your topics)"
+births_deaths_and_panchayat_cases_pdf_page_55.pdf,55,Source of the births and deaths CSV (registered from Batal 1957-63)

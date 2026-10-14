@@ -1,0 +1,17 @@
+measure,category,1881,n_units,note
+"Insane per 10,000 (median of units)",hill,4.5,12,hill / plains = 1.12; Spearman rank correlation with altitude = -0.17 (n=51)
+"Insane per 10,000 (median of units)",foothill,5,7,
+"Insane per 10,000 (median of units)",plains,4,27,
+"Insane per 10,000 (median of units)",frontier,5,5,
+"Blind per 10,000 (median of units)",hill,17,15,hill / plains = 0.3; Spearman rank correlation with altitude = -0.71 (n=55)
+"Blind per 10,000 (median of units)",foothill,48,7,
+"Blind per 10,000 (median of units)",plains,57,28,
+"Blind per 10,000 (median of units)",frontier,30,5,
+"Deaf-mutes per 10,000 (median of units)",hill,25,15,hill / plains = 2.78; Spearman rank correlation with altitude = 0.52 (n=55)
+"Deaf-mutes per 10,000 (median of units)",foothill,13,7,
+"Deaf-mutes per 10,000 (median of units)",plains,9,28,
+"Deaf-mutes per 10,000 (median of units)",frontier,9,5,
+"Lepers per 10,000 (median of units)",hill,17,15,hill / plains = 8.5; Spearman rank correlation with altitude = 0.76 (n=53)
+"Lepers per 10,000 (median of units)",foothill,5,7,
+"Lepers per 10,000 (median of units)",plains,2,27,
+"Lepers per 10,000 (median of units)",frontier,1.5,4,

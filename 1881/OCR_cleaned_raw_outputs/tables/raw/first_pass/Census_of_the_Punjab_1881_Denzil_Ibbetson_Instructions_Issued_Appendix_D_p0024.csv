@@ -1,0 +1,81 @@
+"# Census of the Punjab, 1881, Denzil Ibbetson, Instructions Issued, Appendix D p.24: -INSTRUCTIONS ISSUED, &C. / Preliminary Tabulation. - Towns. / ABSTRACT O F CASTE, CLAN AND GOT ENTERED IN COLUMN 7."
+row_no,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11
+0,,,,,,,,"SRePPNDIX \D.—INSTRUCTIONS ISSUED, &C.",,,,
+1,a,ae a,eS,,,,,,,,,
+2,,,,,,,,Preliminary Tabulation.—Towns.,,,,
+3,,See “yt,_,,,,,——,,,a,
+4,,,,,,,,,"ABSTRACT OF CASTE, CLAN AND GOT ENTERED IN COLUMN 7.",,,
+5,,,,,,,,,"[Note.—The names of Caste, Got, &c., must be written very clearly.)",,,
+6,,.,,,Nombre or rgoria.,,,,,,,Nuupge ov PROPLR.
+7,,Ontos Casts Clan.,Got or family.,l,7,,Ontormay CAstE,Clan.,,Got or family. ean,,en ee
+8,,,,Male.,Female.| Toran.,,,,,"Malc,",,Female.| Toran.
+9,,,———,,,—|—_-,_,,,it,,
+10,,Brahman — «| Sarsit .,Gautam.,2 2,4,,,,',1,H,
+11,,Ditto »| Ditto -;,Bashisht,Tr] ow,I,,,,,,,
+12,,Ditto «| Ditto «|,Bharadwaj .,7 5,,12|°,,,:,,,
+13,,Ditto .| Gaur -|,_ Ditto :,3 4,7,,,,,,,.
+14,,Banya .| Agarwal _ .|,Mital .,7 6,13,,,,,,,
+15,,English -| British sub-,tae,2 1,3,,,,,,,
+16,,ject.,,,,,,,,,,
+17,©,French . ote,we H,1 ces,if,,,,,;,,
+18,3S,Eurasian. British sub-,ses,4 5,9,,,,,,,
+19,aq,. ject.,,,,,,,,,,
+20,8,,,,,,,,,,,
+21,~,Tota.,,,,,Tora.,,,,,
+22,g,a a,ae,,,,,ene,,,,
+23,,oe,,,,,,,ae,,_,
+24,e,Examined.,,,,,,,(Signed),,,
+25,S,Supervisor.,,,,,,,,,Enumerator.,
+26,o,,,,,,,,,,,
+27,s,,,oe,,,,,,,,
+28,3,,,,,,,"No. 508,— Dated Lahore, 14th February 1881.",,,,
+29,©,,,,,,,,,,,
+30,3,,,,,,,,"From—Denzit Issetson, Esq., Deputy Superintendent, Census Operations, Punjab,",,,
+31,=,,,,,,,To—All Commissioners and Deputy Commissioners in the Punjab.,,,,
+32,&,,,,,,,,,,,
+33,3,,,,,,,,,,,"In his No. 157, dated 12th January 1881, to all Heads of Departments in the Punjab, of which a copy was forwarded"
+34,§,,,,,,,,,,,"to you with his No. 158 of the same date, the Secretary to Government directed that officers in camp should send their"
+35,F,,,,,,,,,,private schedules to the Deputy Commissioner in whose district they were encamped on the night of the census.,
+36,2,,,,,,,,,,,"2. It has been decided that the people in camp with any officer who enumerates his own camp in 2 private schedule,"
+37,E,,,,,,,,,,,shall be included in the population of the block in which that officer's head-quarters are situated ; and that if a joint camp
+38,£,,,,,,,,,,"of two officers is enumerated jointly, the camp shall for this purpose be taken as the camp of the senior officer.","Thus,"
+39,“%,,,,,,,,,,,a Tahsilddr’s camp will ordinarily be included in the population of the tahsil head-quarters ; but if it has been enumerated
+40,g,,,,,,,,,,,"together with that of an Extra Assistant Commissioner on whom he is in attendance, the whole camp will be included in"
+41,z,,,,,,,the population of the station where the Extra Assistant Commissioner is posted.,,,,"These, tike all other private schedules,"
+42,=,,,,,,,,,,,"should be carefully stitched into the book of the block to which they belong under this tuling, and care should be taken"
+43,5,,,,,,,,,,,that they are included in the number of pages noted on the label and in the details of population given in the block
+44,g,abstract.,,,,,,,,,,
+45,2,,,+,,+,+,,,*,,
+46,=,,,,,,,,,,,"3. In paragraph 3 of my General letter E, I directed that railway stations should be separately shown in Census Form"
+47,E,C (village abstract).,,,,,,,,,,I have requested the Railway authorities to enumerate residents and passenger railway population
+48,z,separately.,,,,,,,,,,A separate block abstract should be made for each class ; and the two should be shown separately in Form
+49,2,,,,,,,,,,,C against each railway station: in the column of remarks the name of the village should also be noted in the area of
+50,<,,which the railway station is situated.,,,,,,,,,"This will enable me to separate the resident from the floating population, and allot"
+51,B,,the former to its proper locality.,,,,,,,,,
+52,3,,,,,,,,,,,"4. So, too, where gangs of workmen employed upon canals or similar large works have been separately enumerated,"
+53,2,,,,,,,,,,,"they should be shown separately at the end of Form C, and the name of the village in the arca of which it is located"
+54,3,,,shown against each in the column of remarks.,,,,,,,,Of course labourers who live in neighbouring villages and go home a
+55,°,,,,,,,,,"night will have been enumerated at their houses, so that these entries will represent floating populations only.",,
+56,,,,,,"Towns,",,,,,,
+57,,,,,,,,"No, 189, dated Lahore, 2nd November 1880.",,,,
+58,,,,,,,,,"From—Denzit Ispetson, Esq., Deputy Superintendynt, Census Operations, Punjab,",,,
+59,,,,,,,"To~All Commissioners and Deputy Commissioners, Punjab.",,,,,
+60,,,,,,,,,,,,"With reference to paragraph 6 of my General letter A, I am directed by the Imperial Census Commissioner, with"
+61,,the permission of the,,,,,,,,,,"Punjab Government, to explain that, in fixing urban limits for municipalities, the municipal boun-"
+62,,,,,,,,,,,,"daries should, as a rule, be followed, even though they may differ from the limits adopted at Jast census; and that they"
+63,,,,,,,,,,,,"should be departed from only where special circumstances, such as are described in the paragraph quoted above, render"
+64,,such departure necessary.,,,,,,,,,,
+65,,,,,,,,,,,,"2, Where, owing to alteration in municipal boundaries, or other causes, the urhan limits of the past and present"
+66,,,,,,,,,,,,"census do not coincide, it will be necessary to mention the difference when forwarding the returns for the district, and to"
+67,,,,,,,,,,,,give separately in the forwarding report the present population of any suburbs now for the first time excluded from or
+68,,,,,,,,,,,,"included in these limits, so that it may appear How much of the apparent increase or decrease in the population of the"
+69,,,,town is due to mere alteration of boundaries.,,:,,,,,,
+70,,,,,,,,"No, 809, dated Lahore, gth April 1881.",,,,
+71,,,,,,,,,"From—Denztt Ippetson, Esq., Deputy Superintendent, Census Opcrations, Punjab,",,,
+72,,,,To—The Deputy Commissioner of,,,,,,,,
+73,,,,,,,,,,,,Under the orders of Government I have the honour to enclose a copy of the correspondence (noted in the
+74,,ae,,,,,,,,,,"margin) with the Census Commissioner, and also a list, in English and"
+75,,,"ments Commissioner's Circular N., dated sgth",,,,,,,,,"vernacular, of the places within your district which it is proposed to treat"
+76,,,"My No. 809, dated oth April 1885.",,,,,,,,,"as towns, and of the subsidiary parts of each for which it is proposed"
+77,,,,,,,,,,,,"to show separate figures. , The population figures are taken from the"
+78,,,,,,,,,,543,,

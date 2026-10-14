@@ -1,0 +1,7 @@
+infirmity,religion,hill_states_M,hill_states_F,hill_states_P,eastern_plains_P,british_territory_P,source
+insanity,all,7,4,5,4,5,"Census of the Punjab 1881, Results, ch. X, Abstract No. 132, PDF p. 412"
+insanity,hindu,7,4,5,4,4,"Census of the Punjab 1881, Results, ch. X, Abstract No. 132, PDF p. 412"
+blindness,all,23,23,23,64,51,"Census of the Punjab 1881, Results, ch. X, Abstract No. 135, PDF p. 414"
+blindness,hindu,23,23,23,67,54,"Census of the Punjab 1881, Results, ch. X, Abstract No. 135, PDF p. 414"
+leprosy,all,36,13,25,3,4,"Census of the Punjab 1881, Results, ch. X, Abstract No. 141, PDF p. 419"
+leprosy,hindu,37,13,26,4,5,"Census of the Punjab 1881, Results, ch. X, Abstract No. 141, PDF p. 419"

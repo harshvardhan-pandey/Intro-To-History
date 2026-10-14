@@ -1,0 +1,74 @@
+concept_id,label,category,code,variants,note
+fever,fever / malaria,disease,neutral,fever|fevers|malaria|malarious|ague|remittent|intermittent fever,chief killer in registration returns
+smallpox,smallpox,disease,neutral,small-pox|small pox|smallpox|chechak|variola,
+cholera,cholera,disease,neutral,cholera,
+plague,plague,disease,neutral,plague,bubonic plague arrives 1896-7; 1881 mentions are historical
+goitre,goitre / cretinism,disease,neutral,goitre|goiter|cretin|cretinism|cretins,linked by Ibbetson to insanity in hills
+leprosy,leprosy,infirmity,neutral,leprosy|leper|lepers|leprous|kodh|korh,census infirmity
+insanity,insanity / idiocy,infirmity,neutral,insanity|insane|lunatic|lunacy|idiot|idiocy|idiots,census infirmity
+blindness,blindness,infirmity,neutral,blind|blindness,census infirmity
+deafmute,deaf-mutism,infirmity,neutral,deaf-dumb|deaf and dumb|deaf-mute|deaf mute|deaf-dumbness|dumbness,census infirmity
+eye_disease,ophthalmia / eye disease,disease,neutral,ophthalmia|eye disease|eye-disease|cataract|sore eyes,
+bowel,dysentery / diarrhoea,disease,neutral,dysentery|diarrhoea|diarrhea|bowel complaint,
+consumption,consumption / lung disease,disease,neutral,consumption|phthisis|pneumonia|lung disease,
+venereal,venereal disease,disease,neutral,syphilis|venereal|syphilitic,
+skin,skin disease / itch,disease,neutral,itch|skin disease|scabies|ringworm,
+epidemic,epidemic (generic),disease,neutral,epidemic|epidemics|pestilence|sickness|sickly|unhealthy|unhealthiness,
+famine,famine / scarcity,shock,neutral,famine|famines|scarcity|drought|starvation,
+mortality,mortality / death-rate,vital,neutral,death-rate|death-rates|mortality|deaths|registration of deaths,
+infanticide,female infanticide,vital,neutral,infanticide,
+infant,infancy / childbirth,vital,neutral,infant|infants|infancy|childbirth|confinement|still-born|new-born,
+dispensary,dispensary / hospital,state_medicine,state,dispensary|dispensaries|hospital!|hospitals!,
+vaccination,vaccination,state_medicine,state,vaccination|vaccinate|vaccinated|vaccinator|vaccinators|inoculat,inoculation (variolation) is older/indigenous; vaccination is state
+medical_officer,medical officer / sanitation,state_medicine,state,civil surgeon|medical officer|sanitary|sanitation|sanitary commissioner|quinine|drainage,
+registration,vital registration,state_medicine,state,registration|registered|chaukidar|chaukidars,state recording of births/deaths
+hakim,hakim (Unani physician),healer,traditional,hakim|hakims|hakeem|tabib,
+vaid,vaid / baid (Ayurvedic),healer,traditional,vaid|vaids|baid|baids|baidya|vaidya,
+midwife,midwife / dai,healer,traditional,midwife|midwives|dai|dais,
+oracle,oracle / chela / exorcist,healer,traditional,chela|chelas|oracle|oracles|exorcis|exorcism|exorcist|possessed by|possession by|gur of the|devta speaks,Himalayan deity oracles
+charm,charm / amulet / spell,healer,traditional,charm|charms|amulet|amulets|spell|spells|incantation|tawiz|jantar,
+ascetic,faqir / jogi / sadhu,healer,traditional,faqir|fakir|faqirs|fakirs|jogi|jogis|sadhu|sadhus|bairagi|gosain,
+sitala,Sitala (smallpox goddess),deity,traditional,sitala|sitla|sitlá|mata|mátá|devi of small-pox,smallpox goddess
+deota,village deota / devta,deity,traditional,deota|deotas|devta|devtas|deity|deities|devi|godling|godlings,Himalayan village gods
+saint_cult,saint & snake cults (Gugga etc.),deity,traditional,gugga|guga|sakhi sarwar|sultan|lakhdata|pir|pirs|shrine|shrines|snake-worship|serpent,
+spirits,spirits / evil eye / witchcraft,belief,traditional,evil spirit|evil spirits|malignant spirit|bhut|bhuts|ghost|ghosts|demon|demons|demoniacal|evil eye|nazar|witch|witches|witchcraft|dain|dains|sorcery|sorcerer,witchcraft / evil eye / possession beliefs
+sacrifice,sacrifice / offering,belief,traditional,sacrifice|sacrifices|offering|offerings|vow|vows,
+buckwheat,buckwheat,diet,neutral,buckwheat|phaphra|ogla|kuttu,high-altitude staple
+barley,barley,diet,neutral,barley|jau|jao,
+wheat,wheat,diet,neutral,wheat,
+maize,maize,diet,neutral,maize|makki|indian corn,
+rice,rice,diet,neutral,rice|paddy,
+millet,millets,diet,neutral,millet|millets|bajra|jowar|kangni|kodra|kodon|mandua|koda,
+milk_ghi,milk / ghi,diet,neutral,milk|ghi|ghee|butter|curds,
+meat,meat / beef / carrion,diet,neutral,meat|flesh|beef|mutton|carrion|carcass|carcases|dead cattle|dead animals,links to Chamar/Chuhra occupations
+liquor,liquor / drink,diet,neutral,liquor|liquors|spirituous|drink|drinking|drunkenness|chang|lugri|sur|daru|toddy,
+intoxicant,opium / tobacco / hemp,diet,neutral,opium|tobacco|hemp|bhang|charas|ganja,
+kanet,Kanet,caste,neutral,kanet|kanets|kanait|kanaits,principal hill cultivating caste
+rathi,Rathi / Thakar,caste,neutral,rathi|rathis|thakar|thakars|thakur|thakurs|rana|ranas,
+ghirth,Ghirth / Chahang,caste,neutral,ghirth|ghirths|girth|girths|ghirath|chahang|bahti|bahtis,
+gaddi,Gaddi,caste,neutral,gaddi|gaddis,transhumant shepherds
+bhot,Bhot / Lahuli / Tibetan,caste,neutral,bhot|bhots|bot|bots|bhotia|bhutia|tibetan|tibetans|lahuli|lahulis|kanaura|kanauras,
+brahman,Brahman,caste,neutral,brahman|brahmans|brahmin|brahmins,
+rajput,Rajput,caste,neutral,rajput|rajputs,
+dagi,Dagi / Koli,caste,neutral,dagi|dagis|koli|kolis|chanal|chanals|halis|hali,hill menial castes
+chamar,Chamar,caste,neutral,chamar|chamars|chamár,leather / dead cattle
+chuhra,Chuhra / sweeper,caste,neutral,chuhra|chuhras|chura|churas|sweeper|sweepers|bhangi,scavenging
+lohar,Lohar / Tarkhan / Barhai,caste,neutral,lohar|lohars|tarkhan|tarkhans|barhai,blacksmiths / carpenters
+dumna,Dumna / Domra / Sepi / Turi,caste,neutral,dumna|dumnas|domna|domra|sepi|sepis|turi|turis|bhanjra,hill artisan / musician castes
+jat,Jat,caste,neutral,jat|jats|jatt,plains contrast
+gujar,Gujar,caste,neutral,gujar|gujars|gujjar|gujjars,pastoral
+leatherwork,leather / hides / dead cattle,occupation,neutral,leather|tanner|tanners|tanning|hides|skins|dead cattle|carcass|carcases,
+smithwork,smith / metal work,occupation,neutral,blacksmith|blacksmiths|smith|smiths|iron-work|ironwork,
+scavenging,scavenging,occupation,neutral,scavenging|scavenger|scavengers|night-soil,
+pastoral,herding / shepherding,occupation,neutral,shepherd|shepherds|grazier|graziers|herdsman|herdsmen|flocks|sheep|goats|transhuman|pasture|pastures,
+cultivation,cultivation / agriculture,occupation,neutral,cultivator|cultivators|cultivation|agricultur|husbandry|terraces|terraced,
+begar,porterage / begar,occupation,neutral,begar|porter|porters|coolie|coolies|forced labour|carriage,
+altitude,altitude / elevation,environment,neutral,altitude|elevation|feet above|high hills|lofty|snowy range|snow|snows,
+cold,cold / climate,environment,neutral,cold|climate|frost|winter|rigorous,
+rain,rain / humidity,environment,neutral,rain|rainfall|rains|monsoon|humid|damp|moisture,
+water,water / springs / swamp,environment,neutral,water|springs|spring water|stream|streams|swamp|swampy|marsh|marshy|stagnant,
+forest,forest,environment,neutral,forest|forests|jungle|deodar,
+road,roads / communications,connectivity,state,road|roads|cart-road|cart road|bridle|bridle-path|bridge|bridges|dak|hill road|mule road,
+railway,railway,connectivity,state,railway|railways|rail|line of rail,mostly plains in 1881
+isolation,isolation / remoteness,connectivity,neutral,isolated|isolation|inaccessible|remote|difficult of access|cut off|passes|pass is,
+school,school / education,connectivity,state,school|schools|education|literate|literacy,

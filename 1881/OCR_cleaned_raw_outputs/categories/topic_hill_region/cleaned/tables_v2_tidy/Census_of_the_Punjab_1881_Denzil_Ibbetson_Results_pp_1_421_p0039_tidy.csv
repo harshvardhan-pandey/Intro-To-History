@@ -1,0 +1,67 @@
+"# Census of the Punjab, 1881, Denzil Ibbetson, Results, pp 1-421 p.39: THE DISTRIBUTION OF THE PEOPLE. / Part III - Distribution over Area. / lislics of Rainfall, Cu  (cleaned; check flagged cells in _all_cells.csv)  [tidied: see tidy_log.csv for removed text]"
+row_type,c0 Abstract No. show 15,c1 ing,c2,c3 of Tot,c4,c5 21,c6,c7,c8,c9 opul,c10 tion,c11 on,c12 ultis,c13 ated,c14 and,c15 Culturable Areas,c16 ogether,c17,c18 istics,c19 of Rainfall,c20 tiva,c21
+data,,,,,,,1,,,,trict,"3,",anges,in,rder,of Density,,,,,,
+title,7,,,,,,,,,,,,,,,,,,,,,
+data,,,4,,6,7,8,,10,,12,,,,16,3 1,,,,,,
+data,,3,,5,,,,9,,,,,,,,2,ole,,,2,,
+title,PERCE STAGES OF MAONITUDE,,,,,,,,,,,,,,,,,,,,,
+title,Dex or RBA ERIAL ORDER ESPECT OF,,,,,,,,,,,,,,,,,,,,,
+data,,,,Area,,,,,,,,3,11,52,13,"3, 4. 5. 6","7, 8",,10,,,
+data,8,,,4,,,,3,2,,,2,,Perce,STAGES,Density per,quare mile of,,,,&,
+title,"4 Terntroriat Unit 3 orf REA Cultivated Area Cultura Area Tramtoria, Untt",,,,,,,,,,,,,,,,,,,,,
+data,Lae,,2,,3,,,,,,,,,,,,,,,,,
+data,6,3,3 3,8,32,,4 3,38,,,,5,,,,2 2,4 3,,,,6,
+data,,,,,,3 5,,,,,3,,,2,33,2,Lit,,,,,
+data,,&,,as,23,,8,,23,3,,,,,,22 35,,,,,,
+data,3,3,2,2,2,,3,,2,,8,,&,,,3,,,3,,,
+data,,3,3,,3,2 6,3,,4,3,,3,3,fabs,,22,,,4,,2,
+data,,,,,,,4,,,,,,4,,,28/2 28,,on,2,,3,poe
+data,9 Simla ses,"2,863","1,304",7,276,"2,386","1,162",65,230,64,94,83,,2,8,1 1 1,,,,Simla,9,
+data,12 Kéngra,764,738,489,153,545,527,349,109,1305,73,73,1,13,16,3 2 2 2,8 5,3,3,Kangra,12,
+data,25 Montgomery,763,72,337,100,80,75,35,1,96,,10,28,27,32,4 12,3 3,,,Montgomery,25,
+data,IV 1 Sialkot,753,691,359,,622,570,303,,,,82,4,17,10,6 4 7) 7,5 3,,6,Sialkot,15,
+data,Fatandhar Division,753,680,42t,4133,624,563,349,,,,84,,,,,,,,Yalandhar Division,iv,
+data,11,736,676,418,138,659,6,374,124,364,9o4,89,5,3,4,4 3,3 2,2,2,Hoshiarpur,,
+data,10 felgnghar,762,630,364,105,671,554,320,95,304,63,88,8,18,,5 6 8,2 4,4,4,Fplandhar,10,hog
+data,32 Kohat 6,6y6,626,377,11,385,347,209,63,204,,56,18,6,,7 5 5,ive iv,4,15,ohdt,32,
+data,7 Ambéla,,623,357,113,530,408,263,85,328,81,75,7,,14,9 3 8 6,9 8,9,8,Ambéla,7,3
+data,31 Hazéra,643,613,423,119,432,41,285,79,45'1,60,68,3,21,18,"12, 9 3 4",12,6,,,an,2
+data,Vi Amritsar Division,70s,612,J24,0,,532,282,88,,,&,,,,10a,,,76,Amritsar Division,,
+data,13 Amritsat,726,389,296,94,656,518,27,83,,8,,5,,,7 190 15,4 6,8,,Amritsar,,
+data,17 Gujréawala,645,570,287,86,302,266,,,259,83,,,,,18 18,,,9,,3,3
+data,Ambala Division,600,566,,,,,134,40 8,20'9,,47,14,9,24,,20) 19,21,,Gujrdawéla,4,8
+data,21,,,342,10,530,455,75,,,,&,,,,loa tla,,,,Ambala Division,,2
+data,Gujrat,597,60,347,9,455,390,24,68,274,58,69,,,7,"15 12 9, 14","13, 12",12,,Gujrat,an,
+data,24 8 Jhang,615,537,270,80,86,78,38,,101,1,14,27,30,3,130 19,30,30,,,24,3
+data,14 cour soe,616,55,288,98,558,03,268,85,3071,40,,9,24,2,13 17 13,,10,,piacg urdéspur,,
+data,1 Delhi,734,536,3l4,105,615,420,246,82,,or,to,,,,2 12) 10,,,7,Delhiy,4,
+data,3) Karnal,86,513,,,,,,,,,,,19,13,16 15,G10,is,to,,1,
+data,20 Muzaffacgarh,,,3,107,39,279,490,38,,60,34,10,20,23,16 9,13 17,18,8,Kacnél,3,2.5
+data,,S45,510,204,87,183,13,53,25,,,28,,,27,18 7 15 17,25 24,25,24,Muzaffargach,26,3
+data,VIE. Multan Division,557,02,248,74,7,87,43,13,,,7,,,,17a 20a 200,286.,,284,Multan Division,,
+data,19 Rawalpindi,,485,293,93,433,383,34,75,333,98,,6,,12,19 18 16 16,33,,12,Rawalpindi,,
+data,Ludhiana,553,479,418,104,490,424,231,,,82,89,16,8,,3,10,13,,Ludhiana,319,
+data,VIL Ra-malpindi Division,22,43,285,,,,,92,247,,,,,3,"7,",9,7,,,8,
+data,Dethi Division,,,,85,276,250,8,45,,,3,,,23a,19a 1&6,tga,,,Rawalpindi Dien,VIET,
+data,22,55,482,73,8,407,332,200,6,,,73,,,,"166) 196, 188160",fga,156,,DethiDivision,,
+data,Shdhpuc soe sas,,45,248,7,308,94,52,15,1356,,20,4,29,30,"20 20, 20 22",27 27,28,23,Shéhpur,22,
+data,Total Territory. British,,443,263,81,257,224,131,41,267,66,49,14a,17a,234,209) 20. 18,22a 0 22a,21a,20a,Total British,,
+title,Peshawar Division vobl Territory,,,,,,,,,,,,,,,,,,,,,
+data,,20,447,258,8,,313,202,60,Soa,,70,,,16k,190) 18,16a,,15a,Peshawar Division,,
+data,20 16 bslam Lahore,442,396,247,74,354,37,198,59,217,94,81,4,4,By,22 21 21 20,16 16,16,17,fies,20,
+data,VI Lahore Division,S07,395,192,65,209,233,113,36,1770,,59,22,23,19,21 22 26 26,21,22,22,hore,16,
+data,Multan,,379,,62,286,24,129,39,,,,,,18a,"22a, 25a 25a",21a 204,arb,zia,Lahore Division,VI,
+data,23 0,442,37,175,53,100,84,4,12,66,,23,,,28,23 23 29 28,28 28,29,29,Multén,23,
+data,2 Gurgaon Bannu,aig,397,224,68,381,338,206,63,289,8,,,10,,25 24 23 23,IS,,14,Gurgaon,,
+data,29,365,337,235,67,163,150,105,20,127,,,26,15,26,27 25 22 24,230 23,23,25,Bana,29,
+data,30 Peshéwar Rohtak,,328,204,64,3,246,153,48,136,72,75,25,16,,"24, 261 25 25","19, 20",19,19,Peshawar,30,
+data,5 DeralsmaitKhan,39,,,7,331,27,10,59,195,86,85,19,7,7,20' 271 24,17 18,17,16,Rohtak,,
+data,27,35,313,,4,7,03,4,10,86,33,21,29,25,29,28 28 30 30,3 32,32,32,Dera Ismail Khan,27,
+data,18 Ferozpur Division,310,278,75,52,857,231,145,43,,26,83,20,28,9,29 29 28 29,22 22,20,20,Ferozpur,18,
+data,Derazaé Hissar,304,22,,47,9,8,52,15,,,32,,Fees,,29a 29a 30b,27a,28a,28a,Derazat Division,,
+data,4 Hissar Division,278,236,,59,184,130,106,,,2,56,or,14,20,30 30 27 27,24 25,24,23,Hissar,4,
+data,28 Dera GhaziKhan,278,234,,35,169,142,102,33,,,,,,,30a 27a,24a,23a,23a,Hissar Division,it,
+data,6 Sirsa,230,203,,35,1,96,54,16,,33,47,,26,235,31 32,26 26,27,27,Dera Ghazi Khén,,
+data,,7,150,yun,35,90,79,59,18,152,92,53,23,5,23,32 32 32 41,29 29,26,260,Sirsa,6,
+title,33,,,,,,,,,,,,,,,,,,,,,
+data,Cultural,indludes,,wea theou,,,,,,The,pulatio,of Tar,fwal at,1,is excl,"ded, as these tracts are not ine",aded in the cult,vated,cultu,able arcas,,38

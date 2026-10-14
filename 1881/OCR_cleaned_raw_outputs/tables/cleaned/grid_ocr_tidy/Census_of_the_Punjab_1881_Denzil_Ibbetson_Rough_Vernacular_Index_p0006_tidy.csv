@@ -1,0 +1,83 @@
+"# Census of the Punjab, 1881, Denzil Ibbetson, Rough Vernacular Index p.6: ROUGH VERNACULAR INDEX. / Paragraph*. / Paragraphs.  (cleaned; check flagged cells in _all_cells.csv)  [tidied: see tidy_log.csv for removed text]"
+row_type,c0,c1,c4,c5,c8,c13,c17
+title,JUGH VERNACULAR IN,,,,,,
+data,,,8,,pha,,
+data,,Sérban,0,Singhan,491 Tarakzai,Umra,430
+data,,Sarera,"496, 656",Sipada,4 85 Taraora,Unmal,492
+data,,,"482, 385",Sippal,642 Tarar,,600
+title,Sargani 432 Vatwal 50,,,,,,
+title,"Sarkan jarganni soe GTO Sipa 2 30 Tarin' 3 95, 5 412 due 308, 309",,,,,,
+data,,,8 493,sipuc,237n Tackai,407 Uria Khel,4 407
+title,"Saridl 654 iqligar 6 625 Tarkhan 624, 627 Ushtarani 400, 40T",,,,,,
+title,"Sarin 4 540 Sita 582 Tarkheli gio, 412 Usmanzai",,,,,,
+title,"Sari 642 Sivas, 1 Tarklanri Ustan 80s)",,,,,,
+data,,2,,,229,"408, gop",528
+data,,Sarnai,6 27,"Sirki, 2",794 Tari,418 Uthwal,438
+data,,Sarrara,496,Sitala,219) Tara,621 Utkala,5 13
+data,,Sérsit 2,513,Siva,2 4 2152 Tator,"309, gor Uth",2 418
+data,,Sarwdni,"398, 399",Soda,430/ Tatsama,on Utmdn Khel,410
+data,,Sarwardia,523,Sodar,635 Tatte,Utmanzai,1
+title,Satndja Lee Sedari Taziah 2 gor Uttaradhi giz,,,,,,
+data,,,513,,635,283,S44
+data,,Satraula Satragydde,306,Sodhi,2 540 Teg Bahadut,263 Uzbak,63
+data,,,70,Sogdi Soe,430 Teja Jat,226,
+title,"Sati 220, 453 woe 438 Tel wee 2. O13",,,,,,
+data,3,Satwag,6 652,Solymi,soe 32m) Teli,647,
+title,Saura 24E Son Lund 383) Terab-tin 1 4 230,,,,,,
+title,Sehréi 4 433 Sraddha 256 Terahpanthi,,,,,,
+title,Sepah Sri Anand Tenis 257 Vachra AGS,,,,,,
+data,,,40,Sri,,406 Vadera Lal,4 240
+data,,Sepi. 2,"6.44, 657, 058",Chand,522 Thakar,"459, 488 Vairagi",Rad
+title,Seth 4 540 Sicha Fon 5224 Thakar 240 Vaishnava,,,,,,
+data,3,sewak woe,20,Sud,537 Thakria,482 Varaich,
+data,,wag,440,Saji 2,2 645 Thakuri,325 Vaswani,452
+data,,Sewal,G40,Suleman Khe,Thalat,317,383
+data,,Shafai woe,5787,Sulemini,"402, 411","324, Vesh",373
+title,"Shah 283 321, 302, 419 Thankri 3'7,323 Viek ree",,,,,,
+data,,Chokha,5930,Sultin Khel,amt Thapa,356,
+data,,Shahi Khel,5091,Sultani,228 Thara,627,
+data,,Shahid,226,Sumra,soe 430 Thathera,637,
+data,,Shahpuri,4 227,Sunar,634 Thathyar,637,
+data,3,Shahwani,383,Sunni,soe Thavi,,
+data,2,Shakarvanj,222,Side,"281,283","629, 3 Wahand",484
+data,,Shambani,2,,6 399 Thind,Wabhabi,
+data,,,11 4 382,Suraj Devats,son 217 Thori,576 Wahle,"286, 287"
+data,,Shamsi,243,Surangal,4 464 Tibarskad,320,04
+title,Shankar Acharj soe Susawat sos 82 Tibbi Lund 382 Wain 1 557,,,,,,
+data,&,Shara,280,Suthar,"593, 624,627 Tibetan",319 Wangrigar,640
+title,Sharada eee BUS Suthra Shahi Tibeti 319 Warde 557,,,,,,
+data,,Shekh,"274, 501, 557",Swati,4 522,1 Warshpun,
+title,"Shekh Mal Khel 412,418 Tika 356 Wattu 4",,,,,,
+title,"Shekhan rer Swetambara 237,259, Til Waziri fos",,,,,,
+data,3,,07,Syana,4 228) Tilarzai,,396
+data,2,Shekhani,382,,Tinun,4 320,
+title,Shekhro 8 505 Tirath sos 233,,,,,,
+data,,Shekhzadah,505,,Tirgar,628,
+data,,Sher Shah Saiy,523,,Tirthankar,236,
+data,4,,436,,,,
+title,& Shergil Tabakhia Tiwana 451 Vang chungy soe,,,,,,
+data,,eran,410,,5638 Toba,"363a, 799 Yost",88
+data,,Shershahi,620 5,Tabarak,4 4 402 Tochari,80 Vuchi,"467, 480"
+title,"Shiah 281, 282, 283 Tadbhava 3278 Tokhi 02 Yueti",,,,,,
+data,,Shilmani,"408, 419",Tafzili,see 28 Tuman,380),463
+title,"Shinwari 408, Taga Yunglot",,,,,,
+title,"& Shirani Tagra sos 477) Tunwar 478, 482 Yusulzai 4O8,",,,,,,
+title,"398, 400, 402 475 Turangzai 2. glo",,,,,,
+data,,Shirazi foe,5167,Tagu,soe 861 Turi,406,
+data,,Shivgotri,42,Tahim an,sos 429 Tuck,2 306,
+data,,Shodar soa,635,allan,4 13 Turkhel Ghu,509,
+title,"Shoragar 639 Tajik 304, 396, 415 Turki",,,,,,
+title,Shukr 231 Tajin Zahie Pir,,,,,,
+title,& Shutarban Takhari sos got Turkia Zai 223,,,,,,
+data,3,Sal,50,Takka,,,RSE
+title,15) sor 8 477 Zaidi RIO,,,,,,
+title,Siawan 4 627 Taku soe 586 Zaimusht gor,,,,,,
+data,,Siddh,8 239,Talib ilm,8,Zakha Khel,
+data,,Sidhu 2,436,Talpur,382,Zanci Khe,
+title,Sidhu-Barar 436 Tamboli soe 4 Uch Zanthii gto,,,,,,
+data,,,,Tandoli,4 55),313,8 42d
+title,"Sidgi 4 02 412, 414 Uchandia 537 Zargar soe OFS",,,,,,
+title,Sibant 383 Tangi gto Udasi 522 Zartani,,,,,,
+title,Sikh. 2 264 Tanur 477 Ula Khel att Zarkanni,,,,,,
+title,"Sikhism 201, 260/7 Taont",,,,,,
+title,Sindhi,,,,,,

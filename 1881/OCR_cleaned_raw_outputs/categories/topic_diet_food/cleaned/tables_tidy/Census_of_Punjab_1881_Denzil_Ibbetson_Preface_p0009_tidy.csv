@@ -1,0 +1,54 @@
+"# Census of Punjab, 1881, Denzil Ibbetson, Preface p.9: TABLE O F CONTENTS. / BOOK L-THE RESULTS OF THE CENSUS. / CHAPTER I.-INTR0DUCT0RY.  [tidied: see tidy_log.csv for removed text]"
+row_type,c0 5,c1 Para.,c3,c4,c5,c6 Page.,c7 Para.,c8,c9,c10,c11,c12 Paye.
+title,CHAPTER,,,,,,,,,,,
+title,PART DESCRIPTION OF THE PROVINCE.,,,,,,,,,,,
+title,3,,,,,,,,,,,
+data,8,1,,,Historical and political importance of the Panjab,,14,,Ethnography of Eastern Plains,,see,3
+data,3,2,,,Interest of the Panjab to the Ethnologist,,18,The,Western Plains,,,4
+data,,3,,,Sociologist,2,20,,Natural divisions of Western Plains,,,5
+data,&,4,,,Boundaries and administrative divisions,2,21,,Eabnography of Western Plains,,,5
+data,2,6,The Himalayan Tract,,,2,22,,The Salt-Range Tract,,,5
+data,,,Sub-montane,,,3,24,,ethnography of Salt-Range Tract,,,6
+data,,,Eastern Plains.,see,,3,26,,Summary of the above.,,,6
+data,5,10,,Physical Divisions of Eastern Plains,,3,,,,,,
+title,5 PART ACCOUNT OF THE CENSUS OPERATIONS.,,,,,,,,,,,
+data,,27,,Previous Enumerations of the people,,8,,,The Comedy of,see,,
+data,3,28,,,outline of the scheme of operations.,8,42,,The compilation of the figures,,,it
+data,,,,Demarcation of Census,,8,44,,The Census in Native States.,,,
+data,,30,Numbering of houses.,,see,8,45,,Accuracy of the results. 6,,,eft
+data,3,32,Selection of agency,,,9,48,,,"The cost of the Census, direct and indirect",,13
+data,,,,36 preliminary record.,,10,49,,Answer tocriticisms,,,14
+data,5,39,The Census itself,,,10,52,,Value of the results,,,
+data,,40,,The attitude of the people,,,53,,,,Outline of the general scheme of the Report.,
+title,2,,,,,,,,,,,
+title,2 CHAPTER DISTRIBUTION OF THE PEOPLE.,,,,,,,,,,,
+title,2 PART OVER TOWNS AND VILLAGES.,,,,,,,,,,,
+data,5,54,Introductory,errs,,16,73,,,Figures for Indian Provinces compared.,,23
+data,,55,,Meaning and value of the figures.,7,16,74,,,,Proportions of urban and rural population in,
+data,,,60 General Abstract.,,,17,,,each district.,,,24
+data,,,,Distinction between town and village,,17,75,,,Figures fur Indian Provinces compared.,,25
+data,,65,,Significance of the unit.,,19,76,,Proportion of urban,,and rural population for,
+data,4,67,,,Distribution over villages and towns grouped,,,each religion,,,,25
+data,,,according to size.,,,19,77,,,,Tendency of strangers. to collect in the towns,26
+data,,68,,,Figures for England and the Panjéb compared,at,78,,,,Proportions of urban and rural population for,
+data,,,,Average population per village,,2,,each sex,,,,26
+title,Conditions which determine the size of villages 22,,,,,,,,,,,
+title,PART AMONG DISTRICTS AND STATES.,,,,,,,,,,,
+data,,79,,,Distribution of the population of the Province,,81,Indian,charges compared with,,,
+data,,,,by districts and states 2. 2.,,28,,Kingdoms,2.,,,30
+title,"80 Distribution of the population of British Territory,",,,,,,,,,,,
+data,,,bydistricts,2.,,29,,,,,,
+title,"PART OVER AREA,",,,,,,,,,,,
+data,,83,,Density of the population.,,32,90,,District figures examined,,,
+data,,85:,,ural Population,,33,93,,Figures for Native States,,,36
+data,,86,Figures for Indian,Provinces compared,,33,94,,,,Distribution of population over culturable and,
+data,,87,,,Conditions which determine density of popula-,,,,cultivated areas.,,,36
+data,,,,,,,96,,,Distribution of villages over area.,,38
+title,"PART AMONG HOUSES AND FAMILIES,",,,,,,,,,,,
+data,,,,97 Significance of Statistics,,40,108,,The cultivating association,see,,
+data,,99,Figures discussed,,4,40,tog,The joint,,,"family, the house-community, and",
+title,100 Conditions which determine the distribution by the village-community,,,,,,,,,,,
+title,tro Figures discussed. 45,,,,,,,,,,,
+data,,102,,Unoccupied houses.,,42,,,The Tibetan family in Spiti,,,46
+data,,104,The confocal family,,,42,112,,The family in Towns,,,46
+data,,106,,The proprietary group,,43,113,,Tendency towards severalty,,,46

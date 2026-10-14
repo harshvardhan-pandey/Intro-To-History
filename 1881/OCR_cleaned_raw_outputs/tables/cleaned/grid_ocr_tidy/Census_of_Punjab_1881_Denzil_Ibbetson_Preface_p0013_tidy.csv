@@ -1,0 +1,97 @@
+"# Census of Punjab, 1881, Denzil Ibbetson, Preface p.13: TABLE OF CONTENTS. / PART V.-RELIGIOUS, PROFESSIONAL, MERCANTILE, AND MISCELLANEOUS CASTES. / General and Introductory.  (cleaned; check flagged cells in _all_cells.csv)  [tidied: see tidy_log.csv for removed text]"
+row_type,c0,c1,c2,c3,c4
+title,TABLE OF INTENTS,,,,
+title,Paray ara,,,,
+title,"PART PROFESSIONA MER ANTILE, AND MISCELLANEOUS CASTES",,,,
+data,,510 General and Introductory,279,539 The Khatri No. 16),295
+data,,511 Priestly castes,279,540 Divisions of the Khatri Caste,295
+data,,512 The Brahman No. 3),279,"541 5, Khakha No. 179) 4",207
+data,,513 divisions of the Brahmans,281,542 Bhatia 5 O69),297
+data,,"514 5, Pujari and Bhojki No. 120)",283,"543 Arora 4, 4 2 4",297
+data,,"515 5, Satyad No. 24)",283,"544 4, origin and divisions of the Aroras",297
+title,510 divisionsof the Saiyads 284 545 Khoiah and Pardcha Nos. 44 and,,,,
+data,,517. 4 Ulama No. 70),284,,298
+data,,"518 5, 116)",284,"546 The Carriers, cattle-merchants, pedlars, &c",299
+data,,519 Bodla 4 45 172) 2 6,284,547 3 Banjara,299
+data,,"520 4, Ascetic and Mendicant Orders",285,"548 4, Labéna 4 5 52). 2. 2",299
+data,,"521 4, Hindu Orders of Ascetics",286,"549 Rahbari 5, 122)",301
+data,,"522.) 4, Sikh",286,"550. 4, Untwal 9 4). 2",30
+data,,523,287,551) Manidr 47) 2 6 6,
+data,,524 The Minor Professional Castes,287,"552 Bhdtra 4, 74) 2 2",301
+data,,525,288,553 Kangar 5 95 280),301
+data,5,526) 4 62),289,"4, Kunjra (4, see",3
+data,3,527 Dtim and Mirasi No. 25),289,335 Tamboli (3 163s) 6 SLI,301
+title,"and Nath Nos, and 550 The Miscellaneous castes",,,,
+title,"528, Jogi, Rawal, 40 301",,,,
+data,,80),290,557 Kenai and Dogra Nos. 26 and,
+data,,529 No. 128),290,182),302
+title,530 No. 141) 2g1 558 Dogra No. 182) 393,,,,
+title,and,,,,
+title,"531 The Merchants and Shop-keepers 559 5, Gurkha, Pdrsi, Bangali Nos",,,,
+data,3,"432 4, Banya No. 14)",,"148, 184, and 168)",303
+data,,533 divisions of the Banya caste,293,560 Kdyath No.,393
+data,,534 Dhinsar No. 173),293,561 Bishnoi 106),393
+data,,535 Bohra 124),204,362 138),393
+title,Pahdri 4 No Kanchan 96),,,,
+data,,"530) 5, Mahajan 112)",294,503 4 4,393
+data,,537 Stid No. 75),2,63a Miscellaneous castes of Table VIIIB,393
+data,2 3,"538 4, 88) 6",294,,
+title,"PART VAGRAN MED IAL, AND ARTISAN CASTES",,,,
+data,,564 Divisions ofthe Subject 2 2 of,305,614 The Gadaria 6,323
+title,& Origin and evolution of the lower menials 615 Kanera 170),,,,
+data,,565,395,and Cooks,323
+data,,366 Origin of the water-carrying classes,305,"616 The Watermen, Boatimen",324
+data,,567 Effect of religionuponoccupation,306,"6174, Jhinwar No. 15)",325
+data,,568 Growth of sections the menial castes,306,"618 divisions of Jhfnwar, Mdchhi, and Mallah",325
+title,3 among Machhi and Men No,,,,
+data,,569 The higher and hill menials eos,397,"619 4, 28)",325
+title,"2 570 The ceconomical divisions of the menial 620 Bhatydra and Bharbhinja Nos, 92",,,,
+data,,classes.,307,and 108),325
+title,"571, The internal organization of the menial 621 Malldh and Mohdna No. 42) 326",,,,
+data,4,classes,,622 DhinwaroftheJamna,326
+data,&,572 The Wandering and Criminal tribes an,37,"623 The Workers in wood, iron, stone, and clay",326
+data,,and Beldar Nos. 85 and 129),308,624) Lohar No. 22),327
+data,,573,,4,
+data,,574 Changar No. 64),308,"625 Siglgar 4 4, 157)",328
+data,,575 Bawaria,310,626 Dhogri (4 153). 6 4,328
+data,,"576 5, Aheri and Thori and 100)",310,627 Tarkhan 4,328
+data,&,577 Sans 8,gil,628 132),328
+title,"578 Pakhiwdra Coy 117) BLE 6290 4, Thavi 4 35 329",,,,
+title,579 2 Jhabel 630 Raj 6 329,,,,
+title,"580 Kehalor Mor 161 Bit 631 4, Khumra 4, 4, 171) 329",,,,
+data,,581 No. 133),313 4,632 Kumhar 4 4 13),329
+data,&,582 Mina 4 200) 2,313,633 The Workers in other netals anc minerals,335
+data,3,583. Harni (5. 159) 6 8,313 1,"6341 4, Sundar No. 30)",
+data,,584 18),313,"635 4, Nydria 5 131)",
+data,,585 BangAli,314,"636g, Daoli Coy 5",339
+data,,586 other Criminal tribes,3l4,"637 4, 115)",330
+data,,587 The Gipsy tribes,314,"638 5, Agari 5, 109)",330
+title,588 Nat and Bazigar Nos. 98 and 89) 639 Ndngar and Shordgar Nos. 76,,,,
+data,,589.) Perna 164,318,and,330
+data,,"590 Kanjar (4, 435)",316,640 Chirigar 139),33
+title,"Hest 4 316 The Washermen, dyers, and tailors",,,,
+data,,591 167),,641,33
+data,,592 Gari 5 5 177),317,642 Dhobi and Nos. 32 and 33),333
+data,,503 Qalandari 121),37,"643 3, Lildriand Rangrez (4, 67 110)",333
+data,,594 Baddin 4 150) see,317,"644. 5, Charhoa No. 54)",333
+data,,595 Gandhila 158),317,"645 4, Darai (5",333
+data,,596 The Scavenger Castes,17,646 The Miscellaneous artisans,333
+title,"507 Chdhra No. 4) 338 647 Penja, Teli, and Qassib Nos. 83",,,,
+data,,"598 4, Sikh ChihraMazbi and Rangreta",319,"23, and 38)",333
+data,,"Musalmén ChihraMusalli, Kutana, &c",319,648 Kalai No. 56),335
+title,599 divisions of the Chthras The Menials of the Hills,,,,
+data,,Goo 5,319,649,335
+data,,601 Dhanak No. 43),319,652 Barwdlaand Batwal Nos. 49 and 78),338
+data,,"602 5, Khathk 87)",320,653 Meg No. 57),338
+data,,603 The Leather-workers and Weavers,,654 2. 2. 6 4,338
+data,,"604,",320,"655 5, 137) 6",333
+data,,605 miscellaneous entries classed as,320,"650 Sarera 5, 97)",339
+title,"6064, Sikh Chamdr or RAmdaAsia 322 657 Koli and Dagi Hali, and",,,,
+title,woe Nos. 66 and,,,,
+data,,607. Chamér or Mochi No. 19),322,50),339
+title,"608 divisions of Chamdrs and Mochis 659. 5, Rehar 340",,,,
+data,,"609 4, Chamrang No. 113)",322,"600, 178) 2. 2",349
+data,,610 Dabgar 169),323 4),661 4 Hadi 4 185),349
+title,611 Koli of the Plains 66) 662 4 Ghai 4 4 6 340,,,,
+data,,612 5 Juldhaand Paoli 9),323,663 The Purbia Menials,340
+title,"613 5, divisions-of Juldhas 323",,,,

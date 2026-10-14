@@ -1,0 +1,59 @@
+unit,place_id,region,zone,approx_alt_m,insanity_1881,insanity_males_1881,insanity_males_1868,insanity_males_change_1868_81,blindness_1881,blindness_males_1881,blindness_males_1868,blindness_males_change_1868_81,deaf_mutism_1881,deaf_mutism_males_1881,deaf_mutism_males_1868,deaf_mutism_males_change_1868_81,leprosy_1881,leprosy_males_1881,leprosy_males_1868,leprosy_males_change_1868_81
+Chamba,chamba,hill,mid_himalaya,1000.0,12.0,15.0,,,44.0,37.0,,,48.0,52.0,,,45.0,62.0,,
+Nahan,sirmur,hill,outer_hills,930.0,11.0,12.0,,,38.0,39.0,,,35.0,43.0,,,49.0,73.0,,
+Kangra,kangra,hill,outer_mid_hills,730.0,7.0,8.0,3.0,5.0,24.0,22.0,27.0,-5.0,42.0,48.0,27.0,21.0,15.0,21.0,27.0,-6.0
+Simla,simla,hill,mid_himalaya,2200.0,5.0,6.0,5.0,1.0,21.0,22.0,35.0,-13.0,25.0,27.0,19.0,8.0,31.0,37.0,40.0,-3.0
+Hazara,hazara,hill,outer_mid_hills,1250.0,5.0,6.0,8.0,-2.0,18.0,18.0,20.0,-2.0,8.0,10.0,8.0,2.0,4.0,6.0,6.0,0.0
+Keonthal,keonthal,hill,mid_himalaya,1800.0,5.0,6.0,,,17.0,19.0,,,21.0,26.0,,,39.0,54.0,,
+Bashahr,bashahr,hill,mid_high_himalaya,1000.0,4.0,6.0,,,23.0,25.0,,,38.0,47.0,,,17.0,24.0,,
+Minor Hill States,simla_hill_states,hill,mid_himalaya,1800.0,4.0,5.0,,,15.0,16.0,,,25.0,27.0,,,19.0,27.0,,
+Mandi,mandi,hill,outer_mid_hills,800.0,3.0,5.0,,,16.0,18.0,,,12.0,15.0,,,16.0,22.0,,
+Nalagarh,nalagarh,hill,outer_hills,500.0,3.0,4.0,,,12.0,12.0,,,25.0,26.0,,,5.0,6.0,,
+Suket,suket,hill,outer_mid_hills,900.0,2.0,4.0,,,14.0,12.0,,,21.0,23.0,,,17.0,26.0,,
+Baghal,baghal,hill,outer_mid_hills,1000.0,1.0,2.0,,,5.0,9.0,,,14.0,24.0,,,11.0,16.0,,
+Bilaspur,bilaspur,hill,outer_hills,600.0,,,,,10.0,12.0,,,25.0,34.0,,,5.0,9.0,,
+Jubbal,jubbal,hill,mid_himalaya,1900.0,,,,,12.0,15.0,,,26.0,28.0,,,41.0,54.0,,
+Bhajji,bhajji,hill,mid_himalaya,1500.0,,,,,17.0,12.0,,,9.0,9.0,,,26.0,41.0,,
+Rawalpindi,rawalpindi,foothill,sub_montane,500.0,6.0,7.0,8.0,-1.0,24.0,22.0,35.0,-13.0,12.0,14.0,9.0,5.0,5.0,7.0,14.0,-7.0
+Jahlam,jhelum,foothill,sub_montane,230.0,6.0,7.0,8.0,-1.0,35.0,33.0,38.0,-5.0,10.0,12.0,10.0,2.0,4.0,5.0,9.0,-4.0
+Ambala,ambala,foothill,sub_montane,270.0,5.0,6.0,4.0,2.0,56.0,51.0,77.0,-26.0,13.0,16.0,7.0,9.0,5.0,7.0,14.0,-7.0
+Kalsia,kalsia,foothill,sub_montane,280.0,5.0,4.0,,,42.0,46.0,,,24.0,27.0,,,6.0,8.0,,
+Hushyarpur,hushyarpur,foothill,sub_montane,300.0,4.0,5.0,3.0,2.0,53.0,49.0,62.0,-13.0,15.0,17.0,16.0,1.0,6.0,9.0,15.0,-6.0
+Gurdaspur,gurdaspur,foothill,sub_montane,260.0,3.0,4.0,3.0,1.0,52.0,51.0,60.0,-9.0,18.0,21.0,17.0,4.0,4.0,5.0,10.0,-5.0
+Sialkot,sialkot,foothill,sub_montane,250.0,2.0,3.0,3.0,0.0,48.0,48.0,56.0,-8.0,11.0,12.0,8.0,4.0,4.0,6.0,10.0,-4.0
+Jhang,jhang,plains,plains,160.0,12.0,15.0,6.0,9.0,65.0,58.0,51.0,7.0,13.0,16.0,8.0,8.0,1.0,2.0,2.0,0.0
+Muzaffargarh,muzaffargarh,plains,plains,120.0,11.0,12.0,9.0,3.0,62.0,54.0,74.0,-20.0,12.0,14.0,8.0,6.0,2.0,3.0,8.0,-5.0
+Multan,multan,plains,plains,120.0,10.0,12.0,12.0,0.0,50.0,48.0,68.0,-20.0,11.0,14.0,10.0,4.0,1.0,1.0,6.0,-5.0
+Shahpur,shahpur,plains,plains,190.0,9.0,10.0,10.0,0.0,68.0,60.0,74.0,-14.0,17.0,20.0,8.0,12.0,2.0,3.0,3.0,0.0
+Montgomery,montgomery,plains,plains,170.0,8.0,10.0,6.0,4.0,59.0,59.0,67.0,-8.0,9.0,12.0,7.0,5.0,1.0,1.0,1.0,0.0
+Bahawalpur,bahawalpur,plains,plains,115.0,7.0,9.0,,,43.0,44.0,,,10.0,13.0,,,1.0,2.0,,
+Gujrat,gujrat,plains,plains,230.0,5.0,6.0,3.0,3.0,48.0,47.0,63.0,-16.0,13.0,16.0,5.0,11.0,6.0,9.0,12.0,-3.0
+Loharu,loharu,plains,plains,230.0,5.0,4.0,,,35.0,35.0,,,6.0,8.0,,,1.0,1.0,,
+Karnal,karnal,plains,plains,250.0,4.0,5.0,5.0,0.0,73.0,66.0,81.0,-15.0,4.0,5.0,5.0,0.0,3.0,5.0,8.0,-3.0
+Rohtak,rohtak,plains,plains,220.0,4.0,4.0,4.0,0.0,59.0,52.0,64.0,-12.0,9.0,10.0,4.0,6.0,3.0,4.0,8.0,-4.0
+Sirsa,sirsa,plains,plains,205.0,4.0,5.0,4.0,1.0,72.0,65.0,91.0,-26.0,10.0,12.0,6.0,6.0,2.0,2.0,3.0,-1.0
+Ludhiana,ludhiana,plains,plains,245.0,4.0,5.0,6.0,-1.0,74.0,71.0,93.0,-22.0,10.0,13.0,7.0,6.0,3.0,4.0,11.0,-7.0
+Jalandhar,jalandhar,plains,plains,230.0,4.0,5.0,5.0,0.0,59.0,56.0,66.0,-10.0,9.0,10.0,6.0,4.0,3.0,4.0,9.0,-5.0
+Lahore,lahore,plains,plains,215.0,4.0,5.0,9.0,-4.0,57.0,56.0,69.0,-13.0,8.0,10.0,5.0,5.0,1.0,1.0,2.0,-1.0
+Gujranwala,gujranwala,plains,plains,225.0,4.0,5.0,2.0,3.0,57.0,58.0,40.0,18.0,8.0,9.0,12.0,-3.0,1.0,2.0,4.0,-2.0
+Patiala,patiala,plains,plains,250.0,4.0,5.0,,,72.0,71.0,,,13.0,16.0,,,4.0,6.0,,
+Kapurthala,kapurthala,plains,plains,225.0,4.0,5.0,,,50.0,52.0,,,6.0,7.0,,,3.0,4.0,,
+Jind,jind,plains,plains,230.0,4.0,5.0,,,44.0,46.0,,,10.0,13.0,,,1.0,2.0,,
+Dujana,dujana,plains,plains,220.0,4.0,4.0,,,40.0,36.0,,,11.0,11.0,,,1.0,2.0,,
+Dehli,dehli,plains,plains,215.0,3.0,4.0,5.0,-1.0,50.0,44.0,69.0,-25.0,4.0,5.0,4.0,1.0,4.0,5.0,9.0,-4.0
+Hissar,hissar,plains,plains,215.0,3.0,4.0,6.0,-2.0,53.0,48.0,68.0,-20.0,7.0,9.0,5.0,4.0,3.0,5.0,8.0,-3.0
+Amritsar,amritsar,plains,plains,235.0,3.0,4.0,4.0,0.0,50.0,55.0,59.0,-4.0,10.0,12.0,4.0,8.0,4.0,6.0,9.0,-3.0
+Firozpur,firozpur,plains,plains,200.0,3.0,3.0,3.0,0.0,56.0,57.0,86.0,-29.0,6.0,7.0,5.0,2.0,3.0,4.0,10.0,-6.0
+Nabha,nabha,plains,plains,250.0,3.0,3.0,,,61.0,58.0,,,9.0,11.0,,,4.0,6.0,,
+Faridkot,faridkot,plains,plains,200.0,3.0,4.0,,,57.0,66.0,,,6.0,8.0,,,2.0,3.0,,
+Maler Kotla,maler_kotla,plains,plains,250.0,3.0,3.0,,,62.0,61.0,,,6.0,7.0,,,1.0,2.0,,
+Pataudi,pataudi,plains,plains,230.0,2.0,2.0,,,38.0,41.0,,,11.0,15.0,,,,,,
+Gurgaon,gurgaon,plains,plains,220.0,,,4.0,,54.0,45.0,72.0,-27.0,7.0,8.0,4.0,4.0,4.0,6.0,14.0,-8.0
+Derah Ghazi Khan,dera_ghazi_khan,frontier,frontier,120.0,11.0,13.0,9.0,4.0,62.0,55.0,86.0,-31.0,9.0,11.0,7.0,4.0,2.0,3.0,3.0,0.0
+Derah Ismail Khan,dera_ismail_khan,frontier,frontier,170.0,7.0,9.0,7.0,2.0,52.0,47.0,41.0,6.0,9.0,10.0,6.0,4.0,,,1.0,
+Bannu,bannu,frontier,frontier,370.0,5.0,6.0,8.0,-2.0,27.0,26.0,47.0,-21.0,8.0,11.0,10.0,1.0,1.0,1.0,2.0,-1.0
+Peshawar,peshawar,frontier,frontier,350.0,5.0,7.0,3.0,4.0,28.0,27.0,39.0,-12.0,7.0,9.0,7.0,2.0,2.0,2.0,2.0,0.0
+Kohat,kohat,frontier,frontier,500.0,5.0,6.0,9.0,-3.0,30.0,27.0,30.0,-3.0,10.0,13.0,9.0,4.0,1.0,1.0,1.0,0.0
+Total Native States,,total,,,5.0,5.0,,,53.0,53.0,,,14.0,17.0,,,7.0,11.0,,
+Total British Territory,,total,,,5.0,6.0,5.0,1.0,51.0,48.0,61.0,-13.0,11.0,13.0,8.0,5.0,4.0,5.0,9.0,-4.0
+Total Province,,total,,,5.0,6.0,,,51.0,49.0,,,12.0,14.0,,,4.0,6.0,,

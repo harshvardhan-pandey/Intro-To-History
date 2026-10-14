@@ -1,0 +1,46 @@
+year,place,name,level,parent_1881,region,zone,approx_alt_m,successor_1961,n_sections,first_mention,area_sq_miles,persons,density_per_sq_mile,density_source,median_death_rate_1868_81,death_rate_n_values,text_disease,text_infirmity,text_vital,text_shock,text_state_medicine,text_healer,text_deity,text_belief,text_diet,text_environment,text_connectivity,text_caste,text_occupation
+1881,hills_generic,the hills (generic),generic,,hill,generic_hill,,,251,Results p.3,,,,,,,epidemic (3),insanity (2),mortality (2),famine (10),,,saint_cult (6); deota (3),spirits (2); sacrifice (2),liquor (5),cold (12); water (11); rain (11); altitude (8),isolation (17); railway (4); road (3); school (2),rajput (43); jat (27); brahman (14); kanet (13),cultivation (21); pastoral (10); scavenging (5); leatherwork (5)
+1881,kangra,Kangra,district,Panjab (British),hill,outer_mid_hills,730.0,Kangra district (Punjab; to Himachal 1966),69,Results p.4,9069,730845,80.6,computed = printed,22,21,,,,,,ascetic (2),saint_cult (2),,meat (2); liquor (2),cold (4); altitude (4); rain (3),isolation (2),dagi (10); rajput (6); kanet (5); ghirth (5),pastoral (4); cultivation (3)
+1881,nurpur,Nurpur,tahsil,Kangra,hill,outer_hills,600.0,Kangra district,1,Results p.272,514,105244,204.8,computed = printed,,,,,,,,,,,,,,,
+1881,hamirpur,Hamirpur,tahsil,Kangra,hill,outer_hills,750.0,Kangra district,1,Results p.341,,,,,,,,,,,,,,,,,,,
+1881,dera_gopipur,Dera Gopipur,tahsil,Kangra,hill,outer_hills,500.0,Kangra district,0,,,,,,,,,,,,,,,,,,,,
+1881,palampur,Palampur,tahsil,Kangra,hill,mid_hills,1200.0,Kangra district,0,,,,,,,,,,,,,,,,,,,,
+1881,dharmsala,Dharmsala,town,Kangra,hill,mid_hills,1450.0,Kangra district,2,Operations p.25,,,,,,,,,,,,,,,,,,,
+1881,kulu,Kulu,subdivision,Kangra,hill,mid_himalaya,1250.0,Kangra district (Kulu district from 1963),30,Results p.4,6344,108981,17.2,computed = printed,,,,,,,,,,,meat (3),cold (2),school (4); isolation (2),dagi (13); brahman (5); bhot (4); lohar (3),
+1881,lahul,Lahul,subdivision,Kangra (Kulu),hill,high_himalaya,3000.0,Lahul & Spiti district (from 1960),23,Results p.3,,,,,,,,,,,,,,spirits (2),,cold (2),school (2); isolation (2),bhot (14); brahman (3); kanet (2),
+1881,spiti,Spiti,subdivision,Kangra (Kulu),hill,high_himalaya,3700.0,Lahul & Spiti district (from 1960),27,Results p.3,,,,,,,,,,,,,,,,water (2),school (2); isolation (2),bhot (14),
+1881,tandi,Tandi,village,Lahul,hill,high_himalaya,2570.0,Lahul & Spiti district,0,,,,,,,,,,,,,,,,,,,,
+1881,simla,Simla,district,Panjab (British),hill,mid_himalaya,2200.0,Simla district (Punjab; to Himachal 1966),64,Results p.4,,,,,24,93,,,,,,,saint_cult (2),,,,,rajput (3); bhot (2),begar (4)
+1881,kotkhai,Kot Khai,tahsil,Simla,hill,mid_himalaya,1900.0,Simla district / Mahasu,0,,,,,,,,,,,,,,,,,,,,
+1881,kotgarh,Kotgarh,tract,Simla,hill,mid_himalaya,1850.0,Simla district / Mahasu,0,,,,,,,,,,,,,,,,,,,,
+1881,kasauli,Kasauli,cantonment,Simla,hill,mid_hills,1900.0,Simla district,1,Operations p.25,,,,,,,,,,,,,,,,,,,
+1881,sabathu,Sabathu,cantonment,Simla,hill,mid_hills,1400.0,Simla district,0,,,,,,,,,,,,,,,,,,,,
+1881,dagshai,Dagshai,cantonment,Simla,hill,mid_hills,1700.0,Simla district,1,Operations p.25,,,,,,,,,,,,,,,,,,,
+1881,simla_hill_states,Simla Hill States,state_group,Native States,hill,mid_himalaya,1800.0,Mahasu district (Himachal 1948),57,Results p.4,,,,,,,,,,,,,,,,,,rajput (3); dagi (2),cultivation (2)
+1881,chaupal,Chaupal,village,Simla Hill States (verify which state),hill,mid_himalaya,2300.0,Mahasu district,0,,,,,,,,,,,,,,,,,,,,
+1881,jubbal,Jubbal,state,Simla Hill States,hill,mid_himalaya,1900.0,Mahasu district,2,Results p.272,,,,,,,,,,,,,,,,,,,
+1881,keonthal,Keonthal,state,Simla Hill States,hill,mid_himalaya,1800.0,Mahasu district,5,Results p.48,,,,,,,,,,,,,,,,,,,
+1881,kumharsain,Kumharsain,state,Simla Hill States,hill,mid_himalaya,1800.0,Mahasu district,0,,,,,,,,,,,,,,,,,,,,
+1881,bashahr,Bashahr,state,Native States,hill,mid_high_himalaya,1000.0,Mahasu (Chini tahsil -> Kinnaur district 1960),11,Results p.4,,,,,,,,,,,,,,,,,,,
+1881,chamba,Chamba,state,Native States,hill,mid_himalaya,1000.0,Chamba district (Himachal),33,Results p.5,,,,,,,,,,,,,,,,altitude (5); cold (4),isolation (2),gaddi (4); rajput (3); dumna (3); dagi (3),pastoral (2)
+1881,dalhousie,Dalhousie,hill_station,Gurdaspur,hill,mid_himalaya,2000.0,Gurdaspur district (to Chamba 1966),0,,,,,,,,,,,,,,,,,,,,
+1881,mandi,Mandi,state,Native States,hill,outer_mid_hills,800.0,Mandi district (Himachal),16,Results p.4,,,,,,,,,,,,,,,,altitude (2),,dagi (2),
+1881,suket,Suket,state,Native States,hill,outer_mid_hills,900.0,Mandi district (Himachal),10,Results p.4,,,,,,,,,,,,,,,,,,,
+1881,bilaspur,Bilaspur,state,Native States,hill,outer_hills,600.0,Bilaspur (Himachal 1954),7,Results p.43,,,,,,,,,,,,,,,,,,,
+1881,sirmur,Sirmur,state,Native States,hill,outer_hills,930.0,Sirmaur district (Himachal),9,Results p.4,,,,,,,,,,,,,,,,,,,
+1881,nalagarh,Nalagarh,state,Simla Hill States,hill,outer_hills,500.0,Mahasu / Punjab (verify),4,Results p.166,,,,,,,,,,,,,,,,,,,
+1881,hazara,Hazara,district,Panjab (British),hill,outer_mid_hills,1250.0,Hazara district (West Pakistan),67,Results p.4,,,,,16,37,,,,famine (2),,,,,,,road (2); railway (2),rajput (4); gujar (4); jat (2),pastoral (4); cultivation (3); begar (2)
+1881,abbottabad,Abbottabad,town,Hazara,hill,outer_mid_hills,1250.0,Hazara (West Pakistan),3,Results p.247,,,,,,,,,,,,,,,,,,,
+1881,murree,Murree,tahsil,Rawalpindi,hill,mid_himalaya,2290.0,Rawalpindi district (West Pakistan),8,Results p.7,,,,,,,,,,,,,,,,,,,
+1881,hushyarpur,Hushyarpur,district,Panjab (British),foothill,sub_montane,300.0,Hoshiarpur (Punjab),59,Results p.6,,,,,,,,,,,,,saint_cult (2),,,,,rajput (4); jat (2); ghirth (2); dagi (2),cultivation (2)
+1881,una,Una,tahsil,Hushyarpur,foothill,sub_montane,400.0,Hoshiarpur / Una,1,Results p.38,,,,,,,,,,,,,,,,,,,
+1881,gurdaspur,Gurdaspur,district,Panjab (British),foothill,sub_montane,260.0,Gurdaspur (Punjab),48,Results p.5,1822,823695,452.1,computed = printed,23.5,42,,,infant (2),,,,,,,altitude (2),railway (2),jat (5); rajput (4); gujar (2),
+1881,pathankot,Pathankot,tahsil,Gurdaspur,foothill,sub_montane,330.0,Gurdaspur (Punjab),2,Results p.252,357,140825,394.5,computed = printed,,,,,,,,,,,,,,,
+1881,sialkot,Sialkot,district,Panjab (British),foothill,sub_montane,250.0,Sialkot (West Pakistan),53,Results p.4,,,,,,,,,,,,,,,,,,jat (7); rajput (6),cultivation (2)
+1881,bajwat,Bajwat,tract,Sialkot,foothill,sub_montane,250.0,Sialkot (West Pakistan),1,Results p.411,,,,,,,,,,,,,,,,,,,
+1881,ambala,Ambala,district,Panjab (British),foothill,sub_montane,270.0,Ambala (Punjab),82,Results p.5,366,220477,602.4,computed = printed,23.0,34,,,,famine (3),,,saint_cult (3); deota (2),,,forest (3),,jat (3); rajput (2); gujar (2),cultivation (2)
+1881,kalsia,Kalsia,state,Native States,foothill,sub_montane,280.0,Punjab,12,Results p.5,,,,,,,,,,,,,,,,,,,
+1881,rawalpindi,Rawalpindi,district,Panjab (British),foothill,sub_montane,500.0,Rawalpindi (West Pakistan),132,Results p.3,769,211275,274.7,computed = printed,,,,,,famine (2),,ascetic (2),,,,rain (4),school (3); railway (3); road (2),rajput (11); jat (7); gujar (3),cultivation (7); pastoral (2); begar (2)
+1881,jhelum,Jhelum,district,Panjab (British),foothill,sub_montane,230.0,West Pakistan,69,Results p.3,,,,,23,43,,,,famine (2),,,,,,rain (3); water (2); altitude (2),railway (5); road (2); isolation (2),rajput (10); jat (9),cultivation (3)
+1881,bhajji,Bhajji,state,Simla Hill States,hill,mid_himalaya,1500.0,Mahasu district (Himachal 1948),4,Results p.42,,,,,,,,,,,,,,,,,,,
+1881,baghal,Baghal,state,Simla Hill States,hill,outer_mid_hills,1000.0,Mahasu / Solan (Himachal 1948),3,Results p.42,,,,,,,,,,,,,,,,,,,

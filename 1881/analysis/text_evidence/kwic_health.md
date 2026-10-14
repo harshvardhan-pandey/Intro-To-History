@@ -1,0 +1,1594 @@
+# Census 1881: health-related concordance (1465 lines)
+
+Format: `left context **KEYWORD** right context` (volume p. page §section) [places named in the sentence]
+
+## belief / sacrifice / offering (84; code: traditional)
+
+- …Rajputs have not as a rule  **sacrificed**  their pride of race to the levelling tendencies of Sikhism, and after… (Results p.109-110 §207)
+- …they were to be propitiated, not by repentance and a new life, but by  **sacrifice**  and ceremonial observance; and so long as their dues were discharged … (Results p.113 §210)
+- …ance; and so long as their dues were discharged they would not grudge  **offerings**  made to others as an additional insurance against evil l.… (Results p.113 §210)
+- …roper divinities whose nature is most akin to theirs; both mollify by  **offerings**  innumerable agencies, animal, human, demoniacal, or semi-divine, who … (Results p.113 §210) [hills_generic;plains_generic]
+- …would feel that ifwould be pre-eminently unsafe to omit the customary  **offerings** , and would be thought ill of if he did so. . 216.… (Results p.115-117 §215)
+- …To the former such  **offerings**  are made as are pure food to a Hindu, cakes or sweets fried in ghi, a… (Results p.115-117 §215)
+- …To the second class the  **offerings**  are im'pure, such as ieavinos from the meal, fowls, pigs, and so fort… (Results p.115-117 §215)
+- …ten consent to be fed in the name of a deity while thev will not take  **offerings**  made at his shrine, or will allow their girls, but not their boys, to… (Results p.115-117 §215)
+- … shrine, or will allow their girls, but not their boys, to accept the  **offering**  a s if tingirls die in consequence it does not much matter.… (Results p.115-117 §215)
+- …r held impure in the Dehli'Territory that no Unihmins" can partake u?  **offerings**  made to him or be priests in his temple, though they will worship him… (Results p.115-117 §215) [dehli]
+- …ron spike as a linial "is erectedand in the interiorlampsareburnt and  **offerings**  placed.… (Results p.115-117 §215)
+- …o not object to be led at their shnnes. though they will not take the  **offerings**  which are generally ol an impurenature.… (Results p.115-117 §215)
+- …Every village h a, " s local shrine also, at which the  **offerings**  are all impure.… (Results p.115-117 §215)
+- …m; but he is generally worshipped, shrines in his. honour are common,  **vows**  and pilgrimages to him are frequent, and Brahmans tie threads on the … (Results p.117 §221) [dehli]
+- …All these saints are benevolent, and pilgrimages and  **offerings**  are made to them either in hope of male offspring or of relief from d… (Results p.118 §225)
+- …pe of male offspring or of relief from disease, or in fulfilment of a  **vow**  made with a similar object.… (Results p.118 §225)
+- …The shrines are Mahomedan in form, and the  **offerings**  are made on Thursday, and taken by Musalman faqfrs.… (Results p.118 §226)
+- …lignant spirit is appeased by building him a new shrine, or by making  **offerings**  at the old one.… (Results p.119 §228)
+- …Very often the  **offering**  is first placed by the patient's head for a night or waved over his b… (Results p.119 §228)
+- …, and such trees may often be seen covered with the remnants of those  **offerings** , blue being the predominating colour if the shrine be Musalman, and r… (Results p.119 §228)
+- …the shrine of a deity, it is to it as a rule that rags are affixed as  **offerings** , and it is employed in the marriage ceremonies of many tribes.… (Results p.120-121 §233)
+- …n, don their best clothes and collect in great numbers, and after the  **offering**  has been made enjoy the excitement of looking at one another.… (Results p.121-122 §235)
+- …priests, but exercising no sacerdotal functions beyond the receipt of  **offerings** .… (Results p.122 §236)
+- …ts or hereditary family priests, who receive as of right the alms and  **offerings**  of their clients, andattenduponthem. when the presence of Brahmans is… (Results p.122 §236)
+- …esired number of Brahmans on occasions of rejoicing, as apropitiatory  **offering** , in token of thanksgiving, for therepose of his deceased father's spi… (Results p.122 §236)
+- …gious life of a Hindu peasant, and takes the practical form of either  **offerings**  or food.… (Results p.122 §236)
+- …; and to her, as well as to the L/ids presently to bementioned, human  **sacrifices**  were offered up to the period of our rule.… (Results p.122-123 §237)
+- …eased on condition of their furnishing a similar number of girls tobe  **sacrificed**  at the inaugural ceremony, and lit fires andbeat drums and sat up for… (Results p.122-123 §237)
+- …ing divinities or to be feasted at a private house in fulfilment of a  **vow** .… (Results p.122-123 §237)
+- …ing deities will attend; and on all such occasions sheep or goats are  **sacrificed**  and eaten, much hill-beer is drunk, and the people amuse themselves w… (Results p.122-123 §237)
+- … **Sacrifice**  of animals is a universal religious rite, and is made at weddings, fu… (Results p.122-123 §237)
+- …If therefore a Lahauli " wants grass before the harvest  **sacrifice** , he must cut it with a sickle made of the horn of an ox or sheep, or … (Results p.122-123 §237) [lahul]
+- …e harvest has been deohu-ed to be commenced by the performauce of the  **sacrifice** .… (Results p.122-123 §237)
+- …If the woman confess she is purified by the chela, the  **sacrifice**  of a he-goat forming the principal feature in the ceremony.… (Results p.123 §238)
+- …man must endure the consequences of his own acts, of which prayer and  **sacrifice**  were unavailing to relieve him; that all evil sprang from the lusts a… (Results p.128 §249)
+- …iling religion of the conntrv, yet the poorer people still make their  **offerings**  " t o their old divinities, the gods of the hills, the woods, and the… (Results p.128-129 §250) [hills_generic]
+- …ce of thetemples 3, trumpetsmade of human thigh - bones are used, and  **offerings**  are made to the Buddhas in which even meat is included, though one of… (Results p.128-129 §250)
+- … of slate inscribed with m \ slu formula,' - " These slabs are votive  **offerings**  from all classes of people for the attainment of some particular obje… (Results p.129 §251)
+- …ithout an Even in 1S68 the so-called p u r e B u d d h i s t s freely  **sacrificed**  sheep and goat-, to the /.//.<\ or h al eeni. e m p l o y e d B r a h… (Results p.130-131 §254)
+- …i;h there were also i io cultivating landholders who had taken Lamaic  **vows**  but " had very little of the monk about them.… (Results p.130-131 §254)
+- … of those writings, rejecting only such portions of them as prescribe  **sacrifice**  and the sacred lire, both of which institutions they condemn as being… (Results p.132-133 §256)
+- …ols; and if fruits are presented to them it is not as food, but as an  **offering**  and mark of respect.… (Results p.132-133 §256)
+- …ible God, that the Hindu deities are not divine, that pilgrimages and  **offerings**  are useless and Brahmans and cows not to be reverenced, and that anim… (Results p.140 §267)
+- …The Musalinans of the Panjab. mother who had riot  **sacrificed**  to the small-pox goddess would feel that she had wantonly endangered … (Results p.144-145 §276)
+- …e reputation of being able to procure " the objects of his disciple's  **vows** .… (Results p.145 §277)
+- …he locality, but are in no way affected by the difference of religion  **Sacrifices**  to the river in order to induce it to spare the village' binds ami si… (Results p.146 §279)
+- …he Sunni doctrines lest they should alienate the disciples upon whose  **offerings**  they depend for subsistence, though, except on the border itself, the… (Results p.149 §285)
+- …nary Musalman to Mahomet, to the Imams, and to saints, and forbid the  **offering**  of prayer to any prophet, priest, or saint, even as a 1 The above acc… (Results p.149-150 §286) [peshawar]
+- …gs, in which the Hindu ritual is followed, and are supported by their  **offerings** .… (Results p.155-156 §294)
+- …They worship and make  **offerings**  of fowls and the like at a small earthen shrine with a flag above it,… (Results p.156 §295)
+- …man drops his sacerdotal character, ceases to receive food or alms as  **offerings**  acceptable to the gods, and becomes a cultivator pure and simple, he … (Results p.176-178 §338)
+- …d smearing the doorway with its blood in order to avert calamity, the  **offering**  up of sacrifices, " the stoning to death of blasphemers, the periodic… (Results p.202-203 §392)
+- …doorway with its blood in order to avert calamity, the offering up of  **sacrifices** , " the stoning to death of blasphemers, the periodical distribution o… (Results p.202-203 §392)
+- …rather than brave the public gaze they kept their apartments and were  **sacrificed**  to a horrible " death.… (Results p.250-252 §456)
+- …The two brothers met Shahib-ul-dfn Ghori (!) with an  **offering**  of a horse, and received in return as large a territory as they eonld… (Results p.252-254 §457)
+- … - Religious, Professional, Mercantile, and Miscellaneous Castes. the  **offerings**  of their clients by practising agriculture very extensively; and it m… (Results p.283-285 §512)
+- …The Gaur Brithmans will not take any black  **offerings** , such as a '" buffalo or goat, iron, sesame {til) or vrad, black blan… (Results p.283-285 §512)
+- …ixed with a piece of iron in them; these belonging to the grahe whose  **offerings**  arc forbidden to .' theni.… (Results p.283-285 §512)
+- …But they take inauspicious " **offerings** .… (Results p.283-285 §512)
+- …To them appertain especially the Rahu  **offerings**  made at an eclipse.… (Results p.283-285 §512)
+- …They also take a special  **offering**  to Rahu made by a sick " person, who puts gold in ghi, looks at his f… (Results p.283-285 §512)
+- … to a Gujarati, or who weighs himself against satndja and makes " a n  **offering**  of the grain.… (Results p.283-285 §512)
+- …"pitiate him, but the Bra'hmans feared to take the  **offering**  for dread of the consequences; so Jasrat made from the dirt uf his bo… (Results p.283-285 §512)
+- …o Jasrat made from the dirt uf his body " one Daka Rishi who took the  **offerings** , and was the ancestor of Da'kauts by a Sudra woman.… (Results p.283-285 §512)
+- …" and their fate is to receive all the unlucky  **offerings**  which no other Braliman will take, such as black tilings and dirtv cl… (Results p.283-285 §512)
+- …" Especially they take the  **offerings**  of Wednesday, Saturday, and Ket.… (Results p.283-285 §512)
+- …They are so unlucky that no Brahman will accept their " **offerings** ; and if they wish to make them they have to give them to their own si… (Results p.283-285 §512)
+- …jara'tis are always at enmity, because, as they take many of the same  **offerings** , their interests clash." The Pushkarna Brahmans take their name from … (Results p.283-285 §512)
+- …upposed saintliness, at any rate in the west of the Panjab, to compel  **offerings**  to which the ordinances of his religion give him no sort of claim.… (Results p.285-286 §515)
+- …monasterial orders travel about among their disciples and collect the  **offerings**  upon which they partly subsist.… (Results p.287 §520)
+- … into the Sanyogi and Viyogi sections of which the lattter only takes  **vows**  of celibacy, while among the Musalman orders celibacy is seldom even … (Results p.287 §520)
+- …d from the village, by cultivating which they supplement the alms and  **offerings**  they receive.… (Results p.287 §520)
+- …the Sikh Chiefs for their fanaticism and turbulence, and often levied  **offerings**  by force.… (Results p.289 §520)
+- …They aUo receive the  **offerings**  of the local shrines.… (Results p.289 §523)
+- …in the villages, eke out their earnings from these occupations by the  **offerings**  made at the local shrines of the malevolent godlings or of the Saiyad… (Results p.292 §528)
+- …sections 216 and 226); for the Jogi is so impure that he will eat the  **offerings**  made at any shrine.… (Results p.292 §528)
+- …ld or a knife into a mound, sacrificing goats, and accepting suitable  **offerings** .… (Results p.292 §528)
+- …s the sacred thread, applies the filak or forehead mark, and receives  **offerings**  a t eclipses in that capacity.… (Results p.303 §552)
+- … with ti,,1r,iti temples, where they officiate aa priesta and receive  **offerings** .… (Results p.305-307 §558)
+- …They, like most thieving classes worship Devi, and  **sacrifice**  to her goats and buffaloes with the blood of which they mark their fo… (Results p.312 §575)
+- …They say they are under a  **vow**  not to wear shoes or turbans till their possessions are restored to t… (Results p.319 §594)
+- …The hetvditan ri ht to the  **offerings**  of clients is inherited by Brahman women just like other property, an… (Results p.394 §757)
+- …ord by the best available agency, and where necessary to this end, to  **sacrifice**  the advantage of having the same man make and finally correct the ent… (Operations p.12-13 §851)
+- …, as the Raja, while only too glad to have the work done for him, and  **offering**  no' sort of obstruction, would not himself move in the matter.… (Operations p.63-64 §951) [mandi]
+
+## belief / spirits / evil eye / witchcraft (33; code: traditional)
+
+- …heirs; both mollify by offerings innumerable agencies, animal, human,  **demoniacal** , or semi-divine, who are not perhaps ranked with the greater gods of … (Results p.113 §210) [hills_generic;plains_generic]
+- … lire and it was tdioucdit well to propitiate him by a shrine, or his  **ghost** , might becometroublesome.… (Results p.115-117 §215)
+- …These  **ghosts**  are most to be feared by women and children, and especially immediate… (Results p.118-119 §227)
+- … **Ghosts**  cannot set foot on the ground, and you will sometimes see two bricks … (Results p.118-119 §227)
+- …Closely allied to the  **ghosts**  are the Nfiris or Fairies.… (Results p.118-119 §227)
+- …Of  **witchcraft**  proper one hears but little, and it is, I believe, chiefly confined t… (Results p.119 §228)
+- …The  **malignant spirit**  is appeased by building him a new shrine, or by making offerings at t… (Results p.119 §228)
+- …The  **evil eye**  is firmly believed in, and iron is the sovereign safeguard against it… (Results p.119-120 §229)
+- …pot (or an earthen vessel painted black is near enough to deceive the  **evil eye** , and is less expensive) is always kept on the works; and when it is f… (Results p.119-120 §229)
+- …Channing thus describes the theory of the  **evil eye** : - " Whena child is born an invisible spirit is sometimes born with i… (Results p.119-120 §229)
+- …spirit dies of hunger, the child grows np with the endowment " of the  **evil eye** , and whenever a person so endowed looks at anything constantly, somet… (Results p.119-120 §229)
+- …Amulets worn " for protection against the  **evil eye**  seem to be of two classes; the first, objects which apparently resist… (Results p.119-120 §229)
+- …" and replied "A little blackis good to keep off the  **evil eye** ." If so, most native children should be safe enough.… (Results p.119-120 §229)
+- …e lighted on the threshold, which is kept u p night and day toprevent  **evil spirits**  from passing.… (Results p.120 §232)
+- …vided, the most extraordinary precautions are observed to prevent the  **evil eye**  from reducing the yield.… (Results p.121 §234)
+- …nii of the trees, rocks, and caves of Lahul, and the local spirits or  **demons**  of Kulu, variously known as Devatas or godlings, Devis whoareapparent… (Results p.122-123 §237) [kulu;lahul]
+- …and. inspired state, and gasp out brief oracular answers." Mao-ic and  **witchcraft**  and the existence of witches and sorcerers are firmly believed in.… (Results p.123 §238)
+- …t brief oracular answers." Mao-ic and witchcraft and the existence of  **witches**  and sorcerers are firmly believed in.… (Results p.123 §238)
+- …ular answers." Mao-ic and witchcraft and the existence of witches and  **sorcerers**  are firmly believed in.… (Results p.123 §238)
+- …" is consulted, and he fixes under inspiration upon some woman as the  **witch**  in fault.… (Results p.123 §238) [simla_hill_states]
+- …eptions of Guga Pir already described in section 223, and of Jamlu, a  **demon**  of Malana in Ktilu, who possessed great virtue before our rule, his v… (Results p.123 §238) [hills_generic;plains_generic]
+- … Braliminism and Buddhism are still to a great extent pervaded by the  **demon**  worship winch 110 doubt alum prevailed " early times."… (Results p.129-130 §252) [lahul]
+- …radition that Guru Arj.m hnvwlf had u> prmnh.' perpetual worship to a  **demon**  who guarded the woods of Kartnrpur, before the latter would allow him… (Results p.139-140 §266) [ambala;firozpur]
+- …fore the latter would allow him to cut timber lor his huii-e; ami the  **demon**  is still worshipped at that great place of Sikh pilgrimage. * Local t… (Results p.139-140 §266) [ambala;firozpur]
+- …lready stated that, in the plains at least, the practice of magic and  **sorcery** , as distinguished from mere divination, is almost entirely confined t… (Results p.155 §293) [plains_generic]
+- …at the expense of a moderate fine imposed on them under the name of '  **Nazar**  na,' after the conclusion of " peace.… (Results p.260-261 §470)
+- …im Sen PiCndab, had each a son by the daughter ot 11 kiilu rnkliis or  **demon** .… (Results p.269-270 §492)
+- … for the days of the week, and two grahin for M m and Ket, the two ""- **demonswho**  cause eclipses by attacking the sun and moon.… (Results p.283-285 §512)
+- …ave died at Makanpur at the mature age of 383 years after expelling a  **demon**  called Malcan Deo from the place- He is supposed by some to be still … (Results p.289 §523)
+- …The Jogi-Riwals of Kathiawir are said to be exorcisers of  **evil spirits** , and to worship a deity called Korial.… (Results p.292 §528)
+- …, and the cartman; when the lightning "flashes these four give up the  **ghost** ," because, I suppose, the rain which is likely to follow would dissol… (Results p.332 §638)
+- …n origin, from the marriage of a derai-god to the daughter of a Kiilu  **demon** , to the Kanets and Dagis of Kiilu, the latter having become separate … (Results p.341 §657)
+- …H e is much dreaded as a  **sorcerer** .… (Results p.342 §659)
+
+## deity / village deota / devta (62; code: traditional)
+
+- …ought with them from the homes of their ancestors; and the worship of  **godlings**  unknown to the Hindu pantheon, the social customs which still survive… (Results p.4 §3)
+- …s who worshipped the gods of the Vedas were surrounded by races whose  **deities**  differed from their own in little but name, for both were but personi… (Results p.113 §210)
+- …The evils the Hindus feared from their  **deities**  were physical; the help they hoped for material and not spiritual.… (Results p.113 §210)
+- …n to an Indian tongue; the Hindu of the hills worships the devils and  **deities**  of the aborigines, and selects for special honour that one of his own… (Results p.113 §210) [hills_generic;plains_generic]
+- …It would be less difficult to recognise a  **deity**  who did not even claim authority beyond certain set bounds, or preten… (Results p.113-114 §211)
+- …d; but his daily concern in this work-a-day world is with the host of  **deities**  whose special business it is to regulate the matters by which he is m… (Results p.115-117 §215)
+- …The  **godlings**  of the villages. - The godlings with whom the peasant chiefly concern… (Results p.115-117 §215)
+- …The godlings of the villages. - The  **godlings**  with whom the peasant chiefly concerns himself may be broadly divided… (Results p.115-117 §215)
+- …precision, and Bnihmans will often consent to be fed in the name of a  **deity**  while thev will not take offerings made at his shrine, or will allow … (Results p.115-117 §215)
+- …The former class of  **deity**  is usually benevolent; the latter are generally malevolent, and, as m… (Results p.115-117 §215)
+- …y benevolent; the latter are generally malevolent, and, as malevolent  **deities**  seem to be all over the world,'of the female sex, and their worship i… (Results p.115-117 §215)
+- …The Sun was of course one of the great Vedic  **deities** ; but his worship lias apparently in agreatmeasuredroppc. 1 out of the… (Results p.115-117 §215)
+- …e great god of the villager, who will alwaysname him first of all his  **deities** .… (Results p.115-117 §215)
+- …ilk drawn from her are allowed to fall on the ground in honour ol the  **deity**  " and at every time of milking the lirst stream is so treated.… (Results p.115-117 §215)
+- …ttle raft of sacred grass with a lighted lamp upon it. 2 l 8 The four  **deities**  abovementionedarethe only ones to whom no temples are built.… (Results p.115-117 §215)
+- …The most honoured of the village  **deities**  proper is Bhumia or the god a_ /" / / i t 'homestead often called Khc… (Results p.115-117 §215)
+- …ate place between the two classes into which \ have divided the minor  **deities** .… (Results p.115-117 §215)
+- …One Saiyad Bhrua, of Bari in Kaithal, shares with Mansa  **Devi**  of Mani Majra in Ambala the honour of being the great patron of thiev… (Results p.118 §226) [ambala]
+- …Illness is generally attributed to the malignant influence of a  **deity** , or to possession by a spirit; and recourse is had to the soothsayer … (Results p.119 §228)
+- …r each god who is likely to be at the bottom of the mischief, and the  **deity**  on whose heap the last grain falls is the one to be propitiated.… (Results p.119 §228)
+- …agat, I believe, properly applies only to the devotees of the goddess  **Devi** .… (Results p.119-120 §229)
+- … is commonly selected to mark the abode or to shelter the shrine of a  **deity** , it is to it as a rule that rags are affixed as offerings, and it is … (Results p.120-121 §233)
+- …n honour of the latter god, are to be found in unusual numbers, these  **deities**  are little regarded by the people, or at any rate by those of the vil… (Results p.122-123 §237)
+- …The malignantand terrible Kali  **Devi** , on theother hand, is worshippedthroughout the Kingramountains; and t… (Results p.122-123 §237)
+- …nd the local spirits or demons of Kulu, variously known as Devatas or  **godlings** , Devis whoareapparentlythecorresponding female divinities, Rakhis and… (Results p.122-123 §237) [kulu;lahul]
+- …s, the more elementary is the worship and the more malevolent are the  **deities** .… (Results p.122-123 §237) [hills_generic]
+- …own, or where found, consist of a rude unhewn stone; but almost every  **deity**  has a metal mask which is at stated periods tied on to the top of a p… (Results p.122-123 §237)
+- …Each temple has its own feasts also, at which neighbouring  **deities**  will attend; and on all such occasions sheep or goats are sacrificed … (Results p.122-123 §237)
+- …k, and the people amuse themselves with dances in which the man-borne  **deity**  is often pleased to join.… (Results p.122-123 §237)
+- …All misfortune or sickness is attributed to the malice of some local  **deity**  or saint, and the priest is consulted as is the Bhagat in the plains.… (Results p.123 §238) [plains_generic]
+- …en no temple afc all, and present a piece of " iron to propitiate the  **deity** .… (Results p.123 §238)
+- …ncarnation, too, is known as Ra Deo, while his sister is called Prini  **Devi** .… (Results p.123 §238)
+- …ly territorial, each little state or group of villages having its own  **deity** , and the boundaries between their jurisdictions bein<; very clearly d… (Results p.123-124 §239) [hills_generic;plains_generic]
+- …ern districts; for there is hardly apeasant who, if asked to name the  **deity**  whom he mostreveres, will not at oncenamethe Siraj Dvvata and explain… (Results p.124-125 §241) [plains_generic]
+- …ogy; but rather a system of duty, morality, benevolence, without real  **deity** , prayer, or priest." But unlike Hinduism, it gave its followers a man… (Results p.128 §249)
+- …The following are some of the classes of  **deities**  which " are worshipped under distinct Tibetan names;… (Results p.128-129 §250)
+- …Small shrines are erected in the fields to propitiate the  **deities**  and obtain an abundant harvest.… (Results p.129 §251)
+- …ns equally with the Hindus address their adoration to Saras vat i and  **Devi** ." At Mount Abu several of the ancient Jain inscriptions begin with in… (Results p.133-134 §257)
+- …irely neglected; and in the matter of the worship of local saints and  **deities**  and of theemployment of andreverence for Brahmansthere is little, whi… (Results p.138-139 §265)
+- …nv of t h e S i k h s a r e professedly worshippers of a mild form of  **Devi**  which they say is a Vishnu Devi (!), and whose chief temple is at Man… (Results p.138-139 §265) [ambala]
+- …essedly worshippers of a mild form of Devi which they say is a Vishnu  **Devi**  (!), and whose chief temple is at Mani Majra in Ambala.… (Results p.138-139 §265) [ambala]
+- …These people call themselves  **Devi** 's Sikhs; they take the pahul and observe the outward signs of Sikhism… (Results p.138-139 §265)
+- … only as high priests of one single and invisible God, that the Hindu  **deities**  are not divine, that pilgrimages and offerings are useless and Brahma… (Results p.140 §267)
+- … kalimah or Mahomedan profession of faith, and worshipped the village  **deities** .… (Results p.144-145 §276)
+- …The local saints and  **deities**  still have their shrines even in villages held wholly by Musalmans, a… (Results p.144-145 §276)
+- …mselves by Hindu names and often use Singh as an affix, worship Hindu  **godlings** , and very commonly belong to the Hindu-Musalman sect of Lai Dasi, whi… (Results p.144-145 §276) [gurgaon]
+- … difference being that the former worships saints only and the latter- **godlings**  as well, and that while the latter holds in but small reverence the B… (Results p.145 §277)
+- … of God/* whtir some of them even regard him a> an incarnation of the  **Deity** .… (Results p.148-149 §280)
+- …They have no special god, but worship the ordinary  **deities** , especiallv the minor ones, and offer at the o r d i n a r y H i n d … (Results p.155-156 §294)
+- …They are said to worship Bhagwan in general and  **Devi**  in particular, the latter being the patron goddess of thieves, and th… (Results p.156 §296)
+- …Sidhu bad four sons,  **Devi** , Biir, Sdr, and Rripach, and from Dhdl the descendant of Buv is sprun… (Results p.234 §434)
+- …" The Meos are now all Musalmans in name; but their village  **deities**  are the same as those of Hindu zamindars.… (Results p.261-263 §492)
+- …They are all priests . 203 Amntsar. of  **Devi** , and their name is said to be a corruption of Piijki.… (Results p.285 §514)
+- …upations by the offerings made at the local shrines of the malevolent  **godlings**  or of the Saiyads and other Musalman saints (see sections 216 and 226… (Results p.292 §528)
+- …Kathiawir are said to be exorcisers of evil spirits, and to worship a  **deity**  called Korial.… (Results p.292 §528)
+- …They, like most thieving classes worship  **Devi** , and sacrifice to her goats and buffaloes with the blood of which the… (Results p.312 §575)
+- …onkeys nor eat beef or carrion, and they worship the ordinary village  **deities** , but especially Babaji of KoThmand in Jodhpur and Khetrpil of Jodhpur… (Results p.312-313 §576)
+- …sful foray they offer one-tenth of the proceeds at the shrine of Kali  **Devi** .… (Results p.315 §582)
+- …They are said especially to reverence the goddess  **Devi** , Guru Teg Bahadur the Guru of the Sikh scavengers, and Hanuman or the… (Results p.318 §587)
+- …ip Mata, whom they also call Kali Mai; but whether they refer to Kali  **Devi**  or to Sitala does not appear; most probably to the former.… (Results p.318 §590)
+- … \ cngerhy occupation though he is said to worship Lai Beg the Chuhra  **deity** .… (Results p.340-341 §655)
+- …al the sweeper's religion as that " of Lalbeg, from the name of.their  **deity** ; some called it simply " Sweepers' religion;" some called them Hindus… (Operations p.56-58 §937)
+
+## deity / saint & snake cults (Gugga etc.) (158; code: traditional)
+
+- …p therr gods and accompanies them to the yearly festival at the local  **shrine** , and his hiel ambition ts te build a brick house, and to waste more M… (Results p.105 §199)
+- … they told me laughingly that if Government was croinoto assess their  **shrines**  they would pull them all down at once.… (Results p.115-117 §215)
+- …in the name of a deity while thev will not take offerings made at his  **shrine** , or will allow their girls, but not their boys, to accept the offerin… (Results p.115-117 §215)
+- …eople, see the story in section 218, and see also the story of Gu<-'a  **Pir**  in section 223. 1 Some part of the following paragraphs is taken almo… (Results p.115-117 §215) [lahore]
+- …Lo ->r down ihe peninsula, I believe that they will not enter his  **shrine** .… (Results p.115-117 §215)
+- …T<0 the rest a small brick  **shrine**  from I to 2 feet cube, with a bulbous head and perhaps an iron spike … (Results p.115-117 §215)
+- …uilding a M u s a l m a n g r a v e facing south, and over it a Hindu  **shrine**  lacing east.… (Results p.115-117 §215)
+- …leepingcatching lire and it was tdioucdit well to propitiate him by a  **shrine** , or his ghost, might becometroublesome.… (Results p.115-117 §215)
+- …Theerection of his  **shrine**  is the first formal act by which the Drorjos'ed site of a new village… (Results p.115-117 §215)
+- … m e S i n g h w h o m no one has even heard"of' before, but to whoma  **shrine**  mustbe built; and so they multiply in the most perplexing mauuer Dead… (Results p.115-117 §215)
+- …of becomingsnakes, a fact winch is revealed in adream when a f dlin a  **shrine**  must b e built.… (Results p.115-117 §215)
+- …and it,t bite him, he or Ins heirs.;IS the 'case may b e will build a  **shrine**  on the spot to preventarepetition ol the occurrence. 1 hey are the se… (Results p.115-117 §215)
+- …n. but only by women and,.-hild en enormousnumbers of whom attend the  **shrines**  of renew n on Sitala s; t h.… (Results p.115-117 §215)
+- …Every village h a, " s local  **shrine**  also, at which the offerings are all impure.… (Results p.115-117 §215)
+- …Tiny  **shrines**  to these will be found all over the fields, while there will often be… (Results p.117 §220)
+- …ed will periodically make long pilgrimages to worship at the original  **shrine**  of their ancestor; or, if the distance is too great, will bring away … (Results p.117 §220)
+- … the distance is too great, will bring away a brick from the original  **shrine** , and use it as the foundation of a new local shrine which will answer… (Results p.117 §220)
+- …from the original shrine, and use it as the foundation of a new local  **shrine**  which will answer all purposes.… (Results p.117 §220)
+- …In the Panjab proper these larger  **shrines**  are called father a, or "ancestor;" but in the Dehli Territory the Sa… (Results p.117 §220) [dehli]
+- … **Guga**  beta na dega, tau kitchh na chhhi lega - " [f Guga doesn't give me a … (Results p.117 §220)
+- …Guga beta na dega, tau kitchh na chhhi lega - " [f  **Guga**  doesn't give me a son, at least he will take nothing away from me." T… (Results p.117 §220)
+- … and thousands of worshippers of both religions flock yearly to their  **shrines** .… (Results p.117 §220)
+- …Greatest of all is SakhiSarwar  **Sultan**  orthe generous Prince Sarwar, also called Lakhddta or th e Giver of L… (Results p.117 §221) [hills_generic]
+- …His principal  **shrine**  is at Nig ha in the Derah Ghazi Khan district; and contains, besides … (Results p.117 §221) [dera_ghazi_khan]
+- …istrict; and contains, besides the tombs of the saint and his wife, a  **shrine**  to B£ba NAnak and a temple to Vishnu, thus exemplifying the extraordi… (Results p.117 §221) [dera_ghazi_khan]
+- … **Sakhi Sarwar**  is said indeed to have been a disciple of Baba Nanak; but if so it mu… (Results p.117 §221)
+- …The  **shrine**  is celebrated throughout the Province, and thousands of pilgrims from… (Results p.117 §221)
+- …(excepting Simla and Kingra) and of Northern PatiAla are followers of  **Sakhi Sarwar**  Sultan, and are known in consequence as Sultanis 4.… (Results p.117 §221) [ambala;amritsar;jalandhar;patiala;simla]
+- …mla and Kingra) and of Northern PatiAla are followers of Sakhi Sarwar  **Sultan** , and are known in consequence as Sultanis 4.… (Results p.117 §221) [ambala;amritsar;jalandhar;patiala;simla]
+- …are followers of Sakhi Sarwar Sultan, and are known in consequence as  **Sultanis**  4.… (Results p.117 §221) [ambala;amritsar;jalandhar;patiala;simla]
+- …The guardians of the local  **shrines**  which exist in almost every village are Musalmans, and are called Bha… (Results p.117 §221)
+- …stes) and conduct the companies of Hindu pilgrims on their way to the  **shrine**  at Nigaha.… (Results p.117 §221)
+- …In the Dehli Territory  **Sakhi Sarwar**  is not held ii>quite such high esteem; but he is generally worshipped… (Results p.117 §221) [dehli]
+- …s not held ii>quite such high esteem; but he is generally worshipped,  **shrines**  in his. honour are common, vows and pilgrimages to him are frequent, … (Results p.117 §221) [dehli]
+- …Next to  **Sakhi Sarwar**  comes Baba Farid, surnamed Shakarganj or the Fountain of Sweets.… (Results p.117 §222)
+- …His  **shrine**  at Pik Pattan in the Montgomery district is perhaps the only one of t… (Results p.117 §222) [montgomery]
+- …ttan in the Montgomery district is perhaps the only one of the Panjab  **shrines**  whose renown extends beyond the confines of India.… (Results p.117 §222) [montgomery]
+- …Scarcely less'celebrated is  **Guga**  Pir, also called Zaliir Pi'r the Saint Apparent, or Bagarw la Re of t… (Results p.117-118 §223)
+- …Scarcely less'celebrated is Guga  **Pir** , also called Zaliir Pi'r the Saint Apparent, or Bagarw la Re of the B… (Results p.117-118 §223)
+- …He is really a Hindu, and his proper name is  **Guga**  Bfr or Giiga the Hero (cf. vir Latin). -But Musalmans also flock to h… (Results p.117-118 §223)
+- …r or Giiga the Hero (cf. vir Latin). -But Musalmans also flock to his  **shrine** , and his name has been altered to Guga Pir or Saint Guga, while he hi… (Results p.117-118 §223)
+- … Musalmans also flock to his shrine, and his name has been altered to  **Guga**  Pir or Saint Guga, while he himself has become a Mahomedan in the opi… (Results p.117-118 §223)
+- …lmans also flock to his shrine, and his name has been altered to Guga  **Pir**  or Saint Guga, while he himself has become a Mahomedan in the opinion… (Results p.117-118 §223)
+- …ock to his shrine, and his name has been altered to Guga Pir or Saint  **Guga** , while he himself has become a Mahomedan in the opinion of the people… (Results p.117-118 §223)
+- …" disciple," and meaning nothing more than that they are followers of  **Sultan** .… (Results p.117-118 §223)
+- …In fact,  **Sakhi Sarwar**  is the only one of the local Mahomedan saints whom Sikhs do not ordin… (Results p.117-118 §223)
+- …weakest in the Western Plains; but all over the eastern districts his  **shrines** , of a peculiar shape and name, may be seen in almost every large vill… (Results p.117-118 §223) [hills_generic;kangra;plains_generic]
+- …They then took some bricks from his grave with which to found.a  **shrine** ; but when they got to Panipat and opened the box they found his body … (Results p.118 §224) [karnal]
+- …The Panch  **Pir**  or Five Saints are worshipped all. over the Province by both Hindus a… (Results p.118 §224)
+- …nd pilgrimages to them the most effective method of propitiation, yet  **shrines**  to some of them will be found scattered all over the country, sometim… (Results p.118 §225)
+- …If their  **shrines**  are large enough to go into, you must be careful to clap your hands b… (Results p.118 §225)
+- …In such cases it is necessary to propitiate the departed by" a  **shrine** ; as in the case of the trooper mentioned in section 218.… (Results p.118 §226)
+- … of this belief is the existence all over the Eastern Panjab of small  **shrines**  to what are popularly known as Saiyads.… (Results p.118 §226)
+- …nvent a Saiyad hitherto unheard of as the author of a dis ease, and a  **shrine**  will be built to him accordingly.… (Results p.118 §226)
+- …The  **shrines**  are Mahomedan in form, and the offerings are made on Thursday, and ta… (Results p.118 §226)
+- …o have died violent deaths have acquired very widespread fame; indeed  **Guga**  Pir might be numbered amongst them, though he most certainly is not m… (Results p.118 §226)
+- …e died violent deaths have acquired very widespread fame; indeed Guga  **Pir**  might be numbered amongst them, though he most certainly is not malev… (Results p.118 §226)
+- …nd you will sometimes see two bricks or pegs stuck up in front of the  **shrine**  for the spirit to rest on.… (Results p.118-119 §227)
+- …So in places haunted by spirits, and in the vicinity of  **shrines** , you should sleep on the earth, and not on a bedstead.… (Results p.118-119 §227)
+- …ion is shown by the man's head beginning to wag; and he then builds a  **shrine**  to his familiar, before which he dances, or, as it is called by the p… (Results p.119 §228)
+- …The malignant spirit is appeased by building him a new  **shrine** , or by making offerings at the old one.… (Results p.119 §228)
+- …cred tree - generally a jand {prosopis spicigera) - beneath which the  **shrine**  stands, and such trees may often be seen covered with the remnants of… (Results p.119 §228)
+- …mnants of those offerings, blue being the predominating colour if the  **shrine**  be Musalman, and red if it be Hindu.… (Results p.119 §228)
+- …The  **shrine**  to Hhumia is made o! ti\ e brie ks. 1i\ e culms of the sacred grass a… (Results p.120 §230)
+- … grounds; it is commonly selected to mark the abode or to shelter the  **shrine**  of a deity, it is to it as a rule that rags are affixed as offerings,… (Results p.120-121 §233)
+- …But besides these, every  **shrine** , Hindu and Musalman, small and great, has its fairs held at fixed dat… (Results p.121-122 §235)
+- …he occasion of an eclipse, those of Bab a Farid at Pak Pattan, and of  **Sakhi Sarwar**  at Nio*aha are attended by very many thousands of people, and elabora… (Results p.121-122 §235)
+- …A favourite situation for a  **shrine**  is a forest, a mountain peak, a lake, a cave, or a waterfall; but alm… (Results p.122-123 §237) [hills_generic]
+- … Kala Bir, Nar Singh, the Paris or fairies, and the like, who have no  **shrines**  or visible signs, but are feared and propitiated in various ways.… (Results p.122-123 §237)
+- …heir rivals in the plains, all Hindu, with the doubtful exceptions of  **Guga**  Pir already described in section 223, and of Jamlu, a demon of Malana… (Results p.123 §238) [hills_generic;plains_generic]
+- …rivals in the plains, all Hindu, with the doubtful exceptions of Guga  **Pir**  already described in section 223, and of Jamlu, a demon of Malana in … (Results p.123 §238) [hills_generic;plains_generic]
+- …er itself underthename of Khwaja Khizr ( H ' C section 217) or Zindah  **Pir** , the " living saint;… (Results p.124 §240)
+- …The most considerable among these are the  **Sultanis**  or followers of Sakhi Sarwar, already described in section 221.… (Results p.124-125 §241)
+- …The most considerable among these are the Sultanis or followers of  **Sakhi Sarwar** , already described in section 221.… (Results p.124-125 §241)
+- …Somewhat similar to the  **Sultanis**  described in section 221 are the Shams is of the Panjab 2.… (Results p.125 §243)
+- …Yet Lil Das was a Musalman, is considered to be a  **Pir** , and the greater number of his followers in Mewat proper at least are… (Results p.126 §245)
+- …Small  **shrines**  are erected in the fields to propitiate the deities and obtain an abu… (Results p.129 §251)
+- …They revere  **serpents**  and the Lingam or Priapus, and in many parts ordinarily worship in Hi… (Results p.132-133 §256)
+- …r several years these people did nothing worse than defile or destroy  **shrines**  and idols, and murder butchers and others whom they suspected of slau… (Results p.139-140 §266) [ambala;firozpur]
+- …e of Multan voluntarily elected a Qureshi and director of a Mahomedan  **shrine**  as their chief, only to be superseded at once by the Langah dynasty o… (Results p.144 §275) [multan]
+- …Indeed the same may be said of  **Sakhi Sarwar** , who probably lived at least a century earlier.… (Results p.144 §275)
+- …The local saints and deities still have their  **shrines**  even in villages held wholly by Musalmans, and are still regularly wo… (Results p.144-145 §276)
+- …gs of '.worship are en'tirely diverted from the Divine Being to their  **Pirs**  or spiritual guides, for whom they have an excessive "Reverence.… (Results p.145 §277)
+- …Every, person.has a  **Pir** .… (Results p.145 §277)
+- …It is not necessary that a  **Pir**  should he of known piety - many, indeed, are notorious for "their imm… (Results p.145 §277)
+- …To obtain disciples all that is necessary is that a  **Pir**  should have the reputation of being able to procure " the objects of … (Results p.145 §277)
+- …A common way of"choosing a  **Pir**  is to write the names of the neighbouring Pirs upon " scraps of paper… (Results p.145 §277)
+- …ommon way of"choosing a Pir is to write the names of the neighbouring  **Pirs**  upon " scraps of paper and throw the scraps into water.… (Results p.145 §277)
+- …a pestilential horde of so-called Saiyads, "seekers after knowledge,"  **Pirs** , Mullas, and other men who call themselves holy, and who not only pre… (Results p.145 §277)
+- …om the barren and ungrateful hills around, " the Mullah and Kazi, the  **Pir**  and the Sayad, descended to the smiling vale, armed in a panoply of s… (Results p.145 §277) [plains_generic]
+- …ht of their brethren, fn that their territorywas blessed with no holy  **shrine**  at which they might worship, and that they had to be beholden to the … (Results p.145-146 §278)
+- …roat, they buried him honourably, they built over his bonesa splendid  **shrine**  at which they might worship him and implore his aid and intercession … (Results p.145-146 §278)
+- … Pathan* cspeciallv have the strongest possible beli.-f in saints and  **shrine** , and in the emou-v of pit-iini. - s 1 ..v.-s - and h i - h places.… (Results p.146 §279)
+- …In 1811-18 the  **Sultan**  of Turkey attacked them because, denying the existence of a visible I… (Results p.149-150 §286)
+- …y men, and illunn ination of, visits to, and prostration before their  **shrines** , and even go so far as to destroy the domes erected over their remain… (Results p.149-150 §286)
+- … Musalmans of these parts, who have the greatest belief in saints and  **shrines** , and in the efficacy of pilgrimage to groves and high places."… (Results p.149-150 §286)
+- …especiallv the minor ones, and offer at the o r d i n a r y H i n d u  **shrines** .… (Results p.155-156 §294)
+- …y worship and make offerings of fowls and the like at a small earthen  **shrine**  with a flag above it, which is dedicated to Lai Be"- or Bala Shah, th… (Results p.156 §295)
+- …They also worship the local saints, such as  **Sakhi Sarwar**  and Malang Shah, and venerate a mythical Guru of the name of Sans Mai… (Results p.156 §296)
+- …nable to identify the sovereign in question, who is also described as  **Sultan**  Shah Husen, King of Persia.… (Results p.196-197 §379)
+- …ry from the Kdra pass, which is the Gureha'ni northern border, to the  **Sakhi Sarwar**  pass a little to the north of Derah, which divides them from the Khos… (Results p.199 §382)
+- …axed insolent and revolted in alliance with the Gakkhars, and in 1547  **Sultan**  SaKm Sh3h Suri crushed the rebellion, and with it the tribe.… (Results p.209 §399)
+- …kha Khel removed the odium under which they suffered >f possessing no  **shrine**  at which to worship, by inducing a sainted man of the Kaka Khel to co… (Results p.217-218 §408)
+- …the Yusufzai drove them out into SwAt, where they found a refuge with  **SultAn**  Wais and presently became subjects of the advancing Yusufzai.… (Results p.220 §419)
+- …f Dehli, and the inhabitants chose Sheikh Yusaf, Kureshi, head of the  **shrine**  of Sheikh Bahauddin, as "Governor.… (Results p.227 §429) [dehli;multan]
+- …f and sent him to Dehli, and proclaimed himself king " with the title  **Sultan**  Kutabuddin.… (Results p.227 §429) [dehli]
+- … **Sultan**  Kutabaddin. 1445 to 1460.… (Results p.227 §429)
+- … The dynasty terminated with the capture of Multa'n, after a siege of  **Sultan**  Hussain . 1460 (extent of reign not known).… (Results p.227 §429)
+- … **Sultan**  Husain was made prisoner and died shortly after.… (Results p.227 §429)
+- … **Sultan**  Husain, . 1518101526.… (Results p.227 §429)
+- …heir ancestor was a Brahman Cha'rau from Bikaner who was converted by  **Sultan**  Samrin.… (Results p.227 §429) [multan]
+- …most the whole of ilaquas Mari, Mudki, Moliatsar, Bhui-hon, " Mehraj,  **Sultan**  Khan, and Bhudaur in this district, the whole of Faridkot, a great pa… (Results p.234 §434) [faridkot;nabha;patiala]
+- …say that their eponymous ancestor came from the Deccan in the time of  **Sultan**  Mamdih as commander of a force sent to suppress the insurrection of- … (Results p.249-250 §455) [sialkot]
+- …PEOPLE. commemorated in the tradition of thatmonarch ' s holocaust of  **serpents** .… (Results p.261-263 §492)
+- …er was to be obtainedj they have often shown little respect for Hindu  **shrines**  and temples; and when the sanctity of a threat" ened place has been u… (Results p.261-263 §492)
+- …estivals, and will not acknowledge that they pay any respect to Hindu  **shrines** .… (Results p.264-265 §492)
+- …Pirzadah, or descendants of a  **pir**  or Musalm,1n spiritual guide;… (Results p.278 §504)
+- …- Puja>i means really nothingbut an officiating priest at a temple or  **shrine** , and in the majority of cases would be aBrahman otfaqir.… (Results p.285 §514)
+- …But the Pujari of the  **shrines**  in the Kangra and Simla hills have grown into a distinct caste, compo… (Results p.285 §514) [kangra;simla]
+- …Those of the great  **shrines** , such as Jawalamukhi and BSwan, are Jalandhar 45 Hushyarpur. 15 calle… (Results p.285 §514) [hushyarpur;jalandhar]
+- …Mujawir is the hereditary guardian of a  **shrine** .… (Results p.286 §517)
+- …n Derah Ghizi, and are very possibly the attendants of the celebrated  **shrine**  of Sakhi Sarwar at Nig iha.… (Results p.286 §517)
+- …izi, and are very possibly the attendants of the celebrated shrine of  **Sakhi Sarwar**  at Nig iha.… (Results p.286 §517)
+- …Makhdum means the head of a  **shrine** , generally a descendant of the saint who presides over the management… (Results p.286 §517)
+- … title used to be almost confined to the heads of the more celebrated  **shrines** ; but it is now used by those of smaller shrines also, and by any who … (Results p.286 §517)
+- …f the more celebrated shrines; but it is now used by those of smaller  **shrines**  also, and by any who claim descent from any saint.… (Results p.286 §517)
+- …respectability; the members are generally collected in monasteries or  **shrines**  where they live quiet peaceful lives, keeping open house to traveller… (Results p.287 §520)
+- …ey generally have permanent head-quarters in some village, or at some  **shrine**  or temple where one of their order officiates.… (Results p.287 §520)
+- …The professed ascetics are called Sadhs i f H i n d u and  **Pirs**  if Musalman.… (Results p.287 §520)
+- …ir spiritual direction respectively to a Bairagi and Chishti guru and  **pir** .… (Results p.287 §520)
+- …e, the Faqir class generally have in their hands the custody of petty  **shrines** , the menial service of village temples and mosques, the guardianship … (Results p.287 §520)
+- …is.or Pirhais or Pirahis a? they nre often called, are the priests of  **Sakhi Sarwar**  Sulta'n, and have been already alluded to in section 221 in the chapt… (Results p.289 §523)
+- …fined to the central and sub-montane district-* and stutos, where the  **Sultani**  belief is most prevalent.… (Results p.289 §523) [firozpur;hills_generic;lahore]
+- …They go about beating a drum and begging in the name of  **Sakhi Sarwar** , and conduct parties of pilgrims to the shmie at Niga'ha.… (Results p.289 §523)
+- …They aUo receive the offerings of the local  **shrines** .… (Results p.289 §523)
+- …y to be found in the fact that the pilgrims to Nigaha call each other  **Pir**  bhra or " Saiut-b'rothers.… (Results p.289 §523)
+- …"Women who enter his  **shrine**  are said to be seized by violent pain as though they were being burnt… (Results p.289 §523)
+- … - The Qidiri are the followers of the celebrated Saiyad Abdul Qrfdir  **Pir**  Pastagi'r. whoso shrine is at "Baghdad; most of the Sunni divines of … (Results p.289 §523)
+- … followers of the celebrated Saiyad Abdul Qrfdir Pir Pastagi'r. whoso  **shrine**  is at "Baghdad; most of the Sunni divines of the North-West Frontier … (Results p.289 §523)
+- …" The Naqshbandia are followers of Khwajah  **Pir**  Muhammad Naqshband.… (Results p.289 §523)
+- …The Chishti,/tijtV.s are the followers of Banda Nawaz whos-  **shrine**  is at Kalbari,';i!: They worship by leaping up and gesticulating, and… (Results p.289 §523)
+- …ir earnings from these occupations by the offerings made at the local  **shrines**  of the malevolent godlings or of the Saiyads and other Musalman saint… (Results p.292 §528)
+- … for the Jogi is so impure that he will eat the offerings made at any  **shrine** .… (Results p.292 §528)
+- …nyas are supposed to be specially hound to make olVei ings to tirtjja  **Pir** , the great saint from the neighbourhood of Agroha, bears testimony to… (Results p.295 §533)
+- …to have married the eighteen snake-daughters of Raja Basak, and Gtiga  **Pir**  is the greatest of the snake-gods.… (Results p.295 §533)
+- … a very ancient and extensive town, and there worship at an ancestral  **shrine** .… (Results p.296-297 §537) [hills_generic;hushyarpur]
+- …After a successful foray they offer one-tenth of the proceeds at the  **shrine**  of Kali Devi.… (Results p.315 §582)
+- …They also reverence  **Guga**  Pir.… (Results p.318 §590)
+- …They also reverence Guga  **Pir** .… (Results p.318 §590)
+- …Cnanning suggests that these men may be the faqirs of the  **shrine** , of Shah Chokha, a saint much venerated by the Meos; . insomuch, that… (Results p.319-321 §596)
+- …They date the division from the time of  **Sultan**  Sher ShSh and his son' Salim Shin.… (Results p.327-328 §620)
+- …The Agaris are all Hindus, and are found in the  **Sultanpur**  tract on the common borders of the Dehli, Gurgaon, and Rohtak distric… (Results p.332 §638) [dehli;gurgaon;rohtak]
+- …retence of a desire for religious instruction, hang about mosques and  **shrines**  and lead an idle and profligate life Of the attendants in places of w… (Results p.394 §757)
+- …Besides this there is in the Jhang district a  **shrine**  of Pir Jahania who is supposed tohave the Ambala 3 5 - J power of car… (Results p.416-418 §828) [ambala;jalandhar;jhang]
+- …Besides this there is in the Jhang district a shrine of  **Pir**  Jahania who is supposed tohave the Ambala 3 5 - J power of caring lep… (Results p.416-418 §828) [ambala;jalandhar;jhang]
+- …onsiderable extraneous society drawn to the spot by the presence of a  **shrine**  of peculiar sanctity, by the existence of a centre of loc-1 commerce,… (Instructions p.3-4 §5)
+- … **Pir**  Muhammad, police Private schedule. sergeant. | .… (Instructions p.10-12 §17)
+- …onsiderable extraneous society drawn to the spot by the presence of a  **shrine**  of peculiar sanctity, by the existence of a centre of local commerce,… (Instructions p.24-26 §27)
+
+## deity / Sitala (smallpox goddess) (8; code: traditional)
+
+- …ornament on almost all the m i n o r H i n d u s h r i n e s. 210 The  **Sitala** , or small-pox goddess, also known as Mata, is the eldest ol a band ol… (Results p.115-117 §215)
+- … u s h r i n e s. 210 The Sitala, or small-pox goddess, also known as  **Mata** , is the eldest ol a band ol seven sist, TS luw hom tire pustulargroup… (Results p.115-117 §215)
+- …a,,,. whose small " r " nesgenerally cluster round the central one to  **Sitala** .… (Results p.115-117 §215)
+- …nd,.-hild en enormousnumbers of whom attend the shrines of renew n on  **Sitala**  s; t h.… (Results p.115-117 §215)
+- … **Sitala**  rues upon adonkey and gram,s given t 0 the donkeyand to his master th… (Results p.115-117 §215)
+- …They worship  **Mata** , whom they also call Kali Mai; but whether they refer to Kali Devi or… (Results p.318 §590)
+- …om they also call Kali Mai; but whether they refer to Kali Devi or to  **Sitala**  does not appear; most probably to the former.… (Results p.318 §590)
+- …y association with that impure beast the donkey, the animal sacred to  **Sitala**  the small-pox goddess, pollutes him; as also his readiness to carry m… (Results p.331-332 §631)
+
+## diet / barley (1; code: neutral)
+
+- …ey have -everal other MitgnUr cu toiin* r'-M-mbiii thoae of the Sitbi  **JaU**  already described.… (Results p.231 §432)
+
+## diet / opium / tobacco / hemp (24; code: neutral)
+
+- …The Sikh abstains from  **tobacco** , but substitutes spirits and narcotics; the Hindu may indulge in all;… (Results p.104-105 §198)
+- …He is consulted at night, the inquirer providing  **tobacco**  and music.… (Results p.119 §228)
+- …ife, refusing as a rule to accompany a sporting party; they look upon  **tobacco**  as unclean in all its forms; they bury their dead at full length, usu… (Results p.125 §242)
+- … feeling of personal superiority in their abstinence from the unclean  **tobacco** . *' They should have one form of initiation, the sprinkling of water … (Results p.137 §262)
+- …f the outward signs of the Singh, nor do they abstain from the use of  **tobacco** ; and they are sometimes called munna or shaven Sikhs.… (Results p.137-138 §263)
+- …s as often as Sikhs, and do not keep their hair uncut or abstain from  **tobacco**  3.… (Results p.137-138 §263)
+- …nimals only as had been killed by jatka or decapitation, abstain from  **tobacco**  in all its forms, never blow out flame or extinguish it with drinking… (Results p.138-139 §265)
+- … the Hindu by little but the li\e external si°ms, his abstinence from  **tobacco** , and his reverence for the Granth.… (Results p.138-139 §265)
+- …The pahul is very generally neglected, and the hair is cut and' **tobacco**  smoked even by professed Singhs.… (Results p.138-139 §265)
+- …hey have abandoned the outward signs of Singhs, and indulge freely in  **tobacco** .… (Results p.140 §268)
+- …hs; and those who have acquired a taste for the soothing influence of  **tobacco**  abstain from taking the pahul.… (Results p.142 §270)
+- …They disallow the smoking of  **tobacco**  as unlawful, and discountenance the use of rosaries or beads.… (Results p.149-150 §286)
+- …They take the pa hit I, abstain from  **tobacco** , wear long hair, and are, I believe, fairly strict Sikhs so far as ob… (Results p.156 §295)
+- …though perhaps somewhat too severely: " The ' oil. fodder, " clothes,  **hemp** , grass fibre, and silk, these six are best beaten; and the si venth i… (Results p.223-224 §424)
+- …The Amb£la Lodhas cultivate  **hemp**  largely, and work it up into rope.… (Results p.272-273 §492)
+- …The Mazbis take the pdhul, wear their hair long, and abstain from  **tobacco** , and they apparently refuse to touch night-soil, though performing al… (Results p.321 §598)
+- …bout, and if " these methods had not the desired result, give it some  **opium** .… (Results p.375-377 §710)
+- …animal sub-tanees." and makcis of hv thx and chilam* are classed as "  **tobacco**  manufactun<rs " under " workers in drinks and stimulanis." Thus it is… (Results p.380 §719)
+- …r carrying straw or fodder, the remainder being weavers of the coarse  **hemp**  sacking used for bags or matting.… (Results p.398 §786)
+- … **Tobacconists**  (No. 220) include 15 pipe-fillers and 341 makers and sellers of snuff… (Results p.399 §789)
+- …The figures are -very imperfect,  **tobacco**  for smoking being commonly sold by all petty grocers and especially b… (Results p.399 §789)
+- … petty grocers and especially by betel ariipdn sellers (No. 222), and  **tobacco**  tor snuff bypansdris (No. 143).… (Results p.399 §789)
+- …The dealers in narcotics (No. 221) are those who sell  **bhang** , opium, and similar drugs.… (Results p.399 §789)
+- …The dealers in narcotics (No. 221) are those who sell bhang,  **opium** , and similar drugs.… (Results p.399 §789)
+
+## diet / liquor / drink (64; code: neutral)
+
+- …The customs regulating eating,  **drinking** , and smoking together depend more upon caste than upon religion, and … (Results p.104-105 §198)
+- …Part I. - Introductory and Comparative. and  **drink**  without scruple from the hands of a Hindu, no Hindu will take cither … (Results p.104-105 §198)
+- … **Drinking**  is a enmmien vice in all ealel cotiitiees. ated the woot oof clastity… (Results p.105 §199)
+- …gly lax in their observance of all ceremonies and caste restrictions,  **drinking**  water from skin bags and even from the hands of a Musalman, carrying … (Results p.123-124 §239)
+- …rated by grand and difficult mountain ranges. - The name Deodar {Deva- **daru** ) means " the divine tree." It is applied to the Himalayan cypress (Cn… (Results p.123-124 §239) [hills_generic;lahul]
+- …The otl'.pnn- of  **sur** -h a marriage is called Argun, and an ' Argun will marry with a Lobar.… (Results p.129 §251)
+- …r path, are forbidden to move about or eat when the sun is down or to  **drink**  water without straining, and many of them wear a cloth over their mou… (Results p.132-133 §256)
+- … tobacco in all its forms, never blow out flame or extinguish it with  **drinking-water** , eat with the head covered, pray and recite passages of the Granth mo… (Results p.138-139 §265)
+- … great mass of the Sikh population belong to castes which may eat and  **drink**  together, even as Hindus.… (Results p.138-139 §265)
+- …understood that I reler onh to social intercourse, such as eating and  **drinking** .… (Results p.138-139 §265)
+- …f caste and of restrictions upon intermarriage, abstinence from meat,  **liquor**  and drugs, and comparatively free intercourse between the sexes.… (Results p.139-140 §266)
+- …" They maynot go into it or even  **drink**  water from a well in that village, for i t is shameful to takeanythin… (Results p.185-186 §357)
+- …Even her more distant.elder relations will not eat or  **drink**  from the house into which the girl is married. li though they do not … (Results p.185-186 §357)
+- …" broadly speaking, n o superior tribe will eat or  **drink**  from the hands or vessels of a n inferior one. or smoke its pipes.… (Results p.186-187 §358)
+- …" each caste will  **drink**  water from a metal vessel if previously scoured with earth (nidnjtui)… (Results p.186-187 §358)
+- …"pakki bread; but they will not  **drink**  or smoke from earthen vessels, or use the same pipe-stem, except with… (Results p.186-187 §358)
+- …, or Ror, while these three tribes themselves do not as a rule eat or  **drink**  " with any of the menial castes; and the following castes are absolut… (Results p.186-187 §358)
+- … the Durrani power, while the Lodi section gave to Dehli the Lodi and  **Sur**  dynasties.… (Results p.205 §398) [dehli]
+- …the 13th century, about the time of ShahaVuddfn Ghori, the Prangi and  **Sur**  tribes of the Lodi branch, with their kinsmen the Sarwini, settled in… (Results p.209 §399)
+- …n part of the district immediately under the Sulemins, the Pr3ngi and  **Sur**  holding T4nk and Ron", while the Sarwa'ni settled south of the Luni i… (Results p.209 §399)
+- …During the reign of the Lodi and  **Sur**  SulUns of Dehli (1450 to 1555 A.D.), the PrAngi and Sur tribes from w… (Results p.209 §399) [dehli;lahore]
+- … the Lodi and Sur SulUns of Dehli (1450 to 1555 A.D.), the PrAngi and  **Sur**  tribes from which these dynasties sprang, and their neighbours the Ni… (Results p.209 §399) [dehli;lahore]
+- …too weak to resist them -; and they expelled the remaining Prdngi and  **Sur**  from Tank, killing many, while the remainder fled into Hindustan.… (Results p.209 §399) [hills_generic]
+- …r nomad life 3, drove the SarwAni, already weakened by feuds with the  **Sur** , out of their country into Hindustan.… (Results p.209 §399)
+- …Non-Frontier Pathans. - During the Lodi and  **Sur**  dynasties many Patha'ns migrated to India, especially during the reig… (Results p.218 §413)
+- …ed to India, especially during the reign of Bahlol Lodi and Sher Sh£h  **Sur** .… (Results p.218 §413)
+- …are that they were originally Brazilians wLo The>bvGolU inadvertently  **drinking**  liquor placed outside a distiller's house in large vessels {got).… (Results p.238-239 §440)
+- …they were originally Brazilians wLo The>bvGolU inadvertently drinking  **liquor**  placed outside a distiller's house in large vessels {got).… (Results p.238-239 §440)
+- …Th  **chang** -e.lD their habits has lDd edwhich they paid PlO revenue because the S… (Results p.245 §448)
+- …tanding as the Jat, or perhaps slightly inferior; but the two eat and  **drink**  in common without any scruple, and the proverb says: " The Jat, Gujar… (Results p.264-265 §492)
+- …They 111" terman-y and eat and  **drink**  together out of the aiuno cooking pot, but uot out of the same dish o… (Results p.269-270 §492)
+- …The Ghirath, Bahti, and  **Chang**  (Caste N o. 29). - The Ghiraths fill much the same position in Kdngra… (Results p.272-273 §492) [hills_generic]
+- …With them 1 have included the Bahti and the  **Chang** , as it appears that one and the same people are known as Ghirath in K… (Results p.272-273 §492) [kangra]
+- …eople are known as Ghirath in Kangra. and as Bahti in the eastern and  **Chang**  in the western portion of the lower ranges.… (Results p.272-273 §492) [kangra]
+- …In the Amritsar division all the Ghiraths except 12S were returned as  **Chang** .… (Results p.272-273 §492) [amritsar]
+- …Both sexes are extremely addicted to  **spirituous**  drinks.… (Results p.272-273 §492)
+- …ate they are still thrifty,T - a Girth seldom wastes his substance in  **drink** .… (Results p.272-273 §492)
+- … suspicion of its having been watered by the latter, as they must not  **drink**  water at his hands!… (Results p.274-275 §496)
+- …" among themselves alone, eat flesh,  **drink**  wine, and are a debauched and pro1.274 " fligate set; the men are con… (Results p.285 §514) [kangra]
+- … traffic in cattle; being for the most part Hindus they will not sell  **liquor**  or meat; and being of fair social standing they do not sell vegetable… (Results p.293 §531)
+- …n theirs, he does not practise widow-marriage, and he will not eat or  **drink**  at their hands; and religious ceremonial and the degrees of caste pro… (Results p.293 §532)
+- …the other trading classes of the Western Pan jib; and eschew meat and  **liquor** .… (Results p.297-299 §540)
+- … of tiegroup just discussed, with the exception of the trade in meat,  **liquor** , and vegetables, the traffic in cattle, the carrying trade, and petty… (Results p.300-301 §545)
+- …The sellers of meat and  **liquor**  will be discussed under the head of miscellaneous artisans; and the g… (Results p.300-301 §545)
+- …ly oreserved their primitive integrity most completely, Brahmans will  **drink**  from the hands of very many people from whose hands they will not eat… (Results p.307-308 §566) [hills_generic]
+- …A I.am,lltsia would not  **drink**  water " from the hands of an ordinary Chamar unless he becomes a Sikh… (Results p.307-308 §566)
+- …They claim descent from one Bhagirat who vowed never to  **drink**  twice out of the same well, and so dug a fresh.one every day till one… (Results p.310 §573)
+- …They still hold a good social ** position, for Rajputs will eat -and  **drink**  from their hands, and they" are the most trusted guards in the Jaipur… (Results p.315 §582)
+- …ical Agent of Alwar, issued orders placing the Chaukidari Minas under  **sur** " veillance; and under Major Cadell's direction lists of them have bee… (Results p.315 §582)
+- …His social standing is in one respect high; for all will  **drink**  at his hands.… (Results p.327 §617)
+- …All Hindus  **drink**  at their hands, - a sufficient proof that they are true Jhinwars by c… (Results p.327-328 §620)
+- …e is called in the west of the Panjab, is the distiller and seller of  **spirituous**  liquors.… (Results p.337 §648)
+- … in the west of the Panjab, is the distiller and seller of spirituous  **liquors** .… (Results p.337 §648)
+- …nd that whether they abstain from touching carcasses or not, all eat,  **drink**  and intermarry on equal terms.… (Results p.338 §650)
+- …self a Dagi, and men calling themselves Kolis said they would eat and  **drink**  with him, " They said be was a Chamar merely because he made shoes, o… (Results p.338 §650)
+- …a, anoose; and that their original occupation is that of climbing the  **toddy**  palm by means of a noose and making toddy.… (Results p.342 §662)
+- …ion is that of climbing the toddy palm by means of a noose and making  **toddy** .… (Results p.342 §662)
+- … and stagnant pools, the water of which latter is not seldom his only  **drink** .… (Results p.355-357 §678)
+- …g in later yeavs points only to the greater unhealthiness of the life  **sur** " ronndings and occupations of women than of men.… (Results p.375-377 §710)
+- …ord, the gdndl being the distiller of essential oils as distinct from  **spirituous**  extracts.… (Results p.395 §759)
+- …ber right, the fast view of the origin of goitre is that it is due to  **drinking**  water flowing through " magnesious lime-stone tracts impregnated with… (Results p.411 §818)
+- …es with whom " I have conversed on the point attribute the disease to  **drinking**  the water of the ravines or " kliails" as they are locally termed, an… (Results p.411 §818)
+- …common, if not exclusively found in villages of which the inhabitants  **drink**  ravine water and not well water.… (Results p.411 §818)
+- …No " doubt in Switzerland and Derbyshire also the people  **drink**  largely of the water of mountain streams, so possibly the disease in … (Results p.411 §818) [hills_generic]
+
+## diet / maize (1; code: neutral)
+
+- …etimes nothing at all: " and " A Rajput's " wedding is like a fire of  **maize**  stalks; great rolling of drums, and very little to eat.… (Results p.250-252 §456)
+
+## diet / meat / beef / carrion (83; code: neutral)
+
+- …ndu venerates the cow, will not kill animals, and often abstains from  **meat** ; the Sikh is still more fanatical in his reverence for the cow, but k… (Results p.104-105 §198)
+- …hist and Jain scrupulously respect all animal life; all alike look on  **carrion** , on all vermin such as jackals and foxes, and on lizards, turtles, an… (Results p.104-105 §198)
+- …hood; and the filthy Aghori, smeared with human ordure and feeding on  **carrion**  and even on human carrion 3, is still a Hindu.… (Results p.114 §213)
+- …i, smeared with human ordure and feeding on carrion and even on human  **carrion**  3, is still a Hindu.… (Results p.114 §213)
+- … observances of their religion, and, unlike other Hindus who will eat  **meat**  at all, they scrupulously abstain from the flesh of animals killed af… (Results p.117 §221)
+- …r Hindus who will eat meat at all, they scrupulously abstain from the  **flesh**  of animals killed after the Sikh fashion by the jatka or single strok… (Results p.117 §221)
+- …d often will not grow onions or turnips, as thev taste si rone-- like  **meat**  which is forbidden to him.… (Results p.120 §231)
+- …In the east he will not eat  **meat** ; but I believe that in the Panjab proper the prohibition extends to w… (Results p.120-121 §233)
+- …ship is n o t d y i n g o u t V Both men and women of ail classes eat  **meat** , with the exception of widows; spirits and fermented liquids are comm… (Results p.123 §238)
+- …alman, carrying about and eating food cooked at a public oven, eating  **flesh**  in company with Musalmans, shaving the choti ox scalp-lock, selling v… (Results p.123-124 §239)
+- … relieve him; that all evil sprang from the lusts and longings of the  **flesh**  and of the fleshly mind; that peace consisted in final release from t… (Results p.128 §249)
+- …- bones are used, and offerings are made to the Buddhas in which even  **meat**  is included, though one of the precepts most rigidly insisted on by G… (Results p.128-129 §250)
+- …The people eat the  **flesh**  of dead animals, but will not kill for food.… (Results p.129 §251)
+- …The people eat the flesh of  **dead animals** , but will not kill for food.… (Results p.129 §251)
+- …dhism than Brahmanism." They maintained Buddhist monasteries, abjured  **beef** , and " i n ca-e of seven- olne--, \ c, III. eall in " both Lamas and … (Results p.130-131 §254) [lahul]
+- …g, but recommended as a higher rule than either total abstinence from  **flesh** .,In short he attacked nothing, he condemned nobody; but he sought to … (Results p.136 §260)
+- …He encouraged his followers to eat  **flesh** , as giving them strength and daring;, he substituted zeal in the caus… (Results p.136-137 §261)
+- …l cleanliness, especially in the hair, and practise ablution, eat the  **flesh**  of such animals only as had been killed by jatka or decapitation, abs… (Results p.138-139 §265)
+- …tion of caste and of restrictions upon intermarriage, abstinence from  **meat** , liquor and drugs, and comparatively free intercourse between the sex… (Results p.139-140 §266)
+- …, and that animal life is to be scrupulously respected and the use of  **flesh**  as food abandoned.… (Results p.140 §267)
+- …iness of young men t o kill it." ' Akhund: Aklnind! hen- U a dish \ "  **meat** !" " There are myself, my son, and Mulla Akbar ready to cat it." " Akh… (Results p.145-146 §278)
+- …these two classes, as many of those who follow impure occupations eat  **carrion**  andthe leavings of others, while not a few of thosewho live on vermin… (Results p.155 §293)
+- …orkers in leather, are impure in tlu sight of Hindusbecausetheyeatthe  **flesh**  of cows and of dead animals, andwork in leather which is unclean.… (Results p.155-156 §294)
+- …e impure in tlu sight of Hindusbecausetheyeatthe flesh of cows and of  **dead animals** , andwork in leather which is unclean.… (Results p.155-156 §294)
+- … religions as utterly polluted because they remove night-soil and eat  **carrion**  and vermin and the leavings of other people.… (Results p.156 §295)
+- …ay between the Kutana and the ordinary Mahomedan Chuhra, will not eat  **carrion** , but this is not always so.… (Results p.156 §295)
+- … communion shall be held with outcasts, such as scavengers, eaters of  **carrion**  or vermin, and the like.… (Results p.176 §337)
+- …hild is not considered a true Chibh, nor is the mother allowed to eat  **meat** .… (Results p.249-250 §455)
+- …pigs " returuing from the fields, and in the same manner barter their  **flesh**  for other necessaries of life.… (Results p.250-252 §456)
+- …se sons married a Bhotanti, or woman of Tibet, who fed him with yak's  **flesh** , so he and Ins children by her became I >agis.… (Results p.269-270 §492)
+- …The Hill Bralimans univ ersally eat  **meat** , from which the Brahmans of the plains, except perhaps in the extreme… (Results p.283-285 §512) [plains_generic]
+- …He eats  **flesh**  in the hills, and perhaps in some parts of the plains also.… (Results p.283-285 §512) [hills_generic;plains_generic]
+- …" among themselves alone, eat  **flesh** , drink wine, and are a debauched and pro1.274 " fligate set; the men … (Results p.285 §514) [kangra]
+- …n cattle; being for the most part Hindus they will not sell liquor or  **meat** ; and being of fair social standing they do not sell vegetables; but w… (Results p.293 §531)
+- …They indulge freely in  **meat**  and wine, and in habits, customs, and social position resemble very c… (Results p.296-297 §537)
+- … so than the other trading classes of the Western Pan jib; and eschew  **meat**  and liquor.… (Results p.297-299 §540)
+- …ehands of tiegroup just discussed, with the exception of the trade in  **meat** , liquor, and vegetables, the traffic in cattle, the carrying trade, a… (Results p.300-301 §545)
+- …The sellers of  **meat**  and liquor will be discussed under the head of miscellaneous artisans… (Results p.300-301 §545)
+- … same as Oartmdr, a class of faqirs who thrust iron spikes into their  **flesh** .… (Results p.305-307 §558)
+- …ads they would cease to hunt and eat vermin; but they would still eat  **carrion** , they would still plait grass, and beinowhat they were, the filthiest… (Results p.307 §565)
+- …of their Hindu neighbours, but being still specially con. cerned with  **dead animals** , continued to eat carrion: we should then have the Chamar or tanner a… (Results p.307 §565)
+- …being still specially con. cerned with dead animals, continued to eat  **carrion** : we should then have the Chamar or tanner and leatherworker.… (Results p.307 §565)
+- …And finally if, desiring to live cleanly, they gave up eating  **carrion**  and working in leather and took to weaving, which is (I know not why,… (Results p.307 §565)
+- …e of the vagrant castes have like the Bawaria abandoned the eating of  **carrion**  and become hunters of higher game, though not perhaps quite relinquis… (Results p.307-308 §566)
+- … animals, including the pig and the lizard, and most of them will eat  **carrion** .… (Results p.312 §575)
+- …ti of Bikiner who trace their origin to Biddwar in Jaipur, do not eat  **carrion** , disdain petty theft but delight in crimes of violence, will not stea… (Results p.312 §575) [dehli;firozpur;sirsa]
+- …hat they have proceeded from the Dhanaks, though they do not eat dead  **carcasses**  as the Dhanaks do.… (Results p.312-313 §576)
+- …They do not keep donkeys nor eat  **beef**  or carrion, and they worship the ordinary village deities, but especi… (Results p.312-313 §576)
+- …They do not keep donkeys nor eat beef or  **carrion** , and they worship the ordinary village deities, but especially Babaji… (Results p.312-313 §576)
+- …Christie says " What  **beef**  is to the Hindu and pork to the Musalmin, horse-flesh is to the Aheri… (Results p.312-313 §576)
+- …stie says " What beef is to the Hindu and pork to the Musalmin, horse- **flesh**  is to the Aheri ".… (Results p.312-313 §576)
+- … eating all sorts of wild animals, both clean and unclean, and eating  **carrion** .… (Results p.313 §577)
+- …imals, pigs and fowls; and they and the leather-workers alone eat the  **flesh**  of animals that have died of disease or by natural death.… (Results p.319-321 §596)
+- …of this change of occupation they must relinquish the habit of eating  **carrion** .… (Results p.319-321 §596)
+- …He claims the  **flesh**  of such de jnals as do not divide the hoof, the cloven-footed belongi… (Results p.319-321 §596)
+- …the Musalman Chuhra continues to be called Chiihra so long as he eats  **carrion**  or removes night-soil, and is only promoted to the title of Musalii o… (Results p.321 §599)
+- …on the bank of the lower Indus, have given up scavengering and eating  **carrion** , and taken to making ropes and working in grass and reeds; though the… (Results p.321 §599)
+- …They take the hides of all  **dead cattle**  and the flesh of all cloven-footed animals, that of such as do not di… (Results p.322 §604)
+- …They take the hides of all dead cattle and the  **flesh**  of all cloven-footed animals, that of such as do not divide the hoof … (Results p.322 §604)
+- …asi Chamars have abandoned leather-work for the loom; they do not eat  **carrion** , and they occupy a much higher position than the Hindu Chamars, thoug… (Results p.324 §606)
+- …The Julaha does not work in impure leather, he eats no  **carrion** , he touches no carcases, and he is recognised by both Hindu and Musal… (Results p.325 §612)
+- …ha does not work in impure leather, he eats no carrion, he touches no  **carcases** , and he is recognised by both Hindu and Musalma'n as a fellow believe… (Results p.325 §612)
+- …hters after the Mahomedan fashion, dresses the carcase, and sells the  **meat** .… (Results p.335 §646)
+- …agi is that it is derived from dag cattle, because they drag away the  **carcasses**  of dead 11 oattle and also eat the flesh.… (Results p.338 §650)
+- …cause they drag away the carcasses of dead 11 oattle and also eat the  **flesh** .… (Results p.338 §650)
+- …en a Kanet turns round on him and asks him whether he does nut " drag  **carcasses** ; and on his saying be does the Kanet alleges he is a Dagi, and the wo… (Results p.338 §650)
+- …either Dagis or '* Kolis, and that whether they abstain from touching  **carcasses**  or not, all eat, drink and intermarry on equal terms.… (Results p.338 §650)
+- …tion, I would reason that once all the lower caste* in Kulu ate " the  **flesh**  of cattle, but as Hindu ideas got a firmer footing, the better off re… (Results p.338 §650) [kulu]
+- …their infevioritv and ascribe it to " their being defiled by touching  **flesh** .… (Results p.338 §650) [kangra;kulu]
+- …arate from the Dagis in that direction, that is from those that touch  **dead cattle** .… (Results p.338 §650)
+- …" They do not touch  **carcasses** , probably because they have a profession of their own and are richer;… (Results p.338 §650)
+- …to associate with the Barhai of Kulu, who does not scruple to eat the  **flesh**  of dead animals.… (Results p.338 §650) [kulu;plains_generic]
+- …ate with the Barhai of Kulu, who does not scruple to eat the flesh of  **dead animals** .… (Results p.338 §650) [kulu;plains_generic]
+- …Most Dagis will eat the  **flesh**  of bears, leopards, or latigiir monkeys.… (Results p.338 §650)
+- …All except the Lobars cat " the  **flesh**  of cattle who have died a natural death.… (Results p.338 §650)
+- …eir ancestor, who married a Tibetan woman, having taken to eating the  **flesh**  of the Yak, which, as a sort of ox, is sacred to Hindus; and he think… (Results p.341 §657)
+- …So too are all the outcast menials, who eat  **carrion**  and the flesh of diseased animals, and are generally, excepting perha… (Results p.351 §673)
+- …So too are all the outcast menials, who eat carrion and the  **flesh**  of diseased animals, and are generally, excepting perhaps the Chamar,… (Results p.351 §673)
+- …ing arranged in this list in order, with respect to the number of the  **carrion-eating**  castes among the population.… (Results p.416-418 §828)
+- …Is it possible that the feeding on  **dead animals**  and such beasts as jackals and foxes has anything to do with the dise… (Results p.416-418 §828)
+- …are not only more numerous in the villages than in the towns, but eat  **carrion**  more largely in the former than in the latter.… (Results p.416-418 §828)
+- …Now the proportion of  **carrion-eater** > among the Sikhs is exceedingly small, while among Hindus a> classed … (Results p.418-420 §831)
+- …ern divisions the Hindus are almost wholly commercial, and include no  **carrion-eaters** .… (Results p.418-420 §831)
+
+## diet / milk / ghi (38; code: neutral)
+
+- …P a n jab, agricultural producebeing largely supplementedby clarified  **butter** , wool, hides and barilla.… (Results p.7 §20)
+- …Sep  **ghee** , cog : ie ee eee ee eee i 8 18g.… (Results p.96-98 §188)
+- …erings are made as are pure food to a Hindu, cakes or sweets fried in  **ghi** , and the like; they are very generally made on a Sunday, and they are… (Results p.115-117 §215)
+- …but on Sunday the people abstain from salt, and they do nut set their  **milk**  as usu al to makebutter from, but make rice milk of it and give a por… (Results p.115-117 §215)
+- …hey do nut set their milk as usu al to makebutter from, but make rice  **milk**  of it and give a portion to the Ur.ihmans.… (Results p.115-117 §215)
+- …Whena cow or buffalo is lirst bought, or when she first gives  **milk**  after c-alviiu the first five streams of milk drawn from her are allo… (Results p.115-117 §215)
+- …or when she first gives milk after c-alviiu the first five streams of  **milk**  drawn from her are allowed to fall on the ground in honour ol the dei… (Results p.115-117 §215)
+- …Women often take their chi Idren totheshrine on Sundays; andthe first  **milk**  of a cow or buffalo is always ottered there '.… (Results p.115-117 §215)
+- …s may be seen with rows of small hemispherical depressions into which  **milk**  and Ganges water are poured, and by which lamps are lit and Brahmans … (Results p.118 §226)
+- …very famous hero of this sort is Teja, a Jat of MewaY, who was taking  **milk**  to his aged mother when a snake caught him by the nose.… (Results p.118 §226)
+- …He begged to be allowed first to take the  **milk**  to the old lady, and then came back to be properly bitten and killed.… (Results p.118 §226)
+- …A  **butter-lamp**  is lighted, the music plays, the diviner sometimes lashes himself wit… (Results p.119 §228)
+- …No horned cattle or anything appertaining to them, such as  **butter**  or leather, must be bought or sold on Saturday or Sunday; and if one … (Results p.121 §234)
+- …t a solemn procession conducts a buffalo skull, a lamb, siras sticks,  **butter-milk** , fire, and sacred grass to the boundary, over which they are thrown, … (Results p.121 §234)
+- …he women begin to pick the cotton they go round the field eating rice- **milk** , the first mouthful of which they spit on to the field toward the wes… (Results p.121 §234)
+- …Rice- **milk**  is then given to t h e B r a h m a n s, andthe bullocks havetheirhorn… (Results p.121-122 §235)
+- …But sugar,  **butter** , milk, fruits and wild seeds, andanythingthat is not technically " gr… (Results p.121-122 §235)
+- …But sugar, butter,  **milk** , fruits and wild seeds, andanythingthat is not technically " grain " … (Results p.121-122 §235)
+- …condemned, and instituted the parshdd or communion, in which cakes of  **butter** , flour, and sugar are made and consecrated with certain ceremonies wh… (Results p.138-139 §265)
+- … ' reputed purifying influences of fire, especially as exercised upon  **ghi**  and sugar,;nid the superior cleanliness of metal over earthen " vesse… (Results p.186-187 §358)
+- …Their chief and favourite article of food is  **buttermilk** ; the consumption of wheat among them is very inconsiderable." Mr.… (Results p.261-263 §492)
+- …orest*, and maintain " their existence exclusively by the sale of the  **milk** , ghee, and other produce of their heids.… (Results p.267 §492)
+- …, and maintain " their existence exclusively by the sale of the milk,  **ghee** , and other produce of their heids.… (Results p.267 §492)
+- …g with basket* on their " beads, with little earthen pots filled with  **milk** , butter-milk and ghee, each of these pots containing the proportion r… (Results p.267 §492)
+- … basket* on their " beads, with little earthen pots filled with milk,  **butter-milk**  and ghee, each of these pots containing the proportion required tor a… (Results p.267 §492)
+- …r " beads, with little earthen pots filled with milk, butter-milk and  **ghee** , each of these pots containing the proportion required tor a " day's … (Results p.267 §492)
+- …n of their fields, the Girth " women carry wood, vegetables, mangoes,  **milk**  and other products to the markets lor sale; many sit half the day wra… (Results p.272-273 §492)
+- …It is said that Hindus will buy pure  **milk**  from the Musalman Ghosi, but will reject it if there is any suspicion… (Results p.274-275 §496)
+- … a special offering to Rahu made by a sick " person, who puts gold in  **ghi** , looks at his face in it, and gives it to a Gujarati, or who weighs h… (Results p.283-285 §512)
+- … - The Dabgar is the man who makes the raw hide jars in which oil and  **ghi**  are carried and stored.… (Results p.324-325 §609)
+- …It does not depend on the got, nor on considerations of common  **milk**  as among " Mnsalmans.… (Results p.367-368 §699)
+- …n hardly b e said to be agriculturists at all; while if they are, the  **milk** -sellers which are shown below a s workers and dealers in food should … (Results p.384-385 §729)
+- …in towns, or at any rate such of them as are not agriculturists, sell  **milk**  and butter or ghi, and these Part II. - Detailed Notes of the several… (Results p.398-399 §787)
+- … or at any rate such of them as are not agriculturists, sell milk and  **butter**  or ghi, and these Part II. - Detailed Notes of the several Groups of … (Results p.398-399 §787)
+- … rate such of them as are not agriculturists, sell milk and butter or  **ghi** , and these Part II. - Detailed Notes of the several Groups of Occupat… (Results p.398-399 §787)
+- …The sale of  **milk**  affords occupation to a considerable number of women.… (Results p.398-399 §787)
+- …ings, biscuits, and the like, and 1,686 as preparing food cooked with  **ghi**  or salt; but the great mass are returned under the generic term hahcd… (Results p.399 §788)
+- …jarniaker (No. 233) is the dabgar who makes the jars in which oil and  **ghi**  are kept.… (Results p.399 §791)
+
+## diet / millets (1; code: neutral)
+
+- …Nuw  **bajra**  is sown only in sandy soil.… (Results p.413-415 §822)
+
+## diet / rice (13; code: neutral)
+
+- …and they do nut set their milk as usu al to makebutter from, but make  **rice**  milk of it and give a portion to the Ur.ihmans.… (Results p.115-117 §215)
+- …hen the women begin to pick the cotton they go round the field eating  **rice** -milk, the first mouthful of which they spit on to the field toward th… (Results p.121 §234)
+- … this areputthe churn-staff and five whole sugarcanes, andsomeparched  **rice**  anda lighted lamp in the middle.… (Results p.121-122 §235)
+- …owherds are then called in, and they salute the whole andare fed with  **rice**  and sweets.… (Results p.121-122 §235)
+- … **Rice** -milk is then given to t h e B r a h m a n s, andthe bullocks havethei… (Results p.121-122 §235)
+- … the Katoch the workman gets co:irse flour, and the flat*' terer fine- **rice** .** The Katoch claim to form a third section of the great Rajpdt stock… (Results p.252-254 §457)
+- …There " is a common saying that there are 360 varieties of  **rice** , and that the sub-divisions ot the Girths are equally extensive, the … (Results p.272-273 §492)
+- … the anulo y " arising from the Girths being the usual cultivators of  **rice** .… (Results p.272-273 §492)
+- …They are essentially agricultural, and the proverb says: - " As " the  **rice**  bends in the ear the Ghirath lifts his head." Their social position i… (Results p.272-273 §492)
+- …; though of course all classes work for pay at harvest time, when the  **rice**  is being planted out, and so forth.… (Results p.327 §618)
+- …Of the grain -dealers (No. 204) 100 are returned as dealing in  **rice**  and 313 in pulses, while all the female flomvdealers are sellers of s… (Results p.399 §788)
+- …The figures include 3,450 male and 2,711 female  **rice** -busker's, 50 men and 858 women employed in splitting pulse, and 13 me… (Results p.399 §788)
+- …," 21 people returned as selling coffee, and 37 makers and'sellers of  **rice** -water and sherbets.… (Results p.399 §789)
+
+## diet / wheat (12; code: neutral)
+
+- …he husbandmen of the Panjab furnish to the English market supplies of  **wheat**  already considerable and yearly increasing in magnitude.… (Results p.4 §3)
+- …Butthough some of the finest  **wheat**  in the world is grown on the wells of the western thai, theproportion… (Results p.6-7 §19)
+- …In the fertile and populous central districts "  **wheat**  sold at from ih to 2k seers for the "rupee, the people fled to Hindus… (Results p.51 §117) [peshawar]
+- …The cattle died,  **wheat**  rose to 8 seers per rupee, and the people followed their cattle; whil… (Results p.51 §118)
+- …the present day are rendered possible by the connection of the Panjab  **wheat**  fields with the markets of India and of the world.… (Results p.55 §127)
+- …I give below the average prices of  **wheat**  and gram in the Panjab in pounds per rupee from 1841 to 1880, with fi… (Results p.55 §127)
+- …A rupee became " worth eight annas, grain sold as pistachio nuts and  **wheat**  as raisins.… (Results p.56 §128)
+- …"  **Wheat**  rose to from 8 to 9 seers per rupee, nearly ten million persons recei… (Results p.56 §128)
+- …Or the diviner waves  **wheat**  over the patient's body, by preference on Saturday or Sunday: he then… (Results p.119 §228)
+- …chief and favourite article of food is buttermilk; the consumption of  **wheat**  among them is very inconsiderable." Mr.… (Results p.261-263 §492)
+- …Many Gadis cultivate the "winter crops or  **wheat**  in Kangra, and returning with their flocks grow the summer or rain cr… (Results p.275 §498) [kangra]
+- … who work mills driven by bullocks; and 22 men and 10 women who pearl  **wheat** .… (Results p.399 §788)
+
+## disease / cholera (14; code: neutral)
+
+- …reaterseveritydevastatedthesame tract, andbrought in its train fever,  **cholera** , and small-pox.… (Results p.56 §128)
+- …hole Province by a " terrible epidemic of a very fatal fever " and by  **cholera** .… (Results p.56 §128)
+- … **Cholera**  very genera! and fatal; worst in Amritsar, then kohatj Hissyr, Sirsa,… (Results p.56-58 §129) [amritsar;firozpur;gurgaon;hazara;sirsa]
+- …Small-pox and  **cholera** ; great mortality almost all over the Province.… (Results p.56-58 §129)
+- … **Cholera**  in Dehli division.… (Results p.56-58 §129) [dehli]
+- … **Cholera**  to north-west, centre, and in east.… (Results p.56-58 §129)
+- …Fever, small-po\, and  **cholera**  epidemics; worst in all districts east of Lahore except Hissar divisi… (Results p.56-58 §129) [hissar;jhelum;lahore]
+- …of kind, and the liability of oriental countries to scourges, such as  **cholera**  and small-pox, which are happily almost unknown in Europe; and it fol… (Results p.58-59 §131)
+- …10 1812 Severe. famine is followed by virulent epidemics of fever and  **cholera** , the Slight. .S17 5 old and the young die, literally like flies in au… (Results p.58-59 §131)
+- …It must be remembered "that it is fever, not  **cholera** , that kills our Panjabis, as a reference to Abstract No. 21 on page 5… (Results p.98 §190)
+- …db, of which four millions were ascribed to fever and only 100,000 to  **cholera** .… (Results p.98 §190)
+- …Nor has any epidemic of  **cholera**  or fever carried off many of the inhabitants.… (Results p.99-101 §192)
+- …r social standing seems to be about that of a low-class Rajput; 1,627  **Cholera**  theyare practically all Musalmans.… (Results p.261-263 §492)
+- …In September and October 1 had to move the office to Amritsar, as the  **cholera**  then raging at Lahore so demoralised the men that they could not work… (Operations p.51-52 §931) [amritsar;lahore]
+
+## disease / consumption / lung disease (3; code: neutral)
+
+- …Their chief and favourite article of food is buttermilk; the  **consumption**  of wheat among them is very inconsiderable." Mr.… (Results p.261-263 §492)
+- … which are not poor the women grind all the com m|uifed lor the day*s  **consumption** .… (Results p.387-389 §740)
+- … **Consumption**  of schedules. - The numbcr of schedules supplied to the various Distr… (Operations p.60-61 §946) [firozpur;gujranwala;lahore]
+
+## disease / epidemic (generic) (42; code: neutral)
+
+- …wereapparently confined to the east of the Province, where in 1841 an  **epidemic**  of fever reached such a height that " the crops died standing for wan… (Results p.51 §118)
+- … The famine was followed throughoutthe whole Province by a " terrible  **epidemic**  of a very fatal fever " and by cholera.… (Results p.56 §128)
+- …Some  **sickness**  and murrain.… (Results p.56-58 §129)
+- …Terrible  **epidemic**  of fever.… (Results p.56-58 §129)
+- …Health very good, and remarkaf,' - free-V- from  **epidemics** .… (Results p.56-58 §129)
+- …Health much improved, bu. till in of fever  **epidemic** .… (Results p.56-58 §129)
+- …Bad fever  **epidemics** .… (Results p.56-58 §129)
+- …" Unprecedented and excessive mortality." Terribk- fever  **epidemic** , worst in central an I sub-montane districts.… (Results p.56-58 §129) [hills_generic]
+- …" A calamitous year, with unprecedented  **sickness** , poor harvests, slackness of trade, and great though not universal di… (Results p.56-58 §129)
+- …Terrible fever  **epidemic**  in all districts east of Lahore except Hissar division.… (Results p.56-58 §129) [hissar;lahore]
+- …Fever, small-po\, and cholera  **epidemics** ; worst in all districts east of Lahore except Hissar division, and in… (Results p.56-58 §129) [hissar;jhelum;lahore]
+- …alth fairly good, though fever general as result of past distress and  **epidemic** , Panjab Northern State Railway opened Pindi to Attak (63 miles).… (Results p.56-58 §129)
+- …'. 20 are peculiarly liable to  **epidemic**  disease.… (Results p.58-59 §131)
+- …2 Moderate 19 = 10 + 9 10 1812 Severe. famine is followed by virulent  **epidemics**  of fever and cholera, the Slight. .S17 5 old and the young die, liter… (Results p.58-59 §131)
+- …easons follow; the population, purged of its weak 1S69 Terrible 9 and  **sickly**  elements, exhibits a marvellous recuperative facultv, .S77 Moderate a… (Results p.58-59 §131)
+- …till the swing of the pendulum bring-, with it a return of famine and  **pestilence** .… (Results p.58-59 §131)
+- …d not reach actual famine pitch, has been succeeded by three years of  **sickness** , war, agricultural distress, and high prices, - which last, though a … (Results p.59-61 §132)
+- …low rate of increase is extraordinary, and seems to point to the same  **unhealthiness**  and infecundity as results of extensive canal irrigation of which I s… (Results p.96-98 §188) [dehli;muzaffargarh]
+- …ed fa} their surplus population; but they have suffered terribly from  **sickness**  and somewhat less severely from drought during the 13 years since the… (Results p.96-98 §188) [hills_generic]
+- …sold), of haggard cultivators wading in the swamps and watching their  **sickly**  crops, or attempting to pasture their bony cattle on the unwholesome … (Results p.96-98 §188)
+- …Nor has any  **epidemic**  of cholera or fever carried off many of the inhabitants.… (Results p.99-101 §192)
+- …Puri, ig an T t 11. offerines are made; and if the  **epidemic**  has once seized upon a village all worship,s discern HUH d t d U h e … (Results p.115-117 §215)
+- …ten under the name of Bandela, all over Northern India, especially in  **epidemics** .… (Results p.118 §226)
+- …The theory of the scapegoat obtains; and in times of great  **sickness**  goats will be marked after certain ceremonies, and let loose in the j… (Results p.119-120 §229)
+- …roduce of the field is set apart tor their s e, they are consulted in  **sickness**  and in health, they arcfeasted in sorrowand in joy; a n d t h o u g h… (Results p.122 §236)
+- …All misfortune or  **sickness**  is attributed to the malice of some local deity or saint, and the pri… (Results p.123 §238) [plains_generic]
+- …In the Hill States if  **epidemic**  attack or other misfortune befall a village, the soothsayer (section … (Results p.123 §238) [simla_hill_states]
+- …Lyall, " they IHVI- e -min rites\vhicb arc perform " in cases of  **sickness** , burial, &c.… (Results p.155-156 §294)
+- …d, the Gliinth is dark " and coarse featured; his body is stunted and  **sickly** ; goitre is fearfully prevalent anion*; bis race; and the reflection o… (Results p.252-254 §457) [jalandhar]
+- … disfigured -" hy goitre (which equally affects both sexes), dark and  **sickly**  in complexion, and with little or no hair on their faces.… (Results p.272-273 §492)
+- …ich they inhabit is a constant source of danger from its liability to  **epidemic**  disease." The Kashmiris have returned is 4 u " numerous sub-divisions… (Results p.303-305 §556) [amritsar]
+- …The trouble began in 1875 with a singularly  **unhealthy**  season, and in that year were begotten the children who were returned… (Results p.347 §668)
+- …The next year Was still more  **unhealthy** , especially in the hills and in the sub-montane, central, and Jamna d… (Results p.347 §668) [hills_generic]
+- …le the health, in 1879 at least, was even worse than in 1878, and the  **epidemic**  of fever spread to the Salt-range districts.… (Results p.347 §668)
+- …The small difference there is, is perhaps due to the  **unhealthy**  life led by the mercantile classes to which almost all the Jains belo… (Results p.350-351 §672)
+- …The Hindu population includes almost all the mercantile classes whose  **unhealthy**  life has just been described, and most of the outcasts, many of whom … (Results p.350-351 §672) [amritsar]
+- …the outcasts, many of whom live a hand-to-mouth existence of the most  **unhealthy**  nature; while the Musalmans include a considerable proportion of arti… (Results p.350-351 §672) [amritsar]
+- …ortion of the sexes arising in later yeavs points only to the greater  **unhealthiness**  of the life sur" ronndings and occupations of women than of men.… (Results p.375-377 §710)
+- …" ' The plan which the parents now adopt is to report  **sickness** , and then death, which is sure to follow.… (Results p.375-377 §710)
+- …of the weather, and sometimes buy strong medicines to try to bring on  **sickness** : the mother even sometimes causing her infant " ' daughter to refuse … (Results p.375-377 §710)
+- … to the poorer classes win., "when prostrated with fever or any other  **sickness** , are unable through poverty to procure for themselves the most simple… (Results p.416 §827)
+- … escaping Scylla we had fallen into Charybdis, for the terrible fever  **epidemic**  which decimated the inhabitants of Amritsar laid the whole office pro… (Operations p.51-52 §931) [amritsar]
+
+## disease / ophthalmia / eye disease (6; code: neutral)
+
+- …w blindness in the Panja*b is generally due either to small-pox or to  **ophthalmia** , and of the two ophthalmia is by very much the more frequent cause 1;… (Results p.413-415 §822)
+- …is generally due either to small-pox or to ophthalmia, and of the two  **ophthalmia**  is by very much the more frequent cause 1; and dust, heat and glare c… (Results p.413-415 §822)
+- …y very much the more frequent cause 1; and dust, heat and glare cause  **ophthalmia**  2.… (Results p.413-415 §822)
+- …ct in the * There were in the year 1881 no fewer than 91,000 cases of  **ophthalmia**  admitted to Our hospitals, or nearly as ninny as the total number of … (Results p.413-415 §822) [kohat]
+- …s leading a more exposed life, more likely than women to suffer, from  **ophthalmia** .… (Results p.413-415 §822)
+- …d with the extraordinary faith the natives place in our operation for  **cataract**  and the eagerness with which they submit themselves to it, probably a… (Results p.413-415 §822)
+
+## disease / fever / malaria (34; code: neutral)
+
+- …The famine was followed by Teat " mortality from  **fever**  and ague, and a large proportion of those who had escaped starvation … (Results p.51 §117) [gujrat;hazara;lahore]
+- …The famine was followed by Teat " mortality from fever and  **ague** , and a large proportion of those who had escaped starvation fell vict… (Results p.51 §117) [gujrat;hazara;lahore]
+- …ly confined to the east of the Province, where in 1841 an epidemic of  **fever**  reached such a height that " the crops died standing for want of peop… (Results p.51 §118)
+- …f far greaterseveritydevastatedthesame tract, andbrought in its train  **fever** , cholera, and small-pox.… (Results p.56 §128)
+- …throughoutthe whole Province by a " terrible epidemic of a very fatal  **fever**  " and by cholera.… (Results p.56 §128)
+- …d the hutcbei", the one by his scales the other bv his knife." Andthe  **fever**  which seems ever to follow in thesteps of famine was more severe than… (Results p.56 §128)
+- … e d of Jalandhar, Ludhiana, and Firozpur, that - " themortality from  **fever**  was enormous, andat one timethe whole population seemed t o be fever-… (Results p.56 §128) [firozpur;jalandhar;ludhiana]
+- … fever was enormous, andat one timethe whole population seemed t o be  **fever** -stricken.… (Results p.56 §128) [firozpur;jalandhar;ludhiana]
+- …Terrible mortality especially from  **fever** .… (Results p.56-58 §129)
+- …Terrible epidemic of  **fever** .… (Results p.56-58 §129)
+- …Health much improved, bu. till in of  **fever**  epidemic.… (Results p.56-58 §129)
+- …Bad  **fever**  epidemics.… (Results p.56-58 §129)
+- …" Unprecedented and excessive mortality." Terribk-  **fever**  epidemic, worst in central an I sub-montane districts.… (Results p.56-58 §129) [hills_generic]
+- …Terrible  **fever**  epidemic in all districts east of Lahore except Hissar division.… (Results p.56-58 §129) [hissar;lahore]
+- … **Fever** , small-po\, and cholera epidemics; worst in all districts east of Lah… (Results p.56-58 §129) [hissar;jhelum;lahore]
+- …Health fairly good, though  **fever**  general as result of past distress and epidemic, Panjab Northern Stat… (Results p.56-58 §129)
+- … = 10 + 9 10 1812 Severe. famine is followed by virulent epidemics of  **fever**  and cholera, the Slight. .S17 5 old and the young die, literally like… (Results p.58-59 §131)
+- …Dehli Canal villages was 31 and the death-rate 47; in 1879, a year of  **fever** , the corresponding rates were 24 and 65, and in the canal villages of… (Results p.96-98 §188) [dehli;karnal]
+- …t place this district bore the full brunt of that terrible scourge of  **fever**  which in 1878-79 literally decimated the population of some of the we… (Results p.98 §190) [dehli]
+- …It must be remembered "that it is  **fever** , not cholera, that kills our Panjabis, as a reference to Abstract No.… (Results p.98 §190)
+- …ere registered in the Panjdb, of which four millions were ascribed to  **fever**  and only 100,000 to cholera.… (Results p.98 §190)
+- …connection between the amount of rainfall and the number of deaths by  **fever**  has been elaborately discussed by Dr.… (Results p.98 §190)
+- …Rain produces chill, and chill  **fever** ; and hence arises the great superiority in the matter of healthiness … (Results p.98 §190)
+- …In the month of October 1879 the death-rates per mille per annum from  **fever**  alone reached the terrible figures shown in the margin.… (Results p.98 §190)
+- …. 3° from which alone it could be paid failed for want of rain, while  **fever**  robbed the people of the strength to cultivate; wholesale emigration … (Results p.98 §190) [gurgaon]
+- …Nor has any epidemic of cholera or  **fever**  carried off many of the inhabitants.… (Results p.99-101 §192)
+- …pulsion by the Muhammadan Emperors (and perhaps more enervated by the  **malarious**  channel and (IIIL-S uuder sivaior ' Mr.… (Results p.108-109 §206) [sirsa]
+- … Singh, or black, PTOOll. nd orav But the diviner will often declarea  **fever**  to be caused by s o m e S i n g h w h o m no one has even heard"of' b… (Results p.115-117 §215)
+- … trouble as may be to his old friends, possessing them, and producing  **fever**  and other malignant diseases.… (Results p.118-119 §227)
+- …mething like famine in the east of the Panjab, combined with terrible  **fever**  and disease; and in 1879 and 1880 the crops in the west were bad, whi… (Results p.347 §668)
+- …h, in 1879 at least, was even worse than in 1878, and the epidemic of  **fever**  spread to the Salt-range districts.… (Results p.347 §668)
+- …Bajwat is a swampy  **malarious**  tract and possibly the well water may be contaminated by injurious " … (Results p.411 §818) [bajwat]
+- …is confined chiefly to the poorer classes win., "when prostrated with  **fever**  or any other sickness, are unable through poverty to procure for them… (Results p.416 §827)
+- …In escaping Scylla we had fallen into Charybdis, for the terrible  **fever**  epidemic which decimated the inhabitants of Amritsar laid the whole o… (Operations p.51-52 §931) [amritsar]
+
+## disease / goitre / cretinism (13; code: neutral)
+
+- …liinth is dark " and coarse featured; his body is stunted and sickly;  **goitre**  is fearfully prevalent anion*; bis race; and the reflection occurs to… (Results p.252-254 §457) [jalandhar]
+- …The men are short in stature, frequently disfigured -" hy  **goitre**  (which equally affects both sexes), dark and sickly in complexion, an… (Results p.272-273 §492)
+- … **Cretinism** , which is only one form of idiocy, is always found to accompany goitr… (Results p.411 §818) [hills_generic]
+- …inism, which is only one form of idiocy, is always found to accompany  **goitre** ; while goitre is known to be specially prevalent in the hills and in … (Results p.411 §818) [hills_generic]
+- …s only one form of idiocy, is always found to accompany goitre; while  **goitre**  is known to be specially prevalent in the hills and in the south-west… (Results p.411 §818) [hills_generic]
+- …In Jhang  **goitre**  is said to be most common in the north-east, and in Hazira in the low… (Results p.411 §818) [jhang]
+- …Coldstream's Hushyarpur report are interesting: - "  **Goitre**  is extraordinarily prevalent in some parts of the Bajwa't or tract un… (Results p.411 §818) [hushyarpur]
+- …ce, not even in the worst valleys in Switzerland, have I seen so much  **goitre**  and cretinism.… (Results p.411 §818)
+- …n in the worst valleys in Switzerland, have I seen so much goitre and  **cretinism** .… (Results p.411 §818)
+- …If I remember right, the fast view of the origin of  **goitre**  is that it is due to drinking water flowing through " magnesious lime… (Results p.411 §818)
+- …pears to be "considered especially injurious." {Colonel MacAfakon.) "  **Goitre**  or ' giller ' as the natives call it, is very prevalent in the villag… (Results p.411 §818)
+- …" of those afflicted with  **goitre**  will be probably found more or less imbecile.… (Results p.411 §818)
+- …is " always an inquiry made as to whether or not she is affected with  **goitre** ." {Mr.… (Results p.411 §818) [kangra]
+
+## disease / plague (6; code: neutral)
+
+- …Part II. - The Hindus of the Panjab. show that cattle -  **plague**  has visited or was dreaded in the village, and that the cattle have h… (Results p.119-120 §229)
+- …So the first beast that dies of cattle- **plague**  is buried.… (Results p.121 §234)
+- …Cattle- **plague**  can be cast out across the border of one village into the one which a… (Results p.121 §234)
+- …man was killed in an affray resulting from an attempt to transfer the  **plague**  in this manner.… (Results p.121 §234)
+- …A villager in Gurgaon once captured the cattle- **plague**  in its material shape, and wouldn't let it go till it promised never … (Results p.121 §234) [gurgaon]
+- …n murrain has fastened on a village, to walk round it and call on the  **plague**  to fulfil its contract.… (Results p.121 §234) [gurgaon]
+
+## disease / skin disease / itch (2; code: neutral)
+
+- …mes to Mecca, deliberately sit down *'and enchant his camels with the  **itch** , and his sheep with the rot; these were things which made the dagger … (Results p.145 §277)
+- …s for even a medical man to distinguish true leprosy from some of the  **skin diseases**  which imitate it most closely, and especially in its earlier stages ;… (Results p.416-418 §828)
+
+## disease / smallpox (10; code: neutral)
+
+- …ydevastatedthesame tract, andbrought in its train fever, cholera, and  **small-pox** .… (Results p.56 §128)
+- … **Small-pox**  and cholera; great mortality almost all over the Province.… (Results p.56-58 §129)
+- … the liability of oriental countries to scourges, such as cholera and  **small-pox** , which are happily almost unknown in Europe; and it follows as an alm… (Results p.58-59 §131)
+- … almost all the m i n o r H i n d u s h r i n e s. 210 The Sitala, or  **small-pox**  goddess, also known as Mata, is the eldest ol a band ol seven sist, T… (Results p.115-117 §215)
+- …is supposed to cause a specific disease'. and Stala ' s speciality is  **small-pox** .… (Results p.115-117 §215)
+- …An adult wiro ' l K t c o " e r n  **small-pox**  should let a > i g loose to Sila.a or he will again be attacked.… (Results p.115-117 §215)
+- …, easily frightened and deceived; and if a mother has lost one son by  **small-pox** , she will call the next Kurria, he of the dunghill, or Baharu, the ou… (Results p.115-117 §215)
+- …The Musalinans of the Panjab. mother who had riot sacrificed to the  **small-pox**  goddess would feel that she had wantonly endangered the life of her c… (Results p.144-145 §276)
+- …on with that impure beast the donkey, the animal sacred to Sitala the  **small-pox**  goddess, pollutes him; as also his readiness to carry manure and swee… (Results p.331-332 §631)
+- …Now blindness in the Panja*b is generally due either to  **small-pox**  or to ophthalmia, and of the two ophthalmia is by very much the more … (Results p.413-415 §822)
+
+## disease / venereal disease (2; code: neutral)
+
+- …I believe that  **syphilis**  is sometimes assigned as the cause of leprosv, and this would explain… (Results p.416-418 §828) [hills_generic]
+- …on is constant throughout the list; and this would appear to point to  **syphilis**  as the more probable explanation.… (Results p.416-418 §828)
+
+## healer / faqir / jogi / sadhu (88; code: traditional)
+
+- … these great gods are generally built, those to Vishnu by Brahmans or  **Bairagi**  monks, and those to Siva by Banyas; and the villager will perhaps not… (Results p.115-117 §215)
+- …of Siva arc, 111 the Panj;ib, almost invari.iblv monk-: either of the  **Gosain**  or of the ear-pierced Jogi order.… (Results p.115-117 §215)
+- … almost invari.iblv monk-: either of the Gosain or of the ear-pierced  **Jogi**  order.… (Results p.115-117 §215)
+- …ans, and a blue flag, may be seen at certain times of the year as the  **Jogis**  or sweepers who have local charge of it take it round and ask for alm… (Results p.117-118 §223)
+- …ing sentences, or something which looks like a sentence, written by a  **faqir** .… (Results p.119-120 §229)
+- …An inscription in.:<!>b\' a  **faqir**  on an earthen platter, and then washed off into water width is drunk … (Results p.119-120 §229)
+- …Firstcomethe regular orders of ascetics or devotees, the Bairigis,  **Gosains** , Jogis, and the like.… (Results p.122 §236)
+- …omethe regular orders of ascetics or devotees, the Bairigis, Gosains,  **Jogis** , and the like.… (Results p.122 §236)
+- …The priests of the local sects, the  **Gosains**  of the Krishnaworship, the Sanwal Shahi Gurus of the Nanaki Sikhs, an… (Results p.124 §240)
+- …This sect was founded aBout 35 years ago by an Udasi  **faqir** , an Arora by caste, called Balak Singh, who lived at Hazru in the Raw… (Results p.139-140 §266) [rawalpindi]
+- …Their founder Gulab Das was an Udasi  **faqir**  of Chattianwala near Kasur, who some forty years ago renounced asceti… (Results p.140 §268)
+- … blessed *' Koran, the.clumsiest imposture a miracle, and the fattest  **fakir**  a saint.… (Results p.145 §277)
+- …zis were returned, and found them to include Saiyad policemen, B\\oc\\ **faqirsy**  Rajput cultivators, and a generally miscellaneous assortment of peopl… (Results p.150 §288) [multan]
+- …orm of quasi-caste is afforded by the religious and ascetic orders of  **faqirs**  which, in the absence of all pretence of community ol blood and the p… (Results p.179-180 §344)
+- …The minor professional group consist of Nais, Mfrasis,  **Jogis** , and the like, and I For ilfistance, th ceremony of <jf kunila descri… (Results p.187 §360)
+- …because their ancestor used to keep open house to all the beggars and  **faqirs**  of the neighbourhood.… (Results p.227 §429)
+- …sted by the rich bankers for carryi n g their cash in the disguise oi  **faqirs** " The Kambohs aie said to be exceptionally numerous in Mirat.… (Results p.272-273 §492) [karnal]
+- … be divided into three classes, Hindu priests, Mahomedan priests, and  **faqirs** . -The last I give in this abstract so as to complete the group; but t… (Results p.281 §511)
+- …ly, it is-said, of a mixed collection of Nais, Brahmans, Rajputs, and  **Jogis** , who all inBHOJKIS. termarried.… (Results p.285 §514) [kangra;simla]
+- …nga P ntras of Benares, " and the probability is that they are mere "  **Jogis**  " who have obtained a reflected sanctity from the goddesses whose ser… (Results p.285 §514)
+- …" They intermarry among themselves and with a class of  **Jogis**  called " Bodha Pandits." They are very quarrelsome, litigious, and " … (Results p.285 §514)
+- …The Chishti or Chishtia is an order of Mahomedan  **faqirs**  founded by Banda Nawaz who is buried at KaJbargah.… (Results p.286 §518)
+- …e members of the Chishtia order in the Panjab, and these are Chishtia  **faqirs**  by reason of their belonging to that order.… (Results p.286 §518)
+- …d 140 of those of the Lahore division returned themselves as Chishtia  **faqirs** , and are probably mere members of the order.… (Results p.286 §518) [dehli;lahore]
+- …of the community which is commonly included under the generic term of  **Faqir** .… (Results p.287 §520)
+- …ilure of our figures to show details is, that the great mass of these  **faqirs**  entered the name of their order not under " tribe " but under '* sect… (Results p.287 §520)
+- … are utterly misleading; and for this reason I do not give details of  **Faqirs**  in my Abstract on page 280.… (Results p.287 §520)
+- …The figures for  **Faqirs**  comprehend at least three if not four very different classes of peopl… (Results p.287 §520)
+- …Such are many at least of the  **Bairagis**  and Gosains.… (Results p.287 §520)
+- …Such are many at least of the Bairagis and  **Gosains** .… (Results p.287 §520)
+- … as do their spiritual guides; that is to say a Kayath clerk may be a  **Bairagi**  or a Pathan soldier a Chishti, if they have committed their spiritual… (Results p.287 §520)
+- …i, if they have committed their spiritual direction respectively to a  **Bairagi**  and Chishti guru and pir.… (Results p.287 §520)
+- …ened; and it is certain that none of them have returned themselves as  **Faqir** .… (Results p.287 §520)
+- … often happens that the descendants, whether carnal or spiritual of a  **Bairagi** , for instance, will grow into a separate caste known by the name of B… (Results p.287 §520)
+- …i, for instance, will grow into a separate caste known by the name of  **Bairagi** , but having no connection whatever save by origin with the order of t… (Results p.287 §520)
+- …Such men would return their caste as  **Bairagi** , and will have been included under Faqir.… (Results p.287 §520)
+- …ould return their caste as Bairagi, and will have been included under  **Faqir** .… (Results p.287 §520)
+- …the case of the Chishti of Montgomery, and I know of villages held by  **Bairagis**  under precisely similar circumstances in Karnal.… (Results p.287 §520) [karnal;montgomery]
+- …But a very large portion of the class who are included under the name  **Faqir**  are ignorant men of low caste, without any acquaintance with even the… (Results p.287 §520)
+- …Besides the occupations described above, the  **Faqir**  class generally have in their hands the custody of petty shrines, the… (Results p.287 §520)
+- …Hi). - The Benawa  **faqirs**  are the followers of Khwajah Hasan Basri; but who he is I cannot say … (Results p.289 §523)
+- …The Darvesh (Caste N o. 136). - Darvesh is simply another word for  **faqir** , and means one who begs from door to door (dar " door " ).… (Results p.289 §523)
+- … to be followers of Sher Sha'b Saiyad Jalad of Uchh, himself a Jalali  **faqir** .… (Results p.289 §523)
+- …who are real village servants though oi a very special character; the  **Jogis**  and Rawals who are for the most part astrologers and semi-religious; … (Results p.289 §524)
+- …en who play the musical instruments of the Panjab are either Mirasis,  **Jogis** , or faqirs.… (Results p.291-292 §527)
+- …y the musical instruments of the Panjab are either Mirasis, Jogis, or  **faqirs** .… (Results p.291-292 §527)
+- … Rawal, and Nath (Caste Nos. 40 and 80). - The figures under the head  **Jogi**  include two very distinct classes of persons.… (Results p.292 §528)
+- …First are the  **Jogis**  proper, a regular religious order of Hindus, which includes both the … (Results p.292 §528)
+- …r, a regular religious order of Hindus, which includes both the Augar  **Jogis**  and the Kanphatta Jogi ascetics, who are followers of Gorakhnath and … (Results p.292 §528)
+- …rder of Hindus, which includes both the Augar Jogis and the Kanphatta  **Jogi**  ascetics, who are followers of Gorakhnath and priests and worshippers… (Results p.292 §528)
+- …These men are fully as respectable as the BairSgis,  **Gosains** , and other religious orders.… (Results p.292 §528)
+- …The second class is that miscellaneous assortment of low-caste  **faqirs**  and fortune-tellers, both Hindu and Musalman but chiefly Musalman, wh… (Results p.292 §528)
+- …th Hindu and Musalman but chiefly Musalman, who are commonly known as  **Jogis** .… (Results p.292 §528)
+- …The word  **Jogi**  or Yogi means a student of the Joga school of philosophy, which teach… (Results p.292 §528)
+- …gree, buys himself a drum and calls himself and is called by others a  **Jogi** .… (Results p.292 §528)
+- …part of the Hindus of the eastern districts who have been returned as  **Jogis** .… (Results p.292 §528)
+- …Saiyads and other Musalman saints (see sections 216 and 226); for the  **Jogi**  is so impure that he will eat the offerings made at any shrine.… (Results p.292 §528)
+- … of them, are called in the centre of the Panjab Rawals, or sometimes  **Jogi** -Rawals, from the Arabic Rammal a diviner, which again is derived from… (Results p.292 §528)
+- … of figures must be taken together, always remembering that those for  **Jogis**  include respectable Joo-is, while those for Riwals, who are all Musal… (Results p.292 §528)
+- …The  **Jogi** -Riwals of Kathiawir are said to be exorcisers of evil spirits, and to… (Results p.292 §528)
+- …In Siilkot the  **Jogis**  pretend to avert storms from the ripening crops by plunging a drawn s… (Results p.292 §528)
+- …Benton writes: - " The  **Jogi**  is a favourite character in Hindustani "fiction.… (Results p.292 §528)
+- …e Rawals of the district appear to have returned themselves either as  **Jogis**  or more probably as Mughals, as 1,263 O I ' h e Mughals of Riwalpindi… (Results p.292 §528) [rawalpindi]
+- …re the worship of Siva is prevalent, correspond verv closely with the  **Jogis**  of the plains, though they make little pretence to an ascetic charact… (Results p.292 §528) [plains_generic]
+- …They occupy much the same social position as the  **Jogi** -Rawal >f the plains.… (Results p.292 §528) [plains_generic]
+- …They are understood to have returned themselves as  **Jogis**  and to be included in the figures now under discussion.… (Results p.292 §528)
+- …the figures given in Table VIII A, all the Hindus are men returned as  **Jogis** .… (Results p.292 §528)
+- …Of the Musalmdns the numbers shown RAWALS CLASSED AS  **JOGIS** . in the margin were returned as Rawals, the remainder being Jalandhar… (Results p.292 §528) [gurdaspur;hushyarpur;jalandhar;kangra;sialkot]
+- …e Hindus, pages 130 for a very interesting account of both classes of  **Jogis** , and for references to further authorities.… (Results p.292-293 §529)
+- …Gaiyi t 1C1*'' No. 2t6).< - The same as Oartmdr, a class of  **faqirs**  who thrust iron spikes into their flesh.… (Results p.305-307 §558)
+- …hristie writes: " The BangShs have very probably been ' included with  **Jogis**  in the returns.… (Results p.315-316 §584)
+- …teat from the hands of a Lohar or of a NSth, the Ktfhi equivalent for  **Jogi** .… (Results p.318-319 §591)
+- … Panjib for a monkey-man; and I have classed him here instead of with  **faqirs** ..… (Results p.319 §593)
+- …is probable that many of these men have returned themselves simply as  **faqirs** .… (Results p.319 §593)
+- …Cnanning suggests that these men may be the  **faqirs**  of the shrine, of Shah Chokha, a saint much venerated by the Meos; . … (Results p.319-321 §596)
+- …(2)- all religious orders and  **faqirs**  such as Gosain, Ud si and Maddri;… (Results p.373 §707)
+- …(2)- all religious orders and faqirs such as  **Gosain** , Ud si and Maddri;… (Results p.373 §707)
+- …ence upon each day's chances, and another 4 per cent, are beggars and  **faqirs** .… (Results p.391-393 §749)
+- …ance constitute 10 per cent, of the whole urban population, while the  **faqirs**  and beggars amount to 4 per cent, more, leaving only 3! per cent, una… (Results p.391-393 §749)
+- …nskrit scriptures, 93 grave-diggers, 1 grave-watcher, 19 kafankash or  **faqirs**  attached to cemeteries who claim the shrouds as their perquisites. 11… (Results p.394 §757)
+- …ted house; but he justified himself successfully by explaining that a  **faqir**  was sitting in the middle of it up to his waist in water, who avowed … (Operations p.6 §840)
+- … **Faqir**  means a tenant in Peshawar, a beggar elsewhere.… (Operations p.32 §893) [peshawar]
+- …pardahs and other sub-divisions are not wanted, except that Kanphutte  **Jogis**  should always b e separately shown as such.… (Instructions p.13-14 §17)
+- …Entry of chelas,  **sadhus** , and fakirs. - If a n y H i n d u is a chela of any sect, his sect sh… (Instructions p.14-16 §24)
+- …Entry of chelas, sadhus, and  **fakirs** . - If a n y H i n d u is a chela of any sect, his sect should be show… (Instructions p.14-16 §24)
+- …olumn 7, But if he have abandoned his caste, whether he be a sadku or  **faqir** , or whether he be married, his sect should be entered in the first su… (Instructions p.14-16 §24)
+- …n either column 6 or column 7, but the sect, if an)', and the sort of  **faqir** , should always be given instead.… (Instructions p.14-16 §24)
+- …Take great care that kanphatte  **jogis**  are distinguished from others.… (Instructions p.14-16 §24)
+
+## healer / charm / amulet / spell (20; code: traditional)
+
+- …d misrule, ft may be that it is destined to succumb to the dissolving  **spell**  of peace and settled administration; and that the very sternness of t… (Results p.81 §170)
+- …He gave the people of Panipat a  **charm**  which drove away all flies from the city.… (Results p.118 §224)
+- …Divination, Possession, Exorcism, and  **Charms** . - Such being the varied choice in the matter of malevolent spirits o… (Results p.119 §228)
+- …n and exorcism are practised widely, and possession and the virtue of  **charms**  firmly believed in.… (Results p.119 §228)
+- …n it is finished the young daughter of the owner ties to the lintel a  **charm** , used on other occasions also, the principal virtue of which lies in … (Results p.119-120 §229)
+- … **Amulets**  worn " for protection against the evil eye seem to be of two classes;… (Results p.119-120 §229)
+- …Men commonly wear round their necks  **amulets** , consisting of small silver lockets containing sentences, or somethin… (Results p.119-120 §229)
+- …wever, magic is said to be common;. and in the plains certain men can  **charm**  the livers oat of children, and so cause them to pine away and die.… (Results p.119-120 §229) [hills_generic;plains_generic]
+- …aded in the village, and that the cattle have him dri\ < 1, under the  **charm**  on some Sunday on which no lire was lighted on any hearth.… (Results p.119-120 §229)
+- …If a bov be born a net is hung over the doorway, a  **charm**  stuck on to the wall, and a fire lighted on the threshold, which is k… (Results p.120 §232)
+- …nesa little astrology with this knowledge, can cast horoscopes, write  **charms** , and so forth.… (Results p.122 §236)
+- …is first tooth on a rupee, wears a gohl mohur round " his neck for an  **amulet** , and has cowry shells {the lowest denomination of his god) given him!… (Results p.123-124 §239)
+- … of spectacles, and owl-like looks, " miraculous rosaries, infallible  **amulets**  and tables of descent from Mahomed.… (Results p.145 §277) [plains_generic]
+- …en by asnake may escape; but not he on whom the e\il eye has fallen."  **Charms**  are in even greater request, and omense \ e n more regarded.… (Results p.146 §279)
+- …All, ].,,,.f " the people put great trust in spalls and  **charms** .,uid if any confidence may Ire piare-d in,-oinmoii report, the ag i; … (Results p.146 §279)
+- …h? of " its own, buttherehangs about it, to m y mind, somewhat of the  **charm**  of wild flowers in a hedge whose untamed luxuriance.… (Results p.170-171 §328)
+- …After a time the  **charms**  of a woman led to jealousy between the nephews of Mir Chakar and Mir … (Results p.195-196 §378)
+- …And there is a sort of  **charm**  about him, especially about the leading men, which almost makes one f… (Results p.202 §391)
+- …um and begging, practising surgery and physic in a small way, writing  **charms** , telling fortunes, and practising exorcism and divination; or, settli… (Results p.292 §528)
+- … child, a skein of eottou was laid on her breast, " and the following  **incantation**  recited two or three times: - * Eat gur, spin your thread, We don't w… (Results p.375-377 §710)
+
+## healer / hakim (Unani physician) (5; code: traditional)
+
+- …"known as  **Hakims** , to manage their estates These Hakims were more or less in the habit … (Results p.54 §124) [jhelum]
+- …"known as Hakims, to manage their estates These  **Hakims**  were more or less in the habit of raiding on one another and " liftin… (Results p.54 §124) [jhelum]
+- …Its founder was one  **Hakim**  Singh, a wretched creature who lived in great poverty ' and filth, an… (Results p.125 §244)
+- … **Hakim**  Singh, then, preaches that while Christ was Nish Kalank, he, Hlkim Si… (Results p.125 §244)
+- …Their  **Hakims**  refuse to give "'medicines because they know it will never be given, … (Results p.375-377 §710)
+
+## healer / midwife / dai (9; code: traditional)
+
+- …ations already described for the Jhinwar*, the Machhi is the cook and  **midwife**  of the Panjab proper.… (Results p.327 §618)
+- …All the Dayas and Dayis, the accoucheur,  **midwife** , and wetnurse class, are of the Jhinwar or Machhi caste.… (Results p.327 §618)
+- …er-carrier fishes and makes baskets, while his wife cooks and acts as  **midwife** ; the potter makes bricks and is the carrier of the village; the carpe… (Results p.378-379 §713)
+- …le his wife often helps him in almost all of these pursuits, and is a  **midwife**  to boot.… (Results p.378-379 §713)
+- …The persons entered under No. 37 as accoucheurs among males and as  **midwives**  among females are those who returned themselves as ddya or ddyin.… (Results p.395 §759)
+- …The latter includes wetnurseas well as  **midwife** ; the former are probably only the husbands of midwives, as I do not t… (Results p.395 §759)
+- …nurseas well as midwife; the former are probably only the husbands of  **midwives** , as I do not think that male accoucheurs are ever employed by natives… (Results p.395 §759)
+- …etnurses (No. 61) have probably been for the most part included under  **midwives**  (No. 37).… (Results p.395-396 §766)
+- …case was that of sex When we found " Musammat Faridan, married woman,  **midwife** ,'' with a " one " opposite her name in the male column, we had no hes… (Operations p.34-35 §897)
+
+## healer / oracle / chela / exorcist (15; code: traditional)
+
+- …Divination, Possession,  **Exorcism** , and Charms. - Such being the varied choice in the matter of malevole… (Results p.119 §228)
+- …the belief of the countryside, it may be supposed that divination and  **exorcism**  are practised widely, and possession and the virtue of charms firmly … (Results p.119 §228)
+- … is generally attributed to the malignant influence of a deity, or to  **possession by**  a spirit; and recourse is had to the soothsayer to decide who is to b… (Results p.119 §228)
+- … and menial (? aboriginal) castes, is often hereditary, and is rarely  **possessed by**  women.… (Results p.119 §228)
+- …Indeed the hill priests serve as a sort of  **oracle** , and are asked for advice on every conceivable subject; when "by whis… (Results p.123 §238)
+- …sfortune befall a village, the soothsayer (section 228), there called  **chela**  or "disciple," is consulted, and he fixes under inspiration upon some… (Results p.123 §238) [simla_hill_states]
+- …If the woman confess she is purified by the  **chela** , the sacrifice of a he-goat forming the principal feature in the cere… (Results p.123 §238)
+- …The Lamas are therefore constantly  **exorcists**  and magicians, shoring no doubt, verv olteu the credulity of the peop… (Results p.128-129 §250)
+- …A buffalo which has been  **possessed by**  a devil to that degree that he has got on to the top of a house ** (n… (Results p.283-285 §512)
+- …They are credited with the power of curing disease by  **exorcism** , and especially snakebite and hydrophobia; they are recognised saints… (Results p.286-287 §519)
+- … probation before "admission into the order, and these men are called  **Chela** .… (Results p.287 §520)
+- …ysic in a small way, writing charms, telling fortunes, and practising  **exorcism**  and divination; or, settling in the villages, eke out their earnings … (Results p.292 §528)
+- …The Jogi-Riwals of Kathiawir are said to be  **exorcisers**  of evil spirits, and to worship a deity called Korial.… (Results p.292 §528)
+- …Entry of  **chelas** , sadhus, and fakirs. - If a n y H i n d u is a chela of any sect, his… (Instructions p.14-16 §24)
+- …Entry of chelas, sadhus, and fakirs. - If a n y H i n d u is a  **chela**  of any sect, his sect should be shown in column 6, though he may not … (Instructions p.14-16 §24)
+
+## healer / vaid / baid (Ayurvedic) (1; code: traditional)
+
+- …Occupation No. 44 includes 4,531 doctors { **baids** ) and u oculists, the remainder being surgeons (Jarrd&s).… (Results p.395 §759)
+
+## infirmity / blindness (51; code: neutral)
+
+- …From these ramify in cvrrydirection numerous  **blind**  alleyi; and from these again doorways lead into threat courtyards, ro… (Results p.10-11 §30)
+- …Though a girl be  **blind**  or deformed, money will procure her a husband, for he will marry anot… (Results p.358-359 §684)
+- …en, and that the application to them was nothing more nor less than a  **blind**  to " * be used if occasion should arise.… (Results p.375-377 §710)
+- …INSANITY,  **BLINDNESS** , DEAF-DUMBNESS, AND LE7R0SV INSANITY, BLINDNESS, DEAF-DUMBNESS, AND L… (Results p.409-411 §815)
+- …INSANITY, BLINDNESS, DEAF-DUMBNESS, AND LE7R0SV INSANITY,  **BLINDNESS** , DEAF-DUMBNESS, AND LEPROSY. 816.… (Results p.409-411 §815)
+- …Census of 1881 we recorded the number of insane,  **blind** , deaf-mutes, and l e p e r s ; and the figures will be found in Table… (Results p.409-411 §815)
+- …Minor Hill States INSANITY,  **BLINDNESS** , DEAF-DUMBNESS, AND LEPROSY.… (Results p.409-411 §815) [simla_hill_states]
+- …nterprise may have something to do with the difference. 409 INSANITY,  **BLINDNESS** , DEAF-DUMBNESS, AND LEPROSY.… (Results p.411-412 §820)
+- …INSANITY,  **BLINDNESS** , DEAF-DUMBNESS, AND LEPROSY.… (Results p.412-413 §821)
+- … **Blindness** .… (Results p.412-413 §821)
+- … **Blindness**  in various parts Of the Panjab. - Table XV of Appendices A and B give… (Results p.413-415 §822)
+- …the Panjab. - Table XV of Appendices A and B gives the statistics for  **blindness** .… (Results p.413-415 §822)
+- …Perhaps some of those returned as  **blind**  were not absolutely deprived of sight, but no other cause of error su… (Results p.413-415 §822)
+- …bable; and it is possible that there was less tendency to conceal the  **blindness**  of females than there may have been to conceal their insanity.… (Results p.413-415 §822)
+- …There is not much fear of those  **blind**  of one eye only having been included, as the vernacular word tor pers… (Results p.413-415 §822)
+- …r word tor persons so afflicted is different from that used for those  **blind**  of both eyes.… (Results p.413-415 §822)
+- …Abstract Xo. 134 below shows the number of  **blind**  among every 10,000 of the population in each district and state, and … (Results p.413-415 §822)
+- …Abstract N o. 134, showing the number of  **Blind**  in 1868 and l88l, for Districts and States arranged in order of magni… (Results p.413-415 §822)
+- …Now  **blindness**  in the Panja*b is generally due either to small-pox or to ophthalmia,… (Results p.413-415 §822)
+- …It is curious that the proportion of  **blind**  should be so much larger among females than among males, and that in … (Results p.413-415 §822) [kohat]
+- … admitted to Our hospitals, or nearly as ninny as the total number of  **blind**  persons in British Territory; and in Kohat no less than one-third of … (Results p.413-415 §822) [kohat]
+- …The natives commonly attribute  **blindness**  to the eating of frumenty made of bijra.… (Results p.413-415 §822)
+- …INSANITY,  **BLINDNESS** , DEAF-DUMBNESS, AND LEPROSY.… (Results p.413-415 §822)
+- … **Blindness** .… (Results p.413-415 §822)
+- …n suffer far more than men from inverted eyelashes, a common cause of  **blindness** ; and he accounts for their more often losing their sight, by their be… (Results p.413-415 §822) [jhang]
+- …But if this were the cause, the proportion of  **blind**  among women should vary much less than that among men, and should not… (Results p.413-415 §822)
+- …F i g u r e s for  **blindness**  compared with those of last Census.—The decrease of blindness among m… (Results p.413-415 §822)
+- …e s for blindness compared with those of last Census.—The decrease of  **blindness**  among males since last Census is most marked.… (Results p.413-415 §822)
+- … **Blindness**  a m o n g the s.evera.1 religions.—Abstract No. 135 below shows the n… (Results p.413-415 §822)
+- …g the s.evera.1 religions.—Abstract No. 135 below shows the number of  **blind**  per 10,000 of each religion in each division of the Province, omittin… (Results p.413-415 §822)
+- …Abstract N o . 135, showing  **Blindness**  by Religion for NUMBER OP BLIND AMONG EVERY 10,000 OF EACH KELIGION.… (Results p.413-415 §822)
+- …Abstract N o . 135, showing Blindness by Religion for NUMBER OP  **BLIND**  AMONG EVERY 10,000 OF EACH KELIGION.… (Results p.413-415 §822)
+- …T h e smallest proportion of  **blind**  is found among t h e Jains, which is probably a result of their almos… (Results p.413-415 §822)
+- …n and indoor life which preserves them from the glare and dust of the  **BLIND**  PBE 10,000.… (Results p.413-415 §822)
+- … **Blindness**  a t the several a g e s . - •Abstract No. 136 below shows the distrib… (Results p.413-415 §822)
+- … •Abstract No. 136 below shows the distribution by age of every 1,000  **blind**  in each division :— Abstract No. 136 showing Blindness by Age for Div… (Results p.413-415 §822)
+- …age of every 1,000 blind in each division :— Abstract No. 136 showing  **Blindness**  by Age for Divisions.… (Results p.413-415 §822)
+- …hore Rawalpindi Multan , Derajat Peshawar Total British Ter INSANITY,  **BLINDNESS** , DEAF-DUMBNESS, AND LEPROSY. * Deaf-Dumbness.… (Results p.413-415 §822) [jalandhar;lahore;multan;peshawar;rawalpindi]
+- …Out of every 1,000  **blind**  males 53 (col. 3) a r e of t h a t a g e .… (Results p.413-415 §822)
+- …Out of every 1,000  **blind**  females 38 (col. 4) are of that a e e O u t of every 1,000 males 640 … (Results p.413-415 §822)
+- …Out of every 1,000  **blind**  males 273 (col. 8) a r e under 30 years of a g e , and so forth.… (Results p.413-415 §822)
+- …The late stage of life at which  **blindness**  develops is very marked, more especially among females and the figure… (Results p.413-415 §822)
+- … **Blindness**  in early life seems to be far more rare among females than among male… (Results p.413-415 §822)
+- …T h e figures would appear to show that more than half the living  **blind**  are over 50 years of age.… (Results p.413-415 §822)
+- …stribution by age of every 1,000 deaf-mutes in each division. ^SANITY  **BLINDNESS** , DEAr-OUMBNESS, AND LEPROSV.… (Results p.416-418 §828)
+- …osy appears to be almost confined to the lower classes, and INSANITY,  **BLINDNESS** , DEAF-DUMBNESS, AND LEPROSY.… (Results p.416-418 §828)
+- …ales, and the decrease is observable in everv district. 416 INSANITY,  **BLINDNESS** , DEAF-DUMBNESS, AND LEPROSY.… (Results p.418-420 §831)
+- …XIII. -  **Blindness** , do. do.' V. - Christian sects.… (Operations p.37 §901)
+- …numbered separately; and the " road or street "will of course include  **blind** -alleys upon which several separate dwelling-houses open.… (Instructions p.7-9 §17)
+- …Enter as "  **blind**  " only those who are blind of both eyes.… (Instructions p.14 §18)
+- …Enter as " blind " only those who are  **blind**  of both eyes.… (Instructions p.14 §18)
+
+## infirmity / deaf-mutism (47; code: neutral)
+
+- …INSANITY, BLINDNESS,  **DEAF-DUMBNESS** , AND LE7R0SV INSANITY, BLINDNESS, DEAF-DUMBNESS, AND LEPROSY. 816.… (Results p.409-411 §815)
+- …INSANITY, BLINDNESS, DEAF-DUMBNESS, AND LE7R0SV INSANITY, BLINDNESS,  **DEAF-DUMBNESS** , AND LEPROSY. 816.… (Results p.409-411 §815)
+- …Census of 1881 we recorded the number of insane, blind,  **deaf-mutes** , and l e p e r s ; and the figures will be found in Tables XIV to XVI… (Results p.409-411 §815)
+- …Minor Hill States INSANITY, BLINDNESS,  **DEAF-DUMBNESS** , AND LEPROSY.… (Results p.409-411 §815) [simla_hill_states]
+- …ay have something to do with the difference. 409 INSANITY, BLINDNESS,  **DEAF-DUMBNESS** , AND LEPROSY.… (Results p.411-412 §820)
+- …INSANITY, BLINDNESS,  **DEAF-DUMBNESS** , AND LEPROSY.… (Results p.412-413 §821)
+- …INSANITY, BLINDNESS,  **DEAF-DUMBNESS** , AND LEPROSY.… (Results p.413-415 §822)
+- …indi Multan , Derajat Peshawar Total British Ter INSANITY, BLINDNESS,  **DEAF-DUMBNESS** , AND LEPROSY. * Deaf-Dumbness.… (Results p.413-415 §822) [jalandhar;lahore;multan;peshawar;rawalpindi]
+- … Total British Ter INSANITY, BLINDNESS, DEAF-DUMBNESS, AND LEPROSY. *  **Deaf-Dumbness** .… (Results p.413-415 §822) [jalandhar;lahore;multan;peshawar;rawalpindi]
+- … **DEAF-DUMBNESS** . 826.… (Results p.413-415 §822)
+- … **Deaf-dumbness**  in-various parts of t h e Panjab—Table XVI of Appendices A and B give… (Results p.413-415 §822)
+- …t h e Panjab—Table XVI of Appendices A and B gives statistics for the  **deaf and dumb** .… (Results p.413-415 §822)
+- …erators were instructed to enter " o n l y those who have been both "  **deaf and dumb**  from birth." T h e congenital nature of the affliction was perhaps no… (Results p.413-415 §822)
+- …But as the heading of the column was " **deaf-dumb** ," it is to be hoped that those who were deaf only were seldom include… (Results p.413-415 §822)
+- …at those who were deaf only were seldom included ; and I believe that  **dumbness**  other than congenital is not common T h e examination of- the figures… (Results p.413-415 §822)
+- …cepted as really including, as a rule at least, only the congenitally  **deaf and dumb** .… (Results p.413-415 §822)
+- …Abstract No. 137 below mves the number of  **deaf and dumb**  among every 10,000 of the population in each district and state.… (Results p.413-415 §822)
+- …d separately and there is nothing to show whether those who were both  **deaf and dumb**  were included in both column's or not.… (Results p.413-415 §822)
+- … have taken the figures for the dumb as cor responding with those for  **deaf and dumb** , and have given them by the side of my figures in columns 5 and 7, sh… (Results p.413-415 §822)
+- …parately in columns 8 and 9.— Abstract No. 137, showing tie number of  **Deaf and Dumb**  in 1868 and 1881 for Districts and States arranged in o r d e r of m … (Results p.413-415 §822)
+- … **Deaf-Dumbness** .… (Results p.416 §822)
+- …The proportion of  **deaf mutes**  among males is on the whole half as high again as among females, and … (Results p.416 §822)
+- …Figures for  **deaf-dumbness**  compared with those of last Census. - Dr.… (Results p.416 §827)
+- …ly examined these figures for me, compares the number now returned as  **deaf and dumb**  with the total of the separate returns of 1868 for deaf and for dumb.… (Results p.416 §827)
+- …ndicates that causes are at work which are diminishing "the extent of  **deaf-dumbness**  in this country.… (Results p.416 §827)
+- … **Deaf-dumbness**  among, the several religions. - Abstract No. 138 below shows the numb… (Results p.416-418 §828)
+- …, the several religions. - Abstract No. 138 below shows the number of  **deaf-mutes**  per 10,000 of each religion in each division of the Province, omittin… (Results p.416-418 §828)
+- …omitting very small figures: A b s t r a c t N o. 138, showing Deaf -  **dumbness**  by Religion for The figures are summarised in the margin.… (Results p.416-418 §828)
+- … as regards Hindus 11 Sikh 6 4 and Musalmans; and great prevalence of  **deaf-dumbness**  in the hills Jain . . . . 6 9 3 II Musalman naturally raises the figu… (Results p.416-418 §828) [hills_generic]
+- …Bellew says,  **deaf-dumbness**  is often due to low living and poverty, which would explain the fact,… (Results p.416-418 §828)
+- …Deaf -  **dumbnessatthe**  several ages. - Abstract No. 139 on the opposite page shows the. dist… (Results p.416-418 §828)
+- …39 on the opposite page shows the. distribution by age of every 1,000  **deaf-mutes**  in each division. ^SANITY BLINDNESS, DEAr-OUMBNESS, AND LEPROSV.… (Results p.416-418 §828)
+- …Abstract No. 139, shewing  **Deaf-dumbness**  by Age for Divisions.… (Results p.416-418 §828)
+- …Out of every 1.000  **deaf and dumb**  males 140 (col. 3) arc of that a g e .… (Results p.416-418 §828)
+- …which will show us how far our figures really include only congenital  **deaf-mutes** .… (Results p.416-418 §828)
+- …If they include none but those who were  **deaf and dumb**  from birth, the percentages of the deaf and dumb population for each … (Results p.416-418 §828)
+- …e but those who were deaf and dumb from birth, the percentages of the  **deaf and dumb**  population for each age will vary from those for total population, on… (Results p.416-418 §828)
+- …as it is fair to suppose, a native can hardly tell whether a child is  **deaf and dumb**  during the first few years of his life, yet the question must be solv… (Results p.416-418 §828)
+- …least by the time the child is 10 years old ; so that the omission of  **deaf-mutes**  under 10 years of age should make the percentages for higher ages in … (Results p.416-418 §828)
+- … think the correspondence between the two sets of figures for age and  **deaf-dumbness**  in columns 2, ^, 4 and 5 of the table above is little short of extrao… (Results p.416-418 §828)
+- …T h e number of  **deaf-mutes**  for under c, vears is much too small, and that for males between 5 an… (Results p.416-418 §828)
+- … parents were unwilling to set down in their own minds as permanently  **deaf and dumb**  while there was yet a hope of their speaking.… (Results p.416-418 §828)
+- …And this omission raises all the other  **deaf and dumb**  percentages unduly.… (Results p.416-418 §828)
+- … to be almost confined to the lower classes, and INSANITY, BLINDNESS,  **DEAF-DUMBNESS** , AND LEPROSY.… (Results p.416-418 §828)
+- …he decrease is observable in everv district. 416 INSANITY, BLINDNESS,  **DEAF-DUMBNESS** , AND LEPROSY.… (Results p.418-420 §831)
+- … **DEAF-DUMBNESS** , AND LEPROSY.… (Results p.418-420 §831)
+- …XIV. -  **Deaf-dumbness** , do. do.… (Operations p.37 §901)
+
+## infirmity / insanity / idiocy (54; code: neutral)
+
+- …Bhajji Baghal Gurjjaon Far  **idiot**  Sialkot Palaudi .… (Results p.42-44 §98) [baghal;bhajji;sialkot]
+- … **INSANITY** , BLINDNESS, DEAF-DUMBNESS, AND LE7R0SV INSANITY, BLINDNESS, DEAF-DUMB… (Results p.409-411 §815)
+- …INSANITY, BLINDNESS, DEAF-DUMBNESS, AND LE7R0SV  **INSANITY** , BLINDNESS, DEAF-DUMBNESS, AND LEPROSY. 816.… (Results p.409-411 §815)
+- …Census of 1881 we recorded the number of  **insane** , blind, deaf-mutes, and l e p e r s ; and the figures will be found i… (Results p.409-411 §815)
+- … **INSANITY** . 817.… (Results p.409-411 §815)
+- … **Insanity**  in the various parts of the Panjab.—Table XIV of Appendices Aand B gi… (Results p.409-411 §815)
+- …f the Panjab.—Table XIV of Appendices Aand B gives the statistics for  **insanity** .… (Results p.409-411 §815)
+- …No doubt they include  **idiots**  and various degrees of unsoundness of mind, but this was intended.… (Results p.409-411 §815)
+- … fairly with " u n s o u n d mind," and includes both the mad and the  **idiot** .… (Results p.409-411 §815)
+- …" T h e observation is just, for the natives look upon the  **idiot**  with a special pity and almost with respect.… (Results p.409-411 §815)
+- …A b s t r a c t N o . 131 below shows the number of  **insane**  among every 10,000 of the population in each district and state, and … (Results p.409-411 §815)
+- …Abstract No. 131, showing the number of  **Insane** , in 1868 and I 8 8 I , / « - Districts and States, arranged in order … (Results p.409-411 §815)
+- …NUMBER OF  **INSANE**  AMONG EVERY io,w 0 OF TOTAL POPULATION. • Chamba . .… (Results p.409-411 §815) [chamba]
+- …Minor Hill States  **INSANITY** , BLINDNESS, DEAF-DUMBNESS, AND LEPROSY.… (Results p.409-411 §815) [simla_hill_states]
+- … **Insanity** .… (Results p.409-411 §815)
+- …ing out one fact with the most startling plainness; and that is, that  **insanity**  is most common in the south-western districts, next most common in th… (Results p.409-411 §815) [hills_generic;plains_generic]
+- …with CharJRfand N han stand highest in the list, all having 8 or more  **insane**  per 10,000 of both sexes and 10 or morj ajpong the males.… (Results p.409-411 §815)
+- …One cause at least of this distribution of  **insanity**  is I believe well recognised.… (Results p.411 §818)
+- …Cretinism, which is only one form of  **idiocy** , is always found to accompany goitre; while goitre is known to be spe… (Results p.411 §818) [hills_generic]
+- …Coldstream.) There is another possible cause of  **insanity**  in the western half of the Panjafj, and that is the custom of marryin… (Results p.411 §818)
+- …eding has really any share in accounting for the larger proportion of  **insane**  in the western districts, is a question for further examination bylth… (Results p.411 §818)
+- …Figures for  **insanity**  compared with those of last Census. - The figures of 1868 and 1881 gi… (Results p.411 §819)
+- …On the whole the proportion of  **insane**  is shown to have increased, and most largely in those parts where ins… (Results p.411 §819) [plains_generic]
+- …ane is shown to have increased, and most largely in those parts where  **insanity**  now appears to be most prevalent, our figures often showing a decreas… (Results p.411 §819) [plains_generic]
+- …e last Census, at which the only question asked was, " Have " you any  **idiots**  in your house, and if so, how many?… (Results p.411 §819)
+- …person, as it was on the present occasion, " I s he of sound mind, or  **insane** ?… (Results p.411 §819)
+- …If the present figures are correct the proportion of  **insane**  is, in every single case except Kalsia and Loharu, markedly smaller a… (Results p.411 §819) [kalsia;loharu]
+- … **Insanity**  among the several religions. - Abstract No. 132 (page 410) shows the … (Results p.411-412 §820)
+- … several religions. - Abstract No. 132 (page 410) shows the number of  **insane**  per 10,000 of each religion in each division of the Province, omittin… (Results p.411-412 §820)
+- …It will be seen that by far the largest proportion of  **insanity**  occurs among Musalmans.… (Results p.411-412 §820)
+- …, the large Musalman population of the south-western districts, where  **insanity**  is so prevalent, more than counterRBLIGION.… (Results p.411-412 §820)
+- …on examination of All religions. 6 the figures that the proportion of  **insane**  is greater for Musalmans 5 4 Hindu 4 3 than for Hindus in eight out o… (Results p.411-412 §820) [plains_generic]
+- …mmercial enterprise may have something to do with the difference. 409  **INSANITY** , BLINDNESS, DEAF-DUMBNESS, AND LEPROSY.… (Results p.411-412 §820)
+- … **Insanity** .… (Results p.411-412 §820)
+- …Abstract No. 132, showing  **Insanity**  by Religion for Divisions.… (Results p.411-412 §820)
+- …NUMBER OF  **INSANE**  AMONG EVBRY > 0,000 OK E A C H Dehli Hissar Ambala Jalandhar Amritsar… (Results p.411-412 §820) [ambala;amritsar;bahawalpur;dehli;hissar;jalandhar;lahore]
+- … **Insanity**  a t t h e several ages.—Abstract No. 133 below gives the distribution… (Results p.412-413 §821)
+- ….—Abstract No. 133 below gives the distribution by age of every i,ooo  **insane**  in each division.… (Results p.412-413 §821)
+- …Abstract No. 133, showing  **Insanity**  by age for Divisions.… (Results p.412-413 §821)
+- …O u t ot every 1,000  **insane**  females i ;… (Results p.412-413 §821)
+- …O u t ol every 1,000  **insane**  males 3S9 (column S) a, u n d e r 30 y e a r s of a g e ; a n d so lo… (Results p.412-413 §821)
+- … **INSANITY** , BLINDNESS, DEAF-DUMBNESS, AND LEPROSY.… (Results p.412-413 §821)
+- … in columns 2, 5, 7, and 10, so that the distribution by age of total  **insane**  in columns, 3, 4, 8, and 9 may be compared with it.… (Results p.412-413 §821)
+- …The above figures show how comparatively rare  **insanity**  is before 10 years of age in both sexes, and how largely it appears t… (Results p.412-413 §821)
+- …Also how shortlived the  **insane**  appears tb be in comparison with the sane, though the discrepancy is … (Results p.412-413 §821)
+- …On the other hand, the figures for female  **insanity**  show a sudden increase as compared with those for males after 40 year… (Results p.412-413 §821)
+- …The figures of Abstract No. 133 seem to show that  **insanity**  appears earlier in life in the western than in the eastern and centra… (Results p.412-413 §821)
+- …al the blindness of females than there may have been to conceal their  **insanity** .… (Results p.413-415 §822)
+- … **INSANITY** , BLINDNESS, DEAF-DUMBNESS, AND LEPROSY.… (Results p.413-415 §822)
+- …mrltBar Lahore Rawalpindi Multan , Derajat Peshawar Total British Ter  **INSANITY** , BLINDNESS, DEAF-DUMBNESS, AND LEPROSY. * Deaf-Dumbness.… (Results p.413-415 §822) [jalandhar;lahore;multan;peshawar;rawalpindi]
+- …. **INSANITY-** ,, SJJNfWflSSS, BBAF-DWM8NESS, AND LEPROSY.… (Results p.416 §822)
+- …Leprosy appears to be almost confined to the lower classes, and  **INSANITY** , BLINDNESS, DEAF-DUMBNESS, AND LEPROSY.… (Results p.416-418 §828)
+- … among females, and the decrease is observable in everv district. 416  **INSANITY** , BLINDNESS, DEAF-DUMBNESS, AND LEPROSY.… (Results p.418-420 §831)
+- …XII. -  **Insanity**  by religion and age.… (Operations p.37 §901)
+
+## infirmity / leprosy (51; code: neutral)
+
+- …S, DEAF-DUMBNESS, AND LE7R0SV INSANITY, BLINDNESS, DEAF-DUMBNESS, AND  **LEPROSY** . 816.… (Results p.409-411 §815)
+- …Minor Hill States INSANITY, BLINDNESS, DEAF-DUMBNESS, AND  **LEPROSY** .… (Results p.409-411 §815) [simla_hill_states]
+- …o do with the difference. 409 INSANITY, BLINDNESS, DEAF-DUMBNESS, AND  **LEPROSY** .… (Results p.411-412 §820)
+- …INSANITY, BLINDNESS, DEAF-DUMBNESS, AND  **LEPROSY** .… (Results p.412-413 §821)
+- …INSANITY, BLINDNESS, DEAF-DUMBNESS, AND  **LEPROSY** .… (Results p.413-415 §822)
+- …at Peshawar Total British Ter INSANITY, BLINDNESS, DEAF-DUMBNESS, AND  **LEPROSY** . * Deaf-Dumbness.… (Results p.413-415 §822) [jalandhar;lahore;multan;peshawar;rawalpindi]
+- ….INSANITY-,, SJJNfWflSSS, BBAF-DWM8NESS, AND  **LEPROSY** .… (Results p.416 §822)
+- … **Leprosy** .… (Results p.416-418 §828)
+- … **LEPROSY** . 830.… (Results p.416-418 §828)
+- … **Leprosy**  in various parts Of t h e Panjab.—Table XVII of Appendices A and B gi… (Results p.416-418 §828)
+- …h e Panjab.—Table XVII of Appendices A and B gives the statistics for  **lepers** .… (Results p.416-418 §828)
+- …Here again enumerators were told to enter as  **lepers**  " only those who suffer from real leprosy {juz&m or kehr), not those … (Results p.416-418 §828)
+- …rators were told to enter as lepers " only those who suffer from real  **leprosy**  {juz&m or kehr), not those who have mere discoloration of the skin (p… (Results p.416-418 §828)
+- …no means easy in all cases for even a medical man to distinguish true  **leprosy**  from some of the skin diseases which imitate it most closely, and esp… (Results p.416-418 §828)
+- …ubt that the figures include many cases which are not really cases of  **leprosy**  at all.… (Results p.416-418 §828)
+- … **Leprosy**  appears to be almost confined to the lower classes, and INSANITY, BLI… (Results p.416-418 §828)
+- …ned to the lower classes, and INSANITY, BLINDNESS, DEAF-DUMBNESS, AND  **LEPROSY** .… (Results p.416-418 §828)
+- … **Leprosy** . as Mr.… (Results p.416-418 §828)
+- …There are  **leper**  asylums in certain districts of the Panjab, and their patients are no… (Results p.416-418 §828)
+- …so that the existence of the asylums will unduly raise the numbers of  **lepers**  in those districts.… (Results p.416-418 §828)
+- …I give Lepera to. | Total  **Leper** *.… (Results p.416-418 §828)
+- …Pir Jahania who is supposed tohave the Ambala 3 5 - J power of caring  **leprosy** , at which the lepers of the countryside 529 Jalandhar. 67 243 collect… (Results p.416-418 §828) [ambala;jalandhar;jhang]
+- …posed tohave the Ambala 3 5 - J power of caring leprosy, at which the  **lepers**  of the countryside 529 Jalandhar. 67 243 collect from some distance r… (Results p.416-418 §828) [ambala;jalandhar;jhang]
+- …ct No. 140 below gives the Ainntsar 224 395 Sialkot 57 38S numbers of  **lepers**  per 10,000 of total population for each disRawalpindi 21 412 trict an… (Results p.416-418 §828) [sialkot]
+- …th those of 1881: - n A b s t r a c t N o. 140) showing the number of  **Lepers**  in 1868 and 1881 for Districts and States arranged in Kanera . . .… (Results p.416-418 §828) [sialkot]
+- …the Western Plains. 1 do not know what doctors assign as the cause of  **leprosy** .… (Results p.416-418 §828) [hills_generic;plains_generic]
+- …ts, w hieh would be easily tested by classification of known cases of  **leprosy**  according to caste.… (Results p.416-418 §828)
+- …But if this were the true cause we should expect to find more  **lepers**  among the Musalma'ns than among the Hindus, the former being markedly… (Results p.416-418 §828)
+- …hese people live, rather than the nature of their food, that produces  **leprosy** , if it be true, as 1 understand it is, that lepers generally belong t… (Results p.416-418 §828)
+- …od, that produces leprosy, if it be true, as 1 understand it is, that  **lepers**  generally belong to the lowest classes.… (Results p.416-418 §828)
+- …The proportion of  **lepers**  is more than two and a half times as great among males as among femal… (Results p.416-418 §828)
+- …Figures for  **leprosy**  compared with those of last Census. - The figures show a verv large d… (Results p.418-420 §831)
+- …rvable in everv district. 416 INSANITY, BLINDNESS, DEAF-DUMBNESS, AND  **LEPROSY** .… (Results p.418-420 §831)
+- … **Leprosy** . ft may represent a real decrease in the disease; or it may be due to… (Results p.418-420 §831)
+- … due to the more careful discrimination at tlu present Census of real  **leprosy**  from mere dermal discoloration. 832.… (Results p.418-420 §831)
+- … **Leprosy**  a m o n g t h e several religions.—Abstract No. 141 below shows the n… (Results p.418-420 §831)
+- …g t h e several religions.—Abstract No. 141 below shows the number of  **lepers**  per 10,000 of each religion in each division of the Province, omittin… (Results p.418-420 §831)
+- …Abstract No. 141, showing  **Leprosy**  by Religion for Divisions.… (Results p.418-420 §831)
+- …Abstract No. 142 below shows the distribution by age of e w r y 1,000  **lepers**  in each division of the Province.… (Results p.418-420 §831)
+- …Abstract No. 142, showing  **Leprosy**  by Age for Divisions.… (Results p.418-420 §831)
+- …DEAF-DUMBNESS, AND  **LEPROSY** .… (Results p.418-420 §831)
+- … **Leprosy** .… (Results p.418-420 §831)
+- …Out of every 1,000  **leprous**  males 28 (col. 3) are of that age.… (Results p.418-420 §831)
+- …Out of every 1,000  **leprous**  females 38 (col. 4) are of that age.… (Results p.418-420 §831)
+- …Out of every 1,000  **leprous**  males 246 (col. 8) are under 30 years of age; a_nd so forth. > The fi… (Results p.418-420 §831)
+- … 30 years of age; a_nd so forth. > The figures show very clearly that  **leprosy**  is almost unknown in the earlier stages of life, that it seldom devel… (Results p.418-420 §831)
+- …Nearly a third of the whole  **lepers**  of either sex are returned as over 50 years old.… (Results p.418-420 §831)
+- …XV. -  **Leprosy** , do. do.… (Operations p.37 §901)
+- …Column 12. - Enter as "  **lepers**  " only those who suffer from real leprosy {jusdm or knh.r); not those… (Instructions p.14 §18)
+- …Column 12. - Enter as " lepers " only those who suffer from real  **leprosy**  {jusdm or knh.r); not those who have mere leprous discoloration of th… (Instructions p.14 §18)
+- …ho suffer from real leprosy {jusdm or knh.r); not those who have mere  **leprous**  discoloration of the skin (pli/il bahn).… (Instructions p.14 §18)
+
+## shock / famine / scarcity (137; code: neutral)
+
+- …, anymaterial reduction in the sup ply entails distress if not actual  **famine** ; and while the Eastern Plains, comprising only aquarter of the area o… (Results p.5 §9) [lahore;plains_generic]
+- … n a Canals, so that it is for the most part well prole ( ted against  **famine** .… (Results p.5 §11)
+- …central portion next to be described are the parts of the Panjabwhere  **famine**  is most to bedreadeda.… (Results p.5 §12)
+- …sible, But in this very circumstance they find their security against  **famine**  or distress from drought; for their cultivation is almost independent… (Results p.6 §18)
+- …circumstance they find their security against famine or distress from  **drought** ; for their cultivation is almost independent of rain, a failure of wh… (Results p.6 §18)
+- …ost independent of rain, a failure of which means little worse than a  **scarcity**  of grass, in itself a sufficiently serious calamity1.… (Results p.6 §18)
+- …ittle is sufficient if the fall comes at the right time, and absolute  **drought**  occurs so seldom, that the crops may be said never to fail from this … (Results p.6-7 §19)
+- …Fur the most part in but little danger from  **famine** , Tract V. - Esstero Piaine (Central). - Oerapying the watro of the Ea… (Results p.8-10 §23) [plains_generic]
+- …agricultura! pit os tha south pertoral, Beveral large tone: liable to  **famine** .… (Results p.8-10 §23)
+- …No  **famine**  possible, beyond distress from feilure of gram.… (Results p.8-10 §23)
+- …No large towuse, For the most part eecure from  **famine**  Tract 1%. - Sahk Range (Table-land). - Peshdwar caller.… (Results p.8-10 §23)
+- …nfair to tax; and in a tract in Peshawar which had suffered much from  **drought** , the people thought that Government was going to give them relief bas… (Results p.13 §40) [peshawar]
+- …And the first half of the century was fitly closed by the  **famines**  of 1753 and 1759.… (Results p.51 §115)
+- …In the midst of all this misery came the " great  **famine** ," as the people still call it, of r 7 8 3.… (Results p.51 §117)
+- … acacia and the cotton plant were greedily devoured, "so many died of  **starvation**  that bodies were thrown into the wells unburied, mothers cast their c… (Results p.51 §117) [peshawar]
+- …Many " ruins of old villages are traceable to this  **famine** ; and stories are still told of the extraordinary friendships which gr… (Results p.51 §117)
+- …The  **famine**  was followed by Teat " mortality from fever and ague, and a large pro… (Results p.51 §117) [gujrat;hazara;lahore]
+- … from fever and ague, and a large proportion of those who had escaped  **starvation**  fell victim to disease." (Saunders and Waterjield - Lahore and, Gujra… (Results p.51 §117) [gujrat;hazara;lahore]
+- …rat Reports.) Even in Hazara, which has escaped untouched by the many  **droughts**  which have since devastated the Panjab, " this famine fell with terri… (Results p.51 §117) [gujrat;hazara;lahore]
+- …d by the many droughts which have since devastated the Panjab, " this  **famine**  fell with terrible severity.… (Results p.51 §117) [gujrat;hazara;lahore]
+- … seers per rupee, and was not to be had " even at that price when the  **famine**  was at its height; and popular accounts describe the district as near… (Results p.51 §117)
+- …During the first forty years of the century six  **famines**  of greater or less severity occurred, in 1802, 1812, 1817, 1824, 1833… (Results p.51 §118)
+- …of people to cut them, " and was succeeded in the following year by a  **drought**  of considerable severity.… (Results p.51 §118)
+- …The  **famine**  of 1833 was almost equal in severity to that of 1783.… (Results p.51 §118)
+- …The people of "hohtak sav of this  **famine** : - "The shop-keeper hid in his house, the child wept over its meal " … (Results p.51 §118)
+- …hawe). lo the central districts the distress was not so severe, but "  **famine**  raged in Kashmir, and a great influx of people was. the result, most … (Results p.51 §118)
+- … e a c h e d t h e P a n j a b - and of prosperityinterrupted only by  **famine**  andpestilence, two evils whose terrors diminish a t each return, asth… (Results p.56 §128)
+- …In 1851-52 tiiere wasadrought almost amounting to  **famine** , attended with " infinitely disastrous " effect on the crops, in i 8 … (Results p.56 §128) [dehli]
+- …ended with " infinitely disastrous " effect on the crops, in i 8 6 0,  **famine**  raged to the east of the Satluj, andwheat rose at Dehli from 24 to 8 … (Results p.56 §128) [dehli]
+- …"The effects of the previous  **drought** , and of the confusion which had reigned hi the mutinies, soon became … (Results p.56 §128)
+- …Herds of cattle perished, and genera) emigration from the "  **famine-stricken**  tract took place.… (Results p.56 §128)
+- …The mortality from  **starvation**  was considerable." {Administration Report.) Relief was then for the f… (Results p.56 §128)
+- …The  **famine**  was still more severe in Bi'kaner and M fir war and across t h e J a … (Results p.56 §128)
+- …e in ballads the distress that prevailed: - " In the beginning of the  **famine**  died the menials, in the middle the village artisans, in the end the … (Results p.56 §128) [rohtak]
+- …sts: - "The granaries of the PanjjEb had been thoroughly exhausted by  **famine** , and the new harvests were closely stored ami "jealously husbanded.… (Results p.56 §128)
+- … at Penhatc-.tr, bud the crisis " was surmounted." In 1868-69 another  **famine**  of far greaterseveritydevastatedthesame tract, andbrought in its trai… (Results p.56 §128)
+- …lly rain at theend of 1869 alone " saved t h e P r o v i n c e from a  **famine**  worse than that of 17S3, which would have desolated thecountry.… (Results p.56 §128)
+- …Notwithstanding this, the loss of life by actual  **starvation**  is believed to have been considerable.* " Hundreds of people are in a… (Results p.56 §128)
+- … have been considerable.* " Hundreds of people are in a state of semi- **starvation** , never getting enough to eat from one day to another.… (Results p.56 §128)
+- …Sixty-five thousmid cattle have died and saved the mvnials from  **starvation** .… (Results p.56 §128)
+- …" The  **famine**  was followed throughoutthe whole Province by a " terrible epidemic of… (Results p.56 §128)
+- …Again, in 1877-78,  **drought**  prevailed east of the Satluj, which only narrowlyescaped rising to th… (Results p.56 §128)
+- … of the Satluj, which only narrowlyescaped rising to the horrors of a  **famine** .… (Results p.56 §128)
+- …bv his knife." Andthe fever which seems ever to follow in thesteps of  **famine**  was more severe than usual, and againspread far beyondthe limits of t… (Results p.56 §128)
+- …s more severe than usual, and againspread far beyondthe limits of the  **scarcity** .… (Results p.56 §128)
+- …; they watered 880 square miles in 1869, and nearly 1,500 in the late  **drought** .… (Results p.56-58 §129)
+- … **Drought**  in the East. 114 miles of Bari Doab Canal opened. 1 Famine in Dehli, … (Results p.56-58 §129) [ambala;dehli;hissar]
+- …Drought in the East. 114 miles of Bari Doab Canal opened. 1  **Famine**  in Dehli, Hissar and Ambala divisions.… (Results p.56-58 §129) [ambala;dehli;hissar]
+- …Prices still at  **famine**  rates.… (Results p.56-58 §129)
+- … **Scarcity**  in Bengal and Kabul caused high prices.… (Results p.56-58 §129)
+- … **Famine**  confined to the east of the Panjab and Bahawalpur (see section 128).… (Results p.56-58 §129) [bahawalpur]
+- … **Famine**  terribly severe east of Satluj (see sec. 12S).… (Results p.56-58 §129)
+- …Prices did not rise, though 118,000 tons of grain sent to Bengal  **famine** , very good.… (Results p.56-58 §129)
+- …Prices fell though great export to Madras  **famine**  and Europe.… (Results p.56-58 §129)
+- … **Famine**  just escaped.… (Results p.56-58 §129)
+- …ir, which had poor crops and were crowded with fugitives from Kashmir  **famine** .… (Results p.56-58 §129) [ambala;dehli;hills_generic;hissar]
+- … **Famine**  in Kashmir, Bombay and Madras.… (Results p.56-58 §129)
+- …Crops bad especially in south; distress almost amounted to  **famine**  in Dehli Hiss'T, and Pesh war divisions and in Derah Ghazi Khan.… (Results p.56-58 §129) [dehli;dera_ghazi_khan]
+- …Prices at  **famine**  rates owing to Rahul campaign which also raised prices of labour.… (Results p.56-58 §129)
+- … **Famine**  in Kashmir.… (Results p.56-58 §129)
+- …of our population into absolute want; while anything approaching real  **drought**  or famine deprives the great bulk of the people of the present means … (Results p.58-59 §131)
+- …lation into absolute want; while anything approaching real drought or  **famine**  deprives the great bulk of the people of the present means of subsist… (Results p.58-59 §131)
+- …where failure is but seldom to be apprehended, and the area of normal  **drought**  where failure is comparatively immaterial, as cultivation is impossib… (Results p.58-59 §131)
+- …he rains fail and distress ensues; next year the rain fails again and  **famine**  devastates the country, while Nature oi Kamine.… (Results p.58-59 §131)
+- …The 1802 Moderate 19 = 10 + 9 10 1812 Severe.  **famine**  is followed by virulent epidemics of fever and cholera, the Slight. .… (Results p.58-59 §131)
+- …! prospers till the swing of the pendulum bring-, with it a return of  **famine**  and pestilence.… (Results p.58-59 §131)
+- …us of 1855 was taken exactly half-way between two of these periodical  **famines** , annexation had only preceded it b y an interval of six years, and it… (Results p.59-61 §132)
+- …wereyears of fair harvests and untroubled by pestilen< e Thencame the  **famine**  of i860, not one of the worst kind, which only lasted one year and wa… (Results p.59-61 §132)
+- …The terrible  **famine**  of 1869 followed, with two years of failure of cropsand exceptional m… (Results p.59-61 §132)
+- …Seven more favourable years followed, to be again succeeded by the  **drought**  of 1N77, which, if it did not reach actual famine pitch, has been suc… (Results p.59-61 §132)
+- …n succeeded by the drought of 1N77, which, if it did not reach actual  **famine**  pitch, has been succeeded by three years of sickness, war, agricultur… (Results p.59-61 §132)
+- …On the one hand several successive M of  **droughtbevond**  the border had caused great distress, and had driven tin; hill-men in… (Results p.65-66 §143) [hills_generic]
+- … remainder of the Western Plains of the Panjab, suffers terribly from  **famine** , and especially so suffered in the famine of 1868.… (Results p.66-67 §145) [bahawalpur;plains_generic]
+- …njab, suffers terribly from famine, and especially so suffered in the  **famine**  of 1868.… (Results p.66-67 §145) [bahawalpur;plains_generic]
+- …Till the Utc  **famine** , w hcn Government insisted upon the prohibition being removed, all em… (Results p.70-71 §151)
+- …be judged of from the following account of w hat happened in the late  **famine** , taken from the PanjAb Administration Report of i878-79 It must be re… (Results p.70-71 §151)
+- …ati r ercry** ihfaig that can be taken from him; and th occurrence of  **scarcity**  or famine doc not induce them to dimini h their denutnd, o **that tb*… (Results p.70-71 §151)
+- …* ihfaig that can be taken from him; and th occurrence of scarcity or  **famine**  doc not induce them to dimini h their denutnd, o **that tb* ealUvrnto… (Results p.70-71 §151)
+- …The ' vrwa of ffvain U kepi dovn, even in time* of  **famine** , to so low a rate that importation from the Paajab vould not he pnoii… (Results p.70-71 §151)
+- …on there is a constant tendency to emigrate into the Panjilb while tn  **famine**  years crowds of immigrants er waiTwwgour with their whole families in… (Results p.70-71 §151)
+- …ants of tamine*stric|ceii fugitives who settled therr in the terrible  **famine**  of 1783; whfle?ii i?3;j, a:>d 350 Kaagm - \ 5'"9 Amnbar ,\ ag ain in … (Results p.70-71 §151)
+- …"II. - Migrations of the People. families fleeing from oppression and  **starvation** ; and that the men went on to Amritsar where they had friends,and to R… (Results p.70-71 §151) [amritsar;jhelum;peshawar;rawalpindi]
+- …ttlers in those parts, but also still more numerous gtaziers whom the  **drought**  of the years immediately preceding the Census had driven down to the … (Results p.72-74 §156) [plains_generic]
+- …In 1866 an English Superintendent was appointed; in 1868, just as the  **famine**  began which raged with such severity in the neighbouring tracts of Ra… (Results p.72-74 §156)
+- …etch the Eastern Plains which, situated between them and the arid and  **famine-scourged**  prairies of RAjputana, present in their river valleys, their canal-ir… (Results p.76-77 §160) [plains_generic]
+- …he western districts are not subject to that periodical recurrence of  **scarcity**  which ever and again drives the inhabitants of many of the eastern di… (Results p.76-77 §160)
+- …the male figures; while the immigration of fugitives from the Kashmir  **famine** , who appear to have left their women behind them in the tracts immedi… (Results p.77 §162) [hills_generic;jhelum;peshawar;rawalpindi]
+- …acted by the development of neighbouring tracts, and of Gurgaon where  **famine**  and disease have driven the people forth.… (Results p.78 §166) [gurgaon;hills_generic;jhang;montgomery;plains_generic;shahpur]
+- …The evil M f.. r 0 n f the native rule, and still more the terrible  **famine**  which has latelv devastatedJCashmfr, have driven thouo a n ds of star… (Results p.82 §172)
+- …ation which under our rule is no longer wasted by war or decimated by  **famine** .… (Results p.83 §175) [plains_generic]
+- … course of the troops themselves, while that from Kashmir consists of  **famine**  fugitives in search of labour.… (Results p.88-89 §175)
+- …le large numbe i of Kashmiris crossed the border in their flight from  **famine** .… (Results p.88-89 §175) [hazara;hills_generic]
+- …The generally smaller increase has already been explained by the  **famine**  and disease which succeeded the Census of 1868 and preceded that of 1… (Results p.96 §187)
+- …The increase altogether has been small owing to the  **famine**  and disease which have marked so many of the last 13 years.… (Results p.96-98 §188)
+- …se up to the verge of subsistence, and where a failure of crops means  **famine** .… (Results p.96-98 §188) [dera_ismail_khan]
+- …The  **famine**  " prices of B e h a r a n d O u d h would here b e considered as phje… (Results p.96-98 §188)
+- … yetthe prevailing high prices do not betoken aiiylc thing resembling  **famine** , and have no effect in checking the natural expansion of the populati… (Results p.96-98 §188)
+- … have suffered terribly from sickness and somewhat less severely from  **drought**  during the 13 years since the last Census, they are for the most part… (Results p.96-98 §188) [hills_generic]
+- …icts of the Jamna zone; and here disease has been even more rife, and  **famine**  far more severe than in the group Abstract No. 43, s#ow/xg annual Dea… (Results p.96-98 §188) [hissar]
+- …villages of the Karnal district which had suffered most severely from  **drought**  in 1877, the population was found to have decreased between 1868 and … (Results p.96-98 §188) [karnal]
+- …In the Kaithal tahsil, where the  **famine**  of 1868-69 was officially declared to have been more severe than in a… (Results p.96-98 §188)
+- …Further, it so happened that just as disease and  **drought**  were trying the people of Gurgaon Gurgaon , . 225 | Rohtak . . . 185.… (Results p.98 §190) [dehli;gurgaon;karnal;rohtak]
+- …ed the decline of the Mughal empire, and more especially the terrible  **famine**  of 1840 Sainbat (1783 A.D.) laid 'the wholo country waste, and in the… (Results p.99-101 §192)
+- …s, the first settlers being those who had a tradition chat belbiv the  **famine**  of 1840 Sambat their ancestors bad held land here.… (Results p.99-101 §192) [patiala]
+- … Districts to the West district has passed through several seasons of  **scarcity**  since i S 6 S, but has suffered from no famine so severe* as t o seri… (Results p.99-101 §192) [montgomery]
+- …h several seasons of scarcity since i S 6 S, but has suffered from no  **famine**  so severe* as t o seriously increase the number of deaths or check th… (Results p.99-101 §192) [montgomery]
+- …ected, the new comers take sometime to settle down, and ""a season of  **scarcity**  drives some of them from one part of the district t o another, or bac… (Results p.99-101 §192)
+- …ly have wandered in search of greater comfort, especially in times of  **scarcity** .… (Results p.99-101 §192) [sirsa]
+- …the time of the Census some parts of the district were suffering from  **drought** ,-and part of the population, as their custom is in such seasons, had … (Results p.99-101 §192)
+- …and /Jrn a/e/isis) are sacred; and only in the d: a -t extremities of  **famine**  will their leaves lie cut for. the call le.… (Results p.120-121 §233)
+- …" As  **famine**  from the desert, so comes evil from a Brahman." 1 The following descr… (Results p.122-123 §237) [plains_generic]
+- …One account relates how in the time of Chandra Gupta a  **famine**  fell upon the country of Ujjain, and how a part of the Jains there co… (Results p.133-134 §257)
+- …But  **famine**  and other causes, already fully discussed in the chapter on the Fluct… (Results p.165-166 §315)
+- …long to the same class; but some of them may be Gaddis driven down by  **famine**  or the winter snows from the mountain range which separates Chamba fr… (Results p.166-167 §318) [chamba;gurdaspur;hills_generic;kangra]
+- … considerable numbers with merchandize of sorts; while the seasons of  **drought**  and distress which preceded the Census drove many of the frontier hil… (Results p.201-202 §390) [bannu;hills_generic;peshawar]
+- …e Pathans have been driven out of Afghanistan by internal feuds or by  **famine** , and have taken refuge in the plains east of the Indus.… (Results p.218 §413) [plains_generic]
+- …Till the great  **famines**  of 1759 and 1783 A.D. they are said to have held all the lower valley… (Results p.269-270 §492)
+- … disputes are sure t o follow; and the villagers have aproverb: " A s  **famine**  from the desert, so comes evil-'from a B r i h m a n.… (Results p.283-285 §512) [plains_generic]
+- …ant and conceited, he will not dig till driven to it " by the fear of  **starvation** , and thinks that his holy descent should save his brow from the need … (Results p.285-286 §515)
+- …miris. sJcondlyTthe recent immigrants driven from Kashmir by the late  **famine**  into our sub-montane districts or attracted by the special demand for… (Results p.303-305 §556) [hills_generic]
+- …e probably present ri.e Paniab as settlers from across the border, as  **famine**  fugitives, and m the Dogra regiments of our " I believe their Rajput … (Results p.305-307 §558)
+- …nd Faridkot They are said to have been Rajputs driven from Bhatner by  **famine** , who were employed by the Rai of Raikot in Ludhiana for purposes of t… (Results p.315 §583) [faridkot;firozpur;hills_generic;ludhiana]
+- …In 1877 and 1878 there was something like  **famine**  in the east of the Panjab, combined with terrible fever and disease; … (Results p.347 §668)
+- …It was these years of  **famine** , when the children returned at the Cen1870. sus as between 2 and 4 we… (Results p.347 §668) [ambala;dehli;jalandhar]
+- …ivisions the figures for 1877 are smallest, and it was there that the  **famine**  was worst and its results would be most immediately felt.… (Results p.347 §668) [dehli]
+- … though they share with their neighbours that liability to periodical  **famine**  which is such an effective check upon increase of population.… (Results p.350 §671)
+- …We should expect the aged to die first in seasons of  **scarcity** ; and we know that the effect of privation is far more fatal with male… (Results p.351-353 §674)
+- …o be n o years old, and declared he was of mature age in the terrible  **famine**  of 1783.… (Results p.355-357 §678)
+- …ives are-often absent at their parents' houses, especially in time of  **drought** . 697.-Turning to religion we find that polygamy is far more common am… (Results p.366-367 §696) [sirsa]
+- …f the community which is-less than any other affected by distress and  **famine** , for their employment is most permanent in its nature.… (Results p.381 §723)
+- …ging the fact is more often due to a competition for labour than to a  **scarcity**  of land, and the tenant abandons his holding, not because the landlor… (Results p.383-384 §727)
+- …xception of the leather-workers who perhaps profit more in seasons of  **drought**  by the mortality among the cattle than they lose by the failure of th… (Results p.385-386 §731)
+- …he classes which need cause anxiety to the administration in years of  **drought**  or famine.… (Results p.387-389 §740)
+- …which need cause anxiety to the administration in years of drought or  **famine** .… (Results p.387-389 §740)
+- …In this district during Census operations the " **drought**  continued.… (Operations p.20-22 §862)
+- …In Pinch something like  **famine**  rates prevailed.… (Operations p.44-45 §919)
+- …ickly on the close of the war and preceded by three years' continuous  **drought** , the Census found t be j pie in a " very distressed and anxious condi… (Operations p.54-55 §935)
+
+## state_medicine / dispensary / hospital (11; code: state)
+
+- …was employed in making arrangements for the enumeration of prisoners,  **dispensary**  patients, gangs of workmen, travellers by boat, rail and road, and ot… (Results p.12 §38)
+- …rn babes as half a child each, and how a third had come away from the  **hospital**  with blank schedules because all the patients had died; and the final… (Results p.13 §41)
+- …" Government  **hospital**  assistants are grouped with " National Government," while Government … (Results p.381 §724)
+- …he year 1881 no fewer than 91,000 cases of ophthalmia admitted to Our  **hospitals** , or nearly as ninny as the total number of blind persons in British T… (Results p.413-415 §822) [kohat]
+- …y; and in Kohat no less than one-third of the whole admissions to the  **dispensary**  in ISSQ were on this account.… (Results p.413-415 §822) [kohat]
+- …d ; and the reluctance which natives feel to bring their women to our  **dispensaries** , or to allow operations to be performed upon them, p e r h a p s expl… (Results p.413-415 §822)
+- …. - TheCensus of all public institutions,such as gaofc, police-lines,  **dispensaries** , hospitals, asylums, and the like, and of gangs of workmen employed o… (Operations p.24 §871)
+- …of all public institutions,such as gaofc, police-lines, dispensaries,  **hospitals** , asylums, and the like, and of gangs of workmen employed on railways,… (Operations p.24 §871)
+- …- The census of all public institutions, such as jails, police lines,  **dispensarieSj**  lock hospitais poor*hotises, asylums, and the like, should be taken t… (Instructions p.5-6 §9)
+- …But in jails,  **dispensaries** , and the like, where few or no distinct families reside, a separate h… (Instructions p.10-12 §17)
+- … public institutions, such a s office-buildings, jails, police lines,  **dispensaries** , and the like, should have one single number for each premises, howev… (Instructions p.10-12 §17)
+
+## state_medicine / medical officer / sanitation (12; code: state)
+
+- …le wells sunk in the long hollows of the thai or sandy desert and the  **drainage**  of the bar or stiff loam uplands collected in 1 Rain, of course, is n… (Results p.6-7 §19) [hills_generic;jhelum;plains_generic]
+- …ed throughout the jungle wherever a local hollow collects the surface  **drainage** , the crops must be watched by night if anything is to be saved from t… (Results p.44 §102)
+- …heseconditionsthe universal ignorance of the most elementary rules of  **sanitation** , the prevalence of ideas as to privacy which render it impossible to … (Results p.58-59 §131)
+- …ual effect in reducing the urban birth-rates; while the difference in  **sanitation**  between the larger cities with their more carefu' administration, and… (Results p.78-80 §167)
+- …Bellew in the  **Sanitary**  Report of 1880.… (Results p.98 §190)
+- …Future increase and decrease of population. - Hitherto all  **sanitary**  and other statistics have been calculated on the figures of the Censu… (Results p.99-101 §192)
+- …ng the course of t h e G h a g g a r, andto some extent along the old  **drainage**  channels further west, which now carry no water.… (Results p.99-101 §192)
+- …A set of the most probable age curves can easily be worked out in the  **Sanitary**  Commissioner's Office from the figures of Table VII; and I think that… (Results p.355-357 §678)
+- …A t the same time the  **Civil Surgeon**  of Muzaffargarh points out that " there are " m a n y beggars who pre… (Results p.409-411 §815) [muzaffargarh]
+- …Chetan Shah,  **Civil Surgeon**  of Jhang, says that women suffer far more than men from inverted eyel… (Results p.413-415 §822) [jhang]
+- …o them by the medical authorities, and greater attention paid to the " **sanitary**  condition of their towns and villages, it is probable that this infir… (Results p.416 §827)
+- …II. - I doubt whether the details by age are of any value, unless the  **Sanitary**  authorities want them.… (Operations p.69 §966)
+
+## state_medicine / vital registration (31; code: state)
+
+- …dule would have sufficed; that, for instance, in the present state of  **registration**  of births and deaths detailed statistics of age, even if attainable w… (Results p.16 §50)
+- …an the later ones, and especially = the earliest figures of all, when  **registration**  was in its infancy.… (Results p.56-58 §129)
+- …gh the gencral increase in the rates is largely duc to improvement in  **registration** , vet that improvement has becn gradual and constart, = and sudden flu… (Results p.56-58 §129)
+- …Health abnormally bad; worst since  **registration**  began.… (Results p.56-58 §129)
+- …ce at Supplementary Table L of Appendix C, which gives death-rates as  **registered**  for the last 12 years, is sufficient to show how incomplete the regis… (Results p.92 §182)
+- …tered for the last 12 years, is sufficient to show how incomplete the  **registration**  must be in many of the Panjab districts.… (Results p.92 §182)
+- …Between 1868 and 1S81 about six million deaths were  **registered**  in the Panjdb, of which four millions were ascribed to fever and only… (Results p.98 §190)
+- …The following figures, which show the number of bucksnub lished and  **registered**  in the Panjabduring the last six years in each of the languages, are … (Results p.162-163 §306)
+- …act No. 97 on page 312, which shows the number of each criminal caste  **registered**  under the Criminal Tribes Act in each district of the Panjib.… (Results p.312 §575)
+- …From these figures it appears that the Bawarias are  **registered**  as professional criminals only in Firozpur and Ludhiina, and that in … (Results p.312 §575) [firozpur]
+- …d that in the former district only a small portion of the caste is so  **registered** .… (Results p.312 §575) [firozpur]
+- …d it will be seen from Abstract No. 97 on the next page that they are  **registered**  under the Act in nine districts.… (Results p.313 §577)
+- … a very criminal tribe, and in Sialkot they are (see Abstract No. 97)  **registered**  as such and have been settled by Government in small villages and giv… (Results p.313 §578) [sialkot]
+- …inas are of two classes, the ' Zamindari,' or agricultural, and the '  **Chaukidari** ,' or watchmen.… (Results p.315 §582)
+- …" The ' **Chaukidari** ' Minas, though of the same tribe as the other class, are distinct fro… (Results p.315 §582)
+- …Many of the ' **Chaukidari** ' Minas take to agriculture, and,- I believe, thereby lose caste to so… (Results p.315 §582)
+- …" These  **Chaukidari**  Minas are the famous marauders.… (Results p.315 §582)
+- …Some villages pay them highly as  **Chaukidars**  to refrain from plundering and to protect the village from others.… (Results p.315 §582)
+- …Major Impey, then Political Agent of Alwar, issued orders placing the  **Chaukidari**  Minas under sur" veillance; and under Major Cadell's direction lists … (Results p.315 §582)
+- … am not sure that, although speaking generally Minas are divided into  **Chaukidari**  and Zamindari, there is any hard and " fast line between the two clas… (Results p.315 §582)
+- …They are almost all Hindus and belong to the  **Chaukidari**  section and the Kagot clan (see further under Meo, section 478).… (Results p.315 §582)
+- … figures of Abstract No. 97 on page 312, a greater number of them are  **registered**  under the Criminal Tribes Act than of any other caste except Sansi.… (Results p.315 §583)
+- …Abstract No. 97 on page 312 shows the numbers  **registered**  as professional criminals.… (Results p.315-316 §584)
+- …They are not  **registered**  under the Criminal Tribes Act.… (Results p.315-316 §584)
+- …of criminals found in the Rawalpindi district, where some of them are  **registered**  as.criminals.… (Results p.315-316 §584) [rawalpindi]
+- … and that though a slight annual increase is probably due to improved  **registration** , yet that increase has been for many years very small, and that the r… (Results p.347 §668)
+- …Even in England these statistics are based upon the  **registration**  of births and deaths and not upon the Census statistics; indeed the C… (Results p.355-357 §678)
+- …heading the district staff in the Police, Educational, Medical, Jail,  **Registration** , and similar departments, which, being directK subordinate to the Dep… (Operations p.10-12 §849)
+- …owing annual death-rates per mille "OP Population According" to" the " **registration**  of deaths 'from 1868 to 1881.;… (Supplementary Tables p.26-28 §5)
+- … superior officers of the Public Works, Educational, Medical, Forest,  **Registration**  and other departments of Government, should be freely utilised for th… (Instructions p.3 §3)
+- …e, these two columns will ordinarily beempty; but if a school-master,  **chaukidar** , & c, actually lives in them and has no separate home where he eats h… (Instructions p.10-12 §17)
+
+## state_medicine / vaccination (3; code: state)
+
+- …" but ** untrained Native Doctors" as " Unqualified Prartitioners;" "  **Vaccinators**  " as " Subordinate.Me*lic:il Service." but " Pr.-bai i.-n ary Vaccina… (Results p.380 §719)
+- …inators " as " Subordinate.Me*lic:il Service." but " Pr.-bai i.-n ary  **Vaccinators** " with trained Native Doctoin; and so forth in many other instances.… (Results p.380 §719)
+- …T h e spread of  **vaccination** ' and the greater facilities now afforded for medical treatment, combi… (Results p.413-415 §822)
+
+## vital / infancy / childbirth (91; code: neutral)
+
+- …ases there was a tendency to conceal the existence of old persons and  **infants** , whom it would obviously have been unfair to tax; and in a tract in P… (Results p.13 §40) [peshawar]
+- …ted it in April I was attended by a hundred troopers and a company of  **infantry** : when I went there in A ogust I was "accompanied by a single horseman… (Results p.52-53 §120)
+- …The only survivors were a woman and her  **infant** , who escaped "because the mother happened to be serving at the time a… (Results p.52-53 §120)
+- …specially = the earliest figures of all, when registration was in its  **infancy** .… (Results p.56-58 §129)
+- …emi-Buddhas, who, as each Lama died, was born again in Unperson of an  **infant**  that might be known by the possession of certain divine marks.… (Results p.129-130 §252)
+- …to Dehli and there imprisoned, and the treatment he received while in  **confinement**  hastened if it did not cause his death.… (Results p.136-137 §261) [dehli]
+- …Female  **infanticide**  is said to have been practised among " them to a great extent in form… (Results p.234 §434)
+- … hills, " with little or no religion, and much given to polyandry and  **infanticide** ." They have now, in apparent imitation of the Awans, setupa claim to … (Results p.257 §463) [hills_generic;rawalpindi]
+- …At one time  **infanticide**  is said to have prevailed " among them, but I do not think there is m… (Results p.261-263 §492)
+- …distinct c l a s Q not on7; their offspring, but also girls bought in  **infancy**  or joining the community in later life and devoting themselves to pro… (Results p.305-307 §558)
+- …This error is generally small, though largest in the earlier years of  **infancy**  when mortality is greatest.… (Results p.344-345 §662)
+- …those of 1877 a s high as they would naturally be after deducting the  **infant**  deaths for three full years, while those for 1878 and 1879 are low; a… (Results p.347 §668)
+- …marry without exception, and receive no skilled care in the perils of  **childbirth** .… (Results p.351-353 §674)
+- …The custom of early marriage can only affect the  **infant**  population in two ways.… (Results p.353-355 §676)
+- …f increase of population and upon the average life of the generation,  **infant**  mortality being constant.… (Results p.355-357 §678)
+- …ase depends upon the proportion of annual births to total population,  **infant**  death-rates being constant.… (Results p.355-357 §678)
+- …(2) the rate of  **infant**  mortality;… (Results p.355-357 §678)
+- … in three ways, by producing children in greater numbers, by reducing  **infant**  mortality, or by killing off your adults at an earlier age.… (Results p.355-357 §678)
+- …The climate appears more favourable to  **infant**  life if proper ' cared for than that of England; but native children … (Results p.355-357 §678)
+- …I doubt whether the rates of  **infant**  mortality are not even higher in proportion to those of adult mortali… (Results p.355-357 §678)
+- …But wherever  **infant**  marriage is the custom, the bride and bridegroom do not come marriage… (Results p.355-357 §678)
+- … of distress or even ruin; and in old days, if not now, led to female  **infanticide**  on a large scale.… (Results p.358 §683)
+- …I shall return to this subject in discussing the question of  **infanticide** .… (Results p.358-359 §684)
+- …It will be observed that although the proportion of young  **infants**  is greater in the Panjab than in the countries of Europe, a far small… (Results p.359 §686)
+- …ormer than in the latter; although in Multin, where the proportion of  **infants**  is largest, the figures approach more nearly the European standard, a… (Results p.359 §686)
+- …standard, and actually exceed those of France where the proportion of  **infants**  is abnormally low.… (Results p.359 §686)
+- …is better content to live with a husband chosen by her parents in her  **infancy**  than with no- husband at all, and often remedies this latter state by… (Results p.361-362 §689)
+- …however, that it obtains only in the higher hills, as it appears that  **infant**  marriage is universal in Kangra proper.… (Results p.367-368 §699) [kangra]
+- …Thus the normal proportion of females in early  **infancy**  may be taken at about 950, while between 20 and 25 years of age it dr… (Results p.370 §699)
+- …Proportion of the sexes at birth and in  **infancy** . - I now turn to the consideration of the proportion of the sexes at … (Results p.370-371 §702)
+- … accurate than those for the later ages, partly because the age of an  **infant**  is more exactly known than that of an adult, but still more because t… (Results p.370-371 §702)
+- …Or all of three causes, a smaller proportion of female births, female  **infanticide** , and excessive female mortality.… (Results p.370-371 §702)
+- …st Provinces, where special attention has been paid to the subject of  **infanticide** , writes to m e: " I t is generally held that infanticide " is not pra… (Results p.370-371 §702)
+- …e subject of infanticide, writes to m e: " I t is generally held that  **infanticide**  " is not practised after the age of One year, that is that death is n… (Results p.370-371 §702)
+- …emales to males under the age of one year, including not only newborn  **infants**  but babies of 11 months or more.… (Results p.370-371 §702)
+- … in European countries at least the mortality in the earlier years of  **infancy**  is far greater for males than for females, being in England for.the f… (Results p.370-371 §702)
+- … been at work, our proportion of females derived from the figures for  **infants**  of under one year of age is probably larger than the proportion of fe… (Results p.370-371 §702)
+- …ere is another possible explanation of the small proportion of female  **infants**  in years of distress.… (Results p.371 §703)
+- …Whether or no female  **infanticide**  prevails in the Panjab to any considerable extent - and I believe tha… (Results p.371 §703)
+- …ver that the female is less welcome and worse cared for than the male  **infant** .… (Results p.371 §703)
+- …How far the small proportion of female  **infants**  in years of want is due to this cause, and how far to an actual decre… (Results p.371 §703)
+- …But this explanation will not help us in the matter of  **infants** .… (Results p.371-372 §704)
+- …suggested that a male baby in arms will be returned as Sikh while its  **infant**  sister will be returned as Hindu.… (Results p.371-372 §704)
+- …s either practise or have in former generations been wont to practise  **infanticide**  to an extent which has never even been dreamed of by us.… (Results p.371-372 §704)
+- …subject when I come 817 847 Ambala ... 837 to discuss the question of  **infanticide** .… (Results p.371-372 §704) [ambala]
+- …e with them the male in804 Sialkot 775 774 fants and leave the female  **infants**  behind.… (Results p.371-372 §704) [amritsar;gurdaspur;hushyarpur;sialkot]
+- …Again if  **still-born**  children be included, the proportion of male to female births in Euro… (Results p.372 §705)
+- …Further, whether female  **infanticide**  is now practised or not, we know certainly that it was a common custo… (Results p.372 §705)
+- … satisfactory basis for comparison - the proportion of female to male  **infants**  does not appear to be smaller than might reasonably be expected when … (Results p.372 §705)
+- …this edition, and the passage which I shall presently quote regarding  **infanticide**  is not to be found in the earlier editions.… (Results p.372-373 §706)
+- …y be sus678 Taga 84S I Karral pected of any tendency or temptation to  **infanticide** . 761 Biloch Thakar 852 Daiidpotra Khatri 770 55 All the foreign Musal… (Results p.373 §707)
+- …Even the Meos and Tagas so commonly acPathan 83S Rathi 905 cused of  **infanticide** , and the Gakkhars who 750 years ago were a Arora 838 Awan 916 All cas… (Results p.373 §707)
+- …The hill Brahmans seem to be absolved of all suspicion of  **infanticide** , as do the Rajputs of K ngra as a class.… (Results p.373 §707)
+- … division who are said in the old days to have never allowed a female  **infant**  to survive, there are nearly half as many males again as females.… (Results p.373 §707) [gurdaspur]
+- …InspectorGeneral of Police in the North-West Provinces, tells me that  **infanticide**  is not even suspected in a tract unless the proportion of females to … (Results p.375 §707)
+- … there then any cause besides a present and existing custom of female  **infanticide**  which can account for this small proportion of females?… (Results p.375 §707)
+- …in their marriages, " during former times invariably practised female  **infanticide** ; but this practice has now been discontinued for a considerable perio… (Results p.375 §707)
+- …an daughters.' " That this result would follow from the above form of  **infanticide**  seems almost certain; that is if we assume that a sex" producing tend… (Results p.375 §707)
+- … From the several foregoing cases we have some reason to believe that  **infanticide**  practised in the manner above explained, ' tends to make a male-produ… (Results p.375 §707)
+- …It is possible, indeed it seems probable, that a habitual practice of  **infanticide**  continued for generations, would gradually weed out the families who … (Results p.375 §707)
+- …ct rules which bind precisely those classes in the Panjab among which  **infanticide**  used to be most common, to marry into classes with the same customs a… (Results p.375 §707)
+- …classes among whom the proportion of females is smallest did practice  **infanticide**  as a habit for many generations; and it may be that the hereditary te… (Results p.375 §707)
+- …help to explain variations in the proportion of the sexes, even where  **infanticide**  had never been practised; for among castes or races like the vagrant … (Results p.375 §707)
+- …Opinions of officers on the prevalence of  **infanticide** . - I shall conclude my treatment of the subject by quoting the opinio… (Results p.375-377 §710)
+- …Of these, twenty-four give it as their deliberate opinion that  **infanticide**  is unknown.… (Results p.375-377 §710)
+- …Wilson remarks, if  **infanticide**  were practised by the Hindus and Sikhs {and it is only they who are a… (Results p.375-377 §710)
+- …ht district officers who are less positive as to the non-existence of  **infanticide** .… (Results p.375-377 §710)
+- …ct without actual ill-usage increases the " death-rate/' In Gurd spur  **infanticide**  is said to be practised " if at all, only among the Bedi Khatris.… (Results p.375-377 §710) [jhang]
+- …Smyth is of opinion that there is now no  **infanticide**  in the Dehli district, butthat Hindus treat their girls carelessly wh… (Results p.375-377 §710) [dehli]
+- … the figures than from personal knowledge: - " There is no doubt that  **infanticide** , if not general, still exists among the agricultural population to a … (Results p.375-377 §710)
+- …gh-born girls, " and there can be no doubt I think that the custom of  **infanticide**  is by no means extinct.… (Results p.375-377 §710)
+- …The prevention of  **infanticide** , both in our territories and Jammu (where they used to marry many of … (Results p.375-377 §710)
+- …bably for many hundreds of years, to " foster the barbarous custom of  **infanticide** .… (Results p.375-377 §710) [plains_generic]
+- …Several living memorials, women who had in  **infancy**  been so rescued, are alive, or were till lately, in this "district.… (Results p.375-377 §710)
+- …es to try to bring on sickness: the mother even sometimes causing her  **infant**  " ' daughter to refuse her natural nourishment by rubbing the nipple … (Results p.375-377 §710)
+- …" At the same time, while I believe that the crime of female  **infanticide**  has to a large extent been banished from the land, I am not at ' " al… (Results p.375-377 §710)
+- …" carefully nourished and protected through the helplessness of early  **infancy**  and the dangers of later childhood.… (Results p.375-377 §710)
+- …e six years and knows the " people well, says that there is no female  **infanticide**  among the Rajputs.… (Results p.375-377 §710)
+- …bt i Uatr pis- aniea) in the gurihi, the first nourishment given to a  **new-born**  child.… (Results p.375-377 §710)
+- … results of intimate experience, I have taken as to the diminution of  **infanticide**  and the care taken " bf-female children.… (Results p.375-377 §710)
+- …" others that female  **infanticide**  is a matter gone from even the memory of the people, and that female … (Results p.375-377 §710)
+- …One officer says: ' Indirect  **infanticide**  is not over yet;' "another, an intelligent Hindu B.… (Results p.375-377 §710)
+- …A.:- *  **Infanticide**  has vanished, but female children are not so much loved as boys becau… (Results p.375-377 §710)
+- …Conclusionsastotheprevalence of  **infanticide** . - This last sentence appears to me exactly to express the existing s… (Results p.377 §711)
+- …That  **infanticide**  is practised at all generally I do not believe; that it Is habitual w… (Results p.377 §711)
+- …When we came to examine the schedules we ioundth.it  **infant-**  in arms were not nnfrequently recorded as blacksmiths and so forth; a… (Results p.380 §718)
+- …tal * 15 out, these instructions were not always* folII \ lowed, even  **infants**  in arms being occasionally 03 43 Domestic and Menial III 41 lU Comine… (Results p.391-393 §749)
+- …, Name, the directions were to write simply the word " female " or '"  **infant**  " where there w.iv any objection to giving the name, or where a child… (Operations p.18-20 §859)
+- …In the second place we were directed, in the case of  **infants**  under one year of age, to enter their age in months, though no detail… (Operations p.18-20 §859)
+- …Column 5, - In the case of  **infants**  under one year of age, write the number of months of their age in -wo… (Instructions p.13-14 §17)
+- …he rank and file of the police may be used for census purposes in thU  **infante** , if neeessarv.… (Instructions p.19-21 §26)
+
+## vital / female infanticide (43; code: neutral)
+
+- …Female  **infanticide**  is said to have been practised among " them to a great extent in form… (Results p.234 §434)
+- … hills, " with little or no religion, and much given to polyandry and  **infanticide** ." They have now, in apparent imitation of the Awans, setupa claim to … (Results p.257 §463) [hills_generic;rawalpindi]
+- …At one time  **infanticide**  is said to have prevailed " among them, but I do not think there is m… (Results p.261-263 §492)
+- … of distress or even ruin; and in old days, if not now, led to female  **infanticide**  on a large scale.… (Results p.358 §683)
+- …I shall return to this subject in discussing the question of  **infanticide** .… (Results p.358-359 §684)
+- …Or all of three causes, a smaller proportion of female births, female  **infanticide** , and excessive female mortality.… (Results p.370-371 §702)
+- …st Provinces, where special attention has been paid to the subject of  **infanticide** , writes to m e: " I t is generally held that infanticide " is not pra… (Results p.370-371 §702)
+- …e subject of infanticide, writes to m e: " I t is generally held that  **infanticide**  " is not practised after the age of One year, that is that death is n… (Results p.370-371 §702)
+- …Whether or no female  **infanticide**  prevails in the Panjab to any considerable extent - and I believe tha… (Results p.371 §703)
+- …s either practise or have in former generations been wont to practise  **infanticide**  to an extent which has never even been dreamed of by us.… (Results p.371-372 §704)
+- …subject when I come 817 847 Ambala ... 837 to discuss the question of  **infanticide** .… (Results p.371-372 §704) [ambala]
+- …Further, whether female  **infanticide**  is now practised or not, we know certainly that it was a common custo… (Results p.372 §705)
+- …this edition, and the passage which I shall presently quote regarding  **infanticide**  is not to be found in the earlier editions.… (Results p.372-373 §706)
+- …y be sus678 Taga 84S I Karral pected of any tendency or temptation to  **infanticide** . 761 Biloch Thakar 852 Daiidpotra Khatri 770 55 All the foreign Musal… (Results p.373 §707)
+- …Even the Meos and Tagas so commonly acPathan 83S Rathi 905 cused of  **infanticide** , and the Gakkhars who 750 years ago were a Arora 838 Awan 916 All cas… (Results p.373 §707)
+- …The hill Brahmans seem to be absolved of all suspicion of  **infanticide** , as do the Rajputs of K ngra as a class.… (Results p.373 §707)
+- …InspectorGeneral of Police in the North-West Provinces, tells me that  **infanticide**  is not even suspected in a tract unless the proportion of females to … (Results p.375 §707)
+- … there then any cause besides a present and existing custom of female  **infanticide**  which can account for this small proportion of females?… (Results p.375 §707)
+- …in their marriages, " during former times invariably practised female  **infanticide** ; but this practice has now been discontinued for a considerable perio… (Results p.375 §707)
+- …an daughters.' " That this result would follow from the above form of  **infanticide**  seems almost certain; that is if we assume that a sex" producing tend… (Results p.375 §707)
+- … From the several foregoing cases we have some reason to believe that  **infanticide**  practised in the manner above explained, ' tends to make a male-produ… (Results p.375 §707)
+- …It is possible, indeed it seems probable, that a habitual practice of  **infanticide**  continued for generations, would gradually weed out the families who … (Results p.375 §707)
+- …ct rules which bind precisely those classes in the Panjab among which  **infanticide**  used to be most common, to marry into classes with the same customs a… (Results p.375 §707)
+- …classes among whom the proportion of females is smallest did practice  **infanticide**  as a habit for many generations; and it may be that the hereditary te… (Results p.375 §707)
+- …help to explain variations in the proportion of the sexes, even where  **infanticide**  had never been practised; for among castes or races like the vagrant … (Results p.375 §707)
+- …Opinions of officers on the prevalence of  **infanticide** . - I shall conclude my treatment of the subject by quoting the opinio… (Results p.375-377 §710)
+- …Of these, twenty-four give it as their deliberate opinion that  **infanticide**  is unknown.… (Results p.375-377 §710)
+- …Wilson remarks, if  **infanticide**  were practised by the Hindus and Sikhs {and it is only they who are a… (Results p.375-377 §710)
+- …ht district officers who are less positive as to the non-existence of  **infanticide** .… (Results p.375-377 §710)
+- …ct without actual ill-usage increases the " death-rate/' In Gurd spur  **infanticide**  is said to be practised " if at all, only among the Bedi Khatris.… (Results p.375-377 §710) [jhang]
+- …Smyth is of opinion that there is now no  **infanticide**  in the Dehli district, butthat Hindus treat their girls carelessly wh… (Results p.375-377 §710) [dehli]
+- … the figures than from personal knowledge: - " There is no doubt that  **infanticide** , if not general, still exists among the agricultural population to a … (Results p.375-377 §710)
+- …gh-born girls, " and there can be no doubt I think that the custom of  **infanticide**  is by no means extinct.… (Results p.375-377 §710)
+- …The prevention of  **infanticide** , both in our territories and Jammu (where they used to marry many of … (Results p.375-377 §710)
+- …bably for many hundreds of years, to " foster the barbarous custom of  **infanticide** .… (Results p.375-377 §710) [plains_generic]
+- …" At the same time, while I believe that the crime of female  **infanticide**  has to a large extent been banished from the land, I am not at ' " al… (Results p.375-377 §710)
+- …e six years and knows the " people well, says that there is no female  **infanticide**  among the Rajputs.… (Results p.375-377 §710)
+- … results of intimate experience, I have taken as to the diminution of  **infanticide**  and the care taken " bf-female children.… (Results p.375-377 §710)
+- …" others that female  **infanticide**  is a matter gone from even the memory of the people, and that female … (Results p.375-377 §710)
+- …One officer says: ' Indirect  **infanticide**  is not over yet;' "another, an intelligent Hindu B.… (Results p.375-377 §710)
+- …A.:- *  **Infanticide**  has vanished, but female children are not so much loved as boys becau… (Results p.375-377 §710)
+- …Conclusionsastotheprevalence of  **infanticide** . - This last sentence appears to me exactly to express the existing s… (Results p.377 §711)
+- …That  **infanticide**  is practised at all generally I do not believe; that it Is habitual w… (Results p.377 §711)
+
+## vital / mortality / death-rate (82; code: neutral)
+
+- …ry record which was, after such few corrections as subsequent births,  **deaths** , and movements of the people might render necessary on the Census nig… (Results p.12 §36)
+- …the house numbers; and that numbering the people was unlucky, and the  **deaths**  which followed the preliminary record due to this cause.… (Results p.13 §40)
+- …hat, for instance, in the present state of registration of births and  **deaths**  detailed statistics of age, even if attainable with any degree of acc… (Results p.16 §50)
+- …The famine was followed by Teat "  **mortality**  from fever and ague, and a large proportion of those who had escaped … (Results p.51 §117) [gujrat;hazara;lahore]
+- …The  **mortality**  from starvation was considerable." {Administration Report.) Relief wa… (Results p.56 §128)
+- …Butthe  **mortality**  amongthe cattle was terrible, far greater than on any previous occasi… (Results p.56 §128)
+- …cs are notoriously imper8 fect; those of births more so than those of  **deaths** , and those for the whole Province more so than those 3 for municipali… (Results p.56-58 §129)
+- …dency year by year is to reduce the < number of unreported births and  **deaths** , any decrease in the rates must be real, Average deatherate of Muni-!… (Results p.56-58 §129)
+- …Considerable  **mortality**  (see sec. 12S).… (Results p.56-58 §129)
+- …Terrible  **mortality**  especially from fever.… (Results p.56-58 §129)
+- …Small-pox and cholera; great  **mortality**  almost all over the Province.… (Results p.56-58 §129)
+- …" Unprecedented and excessive  **mortality** ." Terribk- fever epidemic, worst in central an I sub-montane district… (Results p.56-58 §129) [hills_generic]
+- …In England the birth and  **death-rates**  vary from year to year by decimals per thousand: in India, by conside… (Results p.58-59 §131)
+- …re. 7 Terrible 9 'S33 too many succumb even in the prime of life, the  **death-rate1S42**  Slight. 9 mountsto an appalling figure, andbirthsdecrease in number 1… (Results p.58-59 §131)
+- …e of 1869 followed, with two years of failure of cropsand exceptional  **mortality** .… (Results p.59-61 §132)
+- … from tion who are malesamong DISTRICT RnjputSna partly due to actual  **mortality**  among the males during the STATE. from Rajpu- immigrants of terrible … (Results p.68 §148) [gurgaon]
+- …But it is notorious that the  **death-rate**  of our town population is quite abnormally high, far higher than that… (Results p.78-80 §167)
+- …Thus the ordinary excess of births over  **deaths**  cannot account for the facts, and the explanation must be sought for … (Results p.78-80 §167)
+- …As it is almost certain that excess of births over  **deaths**  in the urban population is exceedingly small, if indeed there is any … (Results p.80-81 §168)
+- …hs during the interval having been greater or less than the number of  **deaths** .… (Results p.89-90 §178)
+- … this clement from the normal increase due to excess ot 2 births over  **deaths** .… (Results p.90-92 §180)
+- …the latter remains as the effect of the natural excess of births over  **deaths** .… (Results p.92 §182)
+- …lly accurate, or even approximately accurate statistics of births and  **deaths** , the solution would be simple enough.… (Results p.92 §182)
+- …sly; and a glance at Supplementary Table L of Appendix C, which gives  **death-rates**  as registered for the last 12 years, is sufficient to show how incomp… (Results p.92 §182)
+- …rma! conditions the natural rate of increase by excess of births over  **deaths**  will probably be very nearly the same for both sexes in any given tra… (Results p.92 §182)
+- …pective!}- due to migration and to the relative numbers of births and  **deaths** .… (Results p.92-94 §183)
+- …in lowering the natural rate of increase due to excess of births over  **deaths** .… (Results p.92-94 §183)
+- …ine far more severe than in the group Abstract No. 43, s#ow/xg annual  **Death-rates**  /rom 1866 just discussed, and in the dry and healthy . to 1881 /vr Di… (Results p.96-98 §188) [hissar]
+- …lthy year, the birth-rate for the Dehli Canal villages was 31 and the  **death-rate**  47; in 1879, a year of fever, the corresponding rates were 24 and 65,… (Results p.96-98 §188) [dehli;karnal]
+- …Between 1868 and 1S81 about six million  **deaths**  were registered in the Panjdb, of which four millions were ascribed t… (Results p.98 §190)
+- … intimate connection between the amount of rainfall and the number of  **deaths**  by fever has been elaborately discussed by Dr.… (Results p.98 §190)
+- …In the month of October 1879 the  **death-rates**  per mille per annum from fever alone reached the terrible figures sho… (Results p.98 §190)
+- …ngth to cultivate; wholesale emigration was added to an extraordinary  **mortality** , and the result is that while the population of the Province has incr… (Results p.98 §190) [gurgaon]
+- … the districts of the Dehli division and in Rohtak, where the unusual  **mortality**  of late years has diminished it.… (Results p.99-101 §192) [dehli;rohtak]
+- …red from no famine so severe* as t o seriously increase the number of  **deaths**  or check the fecundity of the population.… (Results p.99-101 §192) [montgomery]
+- …Many of those who have died violent  **deaths**  have acquired very widespread fame; indeed Guga Pir might be numbered… (Results p.118 §226)
+- …When Ihahmins and the brotberlioo.l:Mv led,m t!.." occasion of  **deaths** , &c" it is from thef7m;>,r villages that they are eollectcd; ami the … (Results p.185 §356)
+- … weather is the season Air biftht; ritiiiUrly 00 -tentb of the annual  **deaths**  oocurreti, or somewhat loss as the cold weather is healthy; and final… (Results p.344-345 §662)
+- …period of age during any year, must be exactly equal to the number of  **deaths**  which annually take place in that period of age.… (Results p.344-345 §662)
+- …Ina word, we cut out. the  **deaths**  for a tenth of a year, but did not allow for the progress of age whic… (Results p.344-345 §662)
+- …gress of age which would have filled up the vacancies caused by those  **deaths** .… (Results p.344-345 §662)
+- …ediate annual period of age are too small by one-tenth, of the annual  **mortality**  proper to that period.… (Results p.344-345 §662)
+- … generally small, though largest in the earlier years of infancy when  **mortality**  is greatest.… (Results p.344-345 §662)
+- …all those who passed into tha period by birth, and we cut out all the  **deaths** ; but we did not deduct those who passed out of it by progress of age … (Results p.344-345 §662)
+- …ears of age at any time; loss A [A.-, ( I - a -, ) ] a n = the annual  **death-rate**  for that period of age. .'. net loss = TVCA.,-1 (1 - a"-i) - A (I - a… (Results p.345 §666)
+- …n = A n -i(l - 0V1) 10 or, A41-I - A = AB-I ttiw or, one-tenth of the  **mortality**  of the nth year of age. and An (1 - aa) = the number of persons who p… (Results p.345 §666)
+- …The  **death-rates**  we know to be inaccurate, especially in the west of the PanjaU But we… (Results p.347 §668)
+- …If we were to take the male  **death-rates**  only, the results would be still more striking.… (Results p.347 §668)
+- …The  **death-rates**  however are not the only test; distress from want is even more potent… (Results p.347 §668)
+- …f 1877 a s high as they would naturally be after deducting the infant  **deaths**  for three full years, while those for 1878 and 1879 are low; and ther… (Results p.347 §668)
+- …The  **mortality**  in times of distress is so great and the decrease of fecundity so mar… (Results p.347 §668)
+- …ssness and ignorance, while we have no trustworthy data of births and  **deaths**  by which to correct the Panjib returns in a similar manner.… (Results p.347 §669)
+- …In the distress of 1 77-78 the number of  **deaths**  per mille among adults admitted to the poor-houses of the North-West … (Results p.351-353 §674)
+- … is based upon-injury to the mother and consequent increase of female  **mortality** , and is apart from Mr.… (Results p.353-355 §676)
+- …t the average number of children borne by each woman and the rates of  **mortality**  are identical, the stage in the life of the mother at which those chi… (Results p.353-355 §676)
+- … generations, each enjoying the same average length of life supposing  **mortality**  to be constant, and the number of people in each bearing a constant r… (Results p.353-355 §676)
+- …y the relation between the total population, the birth-rates, and the  **death-rates** ; and are entirely independent of the inclination of the stream of pop… (Results p.353-355 §676)
+- …ase of population and upon the average life of the generation, infant  **mortality**  being constant.… (Results p.355-357 §678)
+- …ends upon the proportion of annual births to total population, infant  **death-rates**  being constant.… (Results p.355-357 §678)
+- …(2) the rate of infant  **mortality** ;… (Results p.355-357 §678)
+- …ee ways, by producing children in greater numbers, by reducing infant  **mortality** , or by killing off your adults at an earlier age.… (Results p.355-357 §678)
+- …Whether  **mortality**  among children bears a higher or a lower proportion to that amon°adul… (Results p.355-357 §678)
+- …I doubt whether the rates of infant  **mortality**  are not even higher in proportion to those of adult mortality in the … (Results p.355-357 §678)
+- … infant mortality are not even higher in proportion to those of adult  **mortality**  in the Panjib than in England.… (Results p.355-357 §678)
+- …sal marriage, the fecundity of each married woman is so small and the  **mortality**  so high that the population of the Panjib scarcely increases faster t… (Results p.355-357 §678)
+- …Average life, rates of  **mortality** , expectation, and probable age. - The average length of life, the rat… (Results p.355-357 §678)
+- …ctation, and probable age. - The average length of life, the rateS of  **mortality**  at different periods of life, and the expectation of life at each age… (Results p.355-357 §678)
+- …I have examined the rates of  **mortality**  and find that they suggest nothing new, merely confirming the remarks… (Results p.355-357 §678)
+- …ngland these statistics are based upon the registration of births and  **deaths**  and not upon the Census statistics; indeed the Census figures for age… (Results p.355-357 §678)
+- …The female  **mortality**  during the ages of child-bearing, which the doctors tell us is enormo… (Results p.370 §699)
+- …he much smaller longevity of females than of males, and the excessive  **mortality**  among women during the period of child-bearing.… (Results p.370 §699)
+- …proportion of female births, female infanticide, and excessive female  **mortality** .… (Results p.370-371 §702)
+- …Now in European countries at least the  **mortality**  in the earlier years of infancy is far greater for males than for fem… (Results p.370-371 §702)
+- …irst five years of age 66 - 5 for males and 56'5 for females, and the  **mortality**  during the first year of life being nearly 19 per cent. greater for m… (Results p.370-371 §702)
+- …f age is probably larger than the proportion of female births, as the  **mortality**  within the year has reduced the number of males more largely than the… (Results p.370-371 §702)
+- …sy to understand how neglect without actual ill-usage increases the "  **death-rate** /' In Gurd spur infanticide is said to be practised " if at all, only … (Results p.375-377 §710) [jhang]
+- … leather-workers who perhaps profit more in seasons of drought by the  **mortality**  among the cattle than they lose by the failure of the crops, they are… (Results p.385-386 §731)
+- …ulation as it stood at the time of the preliminary record, births and  **deaths**  occurring between that time and the final Census not being taken into… (Operations p.22-23 §865)
+- …" fill up the gaps caused by the  **deaths**  in the late war; that the Government wanted to find somebody or other… (Operations p.54-55 §935)
+- …arter some people died after the preliminary enumeration, and tla;r "  **deaths**  were attributed by the hill people to the unluckiness of counting and… (Operations p.54-55 §935) [hills_generic]
+- …il Eise, which have been commonly quoted as correct. i Showing annual  **death-rates**  per mille "OP Population According" to" the "registration of deaths '… (Supplementary Tables p.26-28 §5)
+- …owing annual death-rates per mille "OP Population According" to" the " **registration of deaths**  'from 1868 to 1881.;… (Supplementary Tables p.26-28 §5)

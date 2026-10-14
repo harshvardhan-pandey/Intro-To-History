@@ -1,0 +1,100 @@
+"# Census of the Punjab, 1881, Denzil Ibbetson, Supplementary Tables, Appendix C p.25: APPENDIX Ci - SUPPfJEMENTARV TABLES. / SUPPLEMENTARY TABLE K. / Showing the Population of Municipal towns according to the enumerations of 1868, i875, and 1881.  (cleaned; check flagged cells in _all_cells.csv)  [tidied: see tidy_log.csv for removed text]"
+row_type,c0,c2,c4 (1868),"c5 (1875, 1881)",c6,c7,c9,c10,c11
+title,APPENDIX suPPLEMENTARY TABLES,,,,,,,,
+title,eee eee Municipal for and,,,,,,,,
+title,pulation of Municipal towns according to enumeratio of,,,,,,,,
+data,,Showing,,,is,1868,"75,",1881,
+data,,,soto fos,,,3,,,6 7
+title,Populason by Pessgnaes of eres pulation by Porceatney of,,,,,,,,
+title,and decrease ope,,,,,,,,
+title,"Momrciparity Ceusus of are Dietaser BomicieaLity Censors of 1368,",,,,,,,,
+data,,,"168, 1875, 1881, 17s. 1681",,,1808,,3831,1873. 0881
+data,,Debi,"154417 160,553 173.303 4) 413",Jalandhar,7,5405,,"42,650",1
+data,,Najafgarh,"3,592 4,309 3,999 20 11",Kartarpur,,"10,63",,,1 16
+data,at,Ballabgarh,"6,281 6,671 5,824 6",Alawalpur,,,"11,053","9,260",
+data,,Faridabad,,,,5075,4.330,"3,802",735
+data,,,"799 7,583 F427 0 7",Adampur,,"2,362","4,153","2,572",455 I10
+data,,Sunpat,"12,176 13,037 13,077 7",Banga,,"4,508","4,817",4.505,7) 0 41
+data,2,,JALANDHAR,Nawashahr,,"4,947",S350 7,"4,660",85 0
+data,,Total,"1845456 192,753 203,717 51 10",Rahon,,"14,304",T2914,"11,730",10 18
+data,8,,,Phiaur,,,"6,251",FNOF,17) 6
+data,,,,Narmahal,,"7,806",gues,"8,161",15 4
+data,,Rewéri,"24,503 25,190 23,972 3. 2",Mahatpur,,"6,374",6.453,"6,011",8 6
+data,,2,"8,235 15 10",Nakudar,,"8,800",799,"8,486",11 4
+title,"Ffrozpur 9,156 10,539",,,,,,,,
+title,"Palwal 12,729 13,553 19,635 7 16 Total",,,,,,,,
+data,,Farrikhnagar,"10,631 10,594 8,738 18",,,"123,729","25,057","100,311",7
+title,"Total 57,019 59857 51,580 5 9",,,,,,,,
+data,,,,Hushyarpur,,"20,790",21.316,"20,638",2
+data,3 Do,Kamal,"29,007 24,015 22,528 22",Urmar Tanda,,14.48,13.71,"10,2905",6. 31
+data,,,"25,276 25,651 1",Mukerian,,"5,673",5.125,4116,10' 28
+data,,Panipat,"24,500 3",Dastiva,,"8,453","8,075","6,248",3 26
+title,"nse 2 4 Kaithal 14,848 15,799 14,754 7 Anandpur",,,,,,,,
+data,,Pindri,"45749 5,433 4977, 14 5",Hariana,,"6,957","6,405",5378,7
+data,2,Kunjpura,"5,162 5,049 4,725, 2",,,7785,7802,"6,472",7
+data,,,,Gardhiwala,,"3,011",B74,34.38,7 5
+data,&,Total,"741796 72,635 8",Una,,4379,4.908,"4,389",12
+data,,,"79,042 5",Miani,,"7,700",75903,6.499,40
+data,2,1,,Total,,0178,S460,67.973,
+title,"Hissar 14,133 14,162 14,167",,,,,,,,
+title,"Hansi 13,563 12,210 12,656 10",,,,,,,,
+title,"Do Bhiwini 32,254 33220) 33,762, 5",,,,,,,,
+title,"3,084 2,992) 3 6",,,,,,,,
+data,3,,3175,Dharmsala,,"2,802",2.058,"3,839","27, 37"
+data,&,Rattia,"2,745 3,120 3.212 14 17",Nurpur,,,,,26
+data,3,,"3,533 36445 45155 3 18",,,"9,923",7337,5744,
+data,2 8,,Kanon NGRA,Jawalamukhi,,3345,,2424,28
+data,,Total,,Haripur,,"3,285",3.842,2074,34
+data,,,"69,403 700944)",Sujanpur,,3504,35393,BARE,4
+data,iS,,,Kangra,7,"6,445","9,330",5.387,23 10
+data,,Rohtak,"14,258 14,994 15,160 5) 6)",Total,,,"25,810",,
+data,,Beri,"8,723 9-695 6",,,"29,872",,"22,999",22
+title,9205,,,,,,,,
+title,"TAK 2 Bahddargarh 6,659 7,127 6,674 7",,,,,,,,
+data,4,Kharkhauda,"4,082 4,185 45144 3 2",,,,,,
+title,"Gohana 7x24 7,296 6,738 421 Amritsar",,,,,,,,
+data,3,Jhajjar,"12,513 12,456 11,242",,,"133,175","142,381 1","150,005",13
+data,,,,Jandiala,,"6,070",7037 1,6535,1 6
+data,,Total,1,Majitha,,"6,008",,052,8
+data,2,,"3359 55,263 0653 3",Ramdas,,5853,5.257,448,23
+data,,,ene,Taran Taran,,2.70,ROR,R210,16 18
+data,,,,Vairowal,,"0,520",5.955,S409,17
+data,,Sirsa,"11,000 12,807 12,292 16 12",,7,,,,
+title,"Fazilka 3,406 45346 6855, 27 Tota",,,,,,,,
+data,,2 Eltenabad,3.299 3/24,,,"661,844",16.770,,5 9
+title,"3,414 413t jae",,,,,,,,
+title,"iRania 4,583 4,917 4,626 7 1",,,,,,,,
+title,"Rori 2,723 2,728 3,063 13 Dalhousie",,,,,,,,
+data,,,,,,"1,163","2,265",870,05 25
+data,,Total,,Gurdaspur,,"2,287",4.137,5535,20 37
+data,,,"25,126 28,097 30,962 125 23",Batala,,"27,280","20,020","24,281",
+data,,,,Dinanagar,,22,"6,020",5.580,13 27
+data,,,,Kalanaur,7,6,owost,002,
+data,,Ambala,"24,040 26,258 26,777 9 1",Pathankot,,"2,788",4.507,344,62) 56
+data,,,"11,676 12,522 12,300 7 5",Narot,,531,,3.700,26 30
+data,,dagédhri,"11,198 01,167 4)",Sujanpur,,,odd,,16
+data,,Ropar,10.794 1,Nainakot,,77,"O,357","6,030",
+data,,,"8,700 10,261 10,326 18 19",,,2,"1,720",1452,15 23
+data,,Buriya,"8,351 8,197",Srigovindpur,,"5,482",,4747,1 23
+data,tha,Thénesar,"7,929 710 6,005 24",Babrampur,,3727,R477,"2,082",7 3
+data,,,"411,678 11,660 19,218 21",Dera Nanak,,7802,,950,25
+data,,Kharar,"45834 4,847 4265) 13",Darman,7,,1607,"1,018",8
+data,,Pihowa,"3,675",Sukhtchak,,"1,701",,,9
+data,,Radaur,31569 3 7,,,"3,408",31240,35355,5 2
+data,,,"4,400 4,09 4,081 7",Fatahgarh,,443,4481,"4,078",1 8
+data,,Ladwa,"4316 4,121 4,061 5 3",Shéhpury,,"1,055",1.336,"1,258",19 24
+data,,Total,"100,847 103,815 99,646 3",Total,aoe,44,"0,632","78,950",2 13
+title,2,,,,,,,,
+data,,Lidhifna,"39.983 40,385 44,163 4 10",Sialkot,,"23,337",32.989,"33,859",430) 34
+data,,,"15,881 16,321 16,873 3 46",Jamki,,4204,,,4
+data,,degraon aikot,"9,165 8,262 9,219 10 14",Daska,,,4.330,4137,
+data,nyt,,"6,062 2",,,55524,SfOl,1525,
+data,,Khanna,"6,224 5,967 3)",Zafarwl,,"5,041",4.075 5,4.978,12 12
+data,,,"3.408 3,660 3,988 4750 57",4 Sankhatra,,"2,571",2.3y0,"2,381",7
+data,,Bahlolpur,"3369 3059 2,842 9 10",Kila Sobha Singh,,153,S159,"4,521",12
+data,,,,Pasrfr,,"8,527","8,276","8,378",78
+data,,Total,"97,868 77,978 83,052 7",Narowal,,"4,728",59297,45558,12 4
+data,,,,Mitranwali,,3430,"3,095",3.730,10 9
+data,,,"7077 8,672 12,305 22 74",Total,,"65,125",FLOAT,"72,078",10
+title,"blished tables of the 187 36,955, 6,893. all subsequent tables to those ich are obv jousty more correct and",,,,,,,,
+title,"probable that the figures were revised after publication, though no cor espondence on the sub ect can",,,,,,,,

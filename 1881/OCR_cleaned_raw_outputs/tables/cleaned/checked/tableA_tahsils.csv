@@ -1,0 +1,56 @@
+page,district,label,is_district_total,place_match,area_sq_miles,males,females,persons,density_computed,density_printed_last_col,density_check,sum_check,region,zone,approx_alt_m,density_final,density_source
+3,Gurgaon,Nuh,0,,7,63938,56386,120324,,299,,verified,plains,plains,220.0,,unverified (area or printed density misread)
+3,Gurgaon,Total at,1,,14938,338917,302931,641848,43.0,294,differs,verified,plains,plains,220.0,,unverified (area or printed density misread)
+3,Karnal,Karnal Karnal,0,karnal,832,124880,106214,231094,277.8,278,ok,verified,plains,plains,250.0,277.8,computed = printed
+3,Karnal,Kaithal,0,,106,110990,93744,204734,1931.5,896,differs,repaired (comma read as digit),plains,plains,250.0,,unverified (area or printed density misread)
+3,Rohtak,Rohtak Rohtak,0,rohtak,587,91006,80209,171215,291.7,292,ok,verified,plains,plains,220.0,291.7,computed = printed
+3,Sirsa,Dabwah,0,,14,38800,32330,71130,,187,,repaired (comma read as digit),plains,plains,205.0,,unverified (area or printed density misread)
+3,Ambala,Ambala Ambala,0,ambala,366,122988,97489,220477,602.4,602,ok,verified,foothill,sub_montane,270.0,602.4,computed = printed
+3,Ambala,Jagadhri,0,,387,92387,77253,169640,438.3,438,ok,repaired (comma read as digit),foothill,sub_montane,270.0,438.3,computed = printed
+3,Ambala,Rupar,0,,277,88046,66257,154303,557.1,557,ok,verified,foothill,sub_montane,270.0,557.1,computed = printed
+3,Ludhiana,Ludhiana,0,ludhiana,678,169139,138420,307559,453.6,453,ok,verified,plains,plains,245.0,453.6,computed = printed
+4,Jalandhar,Jélandhar,0,jalandhar,392,133594,110165,243759,621.8,622,ok,repaired (comma read as digit),plains,plains,230.0,621.8,computed = printed
+4,Hushyarpur,Hushyarper Hushy arpur,0,hushyarpur,478,127101,112385,239486,501.0,,,verified,foothill,sub_montane,300.0,,unverified (area or printed density misread)
+4,Hushyarpur,Una,0,,867,109203,98883,208086,240.0,240,ok,verified,foothill,sub_montane,300.0,240.0,computed = printed
+4,Kangra,Kangra Kangra,0,kangra,1065,114801,103787,218588,205.2,205,ok,verified,hill,outer_mid_hills,730.0,205.2,computed = printed
+4,Kangra,Nérpur,0,nurpur,514,58191,47053,105244,204.8,205,ok,verified,hill,outer_hills,600.0,204.8,computed = printed
+4,Kangra,Hamirpur,0,hamirpur,44,90619,85990,176609,,274,,verified,hill,outer_hills,750.0,,unverified (area or printed density misread)
+4,Kangra,Dera,0,,502,62710,58713,121423,241.9,242,ok,verified,hill,outer_mid_hills,730.0,241.9,computed = printed
+4,Kangra,Kiulu*,0,kulu,6344,54546,54435,108981,17.2,17,ok,verified,hill,mid_himalaya,1250.0,17.2,computed = printed
+4,Kangra,Total,1,,9069,380867,349978,730845,80.6,81,ok,repaired (comma read as digit),hill,outer_mid_hills,730.0,80.6,computed = printed
+4,Amritsar,Amritsar Amritsar aes,0,amritsar,559,238936,191482,430418,770.0,783,ok,verified,plains,plains,235.0,770.0,computed = printed
+4,Amritsar,Taran Taran,0,,596,143013,118063,261076,438.0,440,ok,verified,plains,plains,235.0,438.0,computed = printed
+4,Amritsar,Ajnala,0,,428,108745,92427,201172,470.0,470,ok,verified,plains,plains,235.0,470.0,computed = printed
+4,Amritsar,Total ros Lon,1,,1574,490694,402572,893266,567.5,567,ok,verified,plains,plains,235.0,567.5,computed = printed
+4,Gurdaspur,Gurdaspur Gurdaspur Lote cary,0,gurdaspur,14,114285,93943,208228,,394,,verified,foothill,sub_montane,260.0,,unverified (area or printed density misread)
+4,Gurdaspur,,0,,480,138836,116295,255131,531.5,452,differs,verified,foothill,sub_montane,260.0,531.5,computed ~ printed
+4,Gurdaspur,Pathankot,0,pathankot,357,78060,62765,140825,394.5,394,ok,verified,foothill,sub_montane,330.0,394.5,computed = printed
+4,Gurdaspur,Shakargarh,0,,501,114617,104894,219511,438.1,425,ok,verified,foothill,sub_montane,260.0,438.1,computed = printed
+4,Gurdaspur,Total lame,1,,1822,445798,377897,823695,452.1,452,ok,repaired (comma read as digit),foothill,sub_montane,260.0,452.1,computed = printed
+4,Sialkot,Raya,0,,476,104472,89733,194205,408.0,408,ok,verified,foothill,sub_montane,250.0,408.0,computed = printed
+4,Lahore,Total,1,,3648,510353,413753,924106,253.3,253,ok,verified,plains,plains,215.0,253.3,computed = printed
+4,Lahore,thus,0,,578,24432,23722,48154,83.3,98,differs,verified,plains,plains,215.0,83.3,computed ~ printed
+4,Lahore,Laat  of,0,,2255,2828,3032,5860,,183,,verified,plains,plains,215.0,,unverified (area or printed density misread)
+5,Gujranwala,Gujranwala Gojranwala,0,gujranwala,779,135258,115462,250720,321.8,285,differs,verified,plains,plains,225.0,321.8,computed ~ printed
+5,Gujranwala,Hafizabad,0,,1362,107451,89153,196604,144.3,144,ok,verified,plains,plains,225.0,144.3,computed = printed
+5,Firozpur,Moga,0,,811,121076,100093,221169,272.7,273,ok,verified,plains,plains,200.0,272.7,computed = printed
+5,Rawalpindi,Rawalpindi Rawalpindi,0,rawalpindi,769,122467,88808,211275,274.7,275,ok,verified,foothill,sub_montane,500.0,274.7,computed = printed
+5,Rawalpindi,Kahiuta,0,,434,46188,41022,87210,200.9,201,ok,verified,foothill,sub_montane,500.0,200.9,computed = printed
+5,Rawalpindi,Pindigheb,0,,1517,54328,49253,103581,68.3,60,differs,repaired (comma read as digit),foothill,sub_montane,500.0,68.3,computed ~ printed
+5,Shahpur,Shahpur Shahpur,0,shahpur,1032,64585,58048,122633,118.8,119,ok,verified,plains,plains,190.0,118.8,computed = printed
+5,Montgomery,Gugaira Sov,0,,1408,53863,45337,99200,70.5,66,differs,verified,plains,plains,170.0,70.5,computed ~ printed
+6,Muzaffargarh,Khan Khan,0,,1673,64626,55516,120142,71.8,72,ok,verified,plains,plains,120.0,71.8,computed = printed
+6,Muzaffargarh,Leiah,0,,2428,55070,46942,102012,42.0,42,ok,verified,plains,plains,120.0,42.0,computed = printed
+6,Muzaffargarh,Tank,0,,568,19420,16096,35516,62.5,8,differs,verified,plains,plains,120.0,,unverified (area or printed density misread)
+6,Muzaffargarh,Khan Khan,0,,1362,88120,71613,159733,117.3,101,differs,verified,plains,plains,120.0,117.3,computed ~ printed
+6,Muzaffargarh,Rajanpur,0,,1615,46758,35917,82675,51.2,46,differs,repaired (comma read as digit),plains,plains,120.0,51.2,computed ~ printed
+6,Muzaffargarh,jampur,0,,2,38059,31100,69159,,76,,verified,plains,plains,120.0,,unverified (area or printed density misread)
+6,Bannu,Bannu Bannu,0,bannu,445,59396,47763,107159,240.8,241,ok,verified,frontier,frontier,370.0,240.8,computed = printed
+6,Bannu,Marwat,0,,1269,40045,35536,75581,59.6,60,ok,verified,frontier,frontier,370.0,59.6,computed = printed
+6,Bannu,Isa Khel,0,,675,31258,28288,59546,88.2,69,differs,verified,frontier,frontier,370.0,,unverified (area or printed density misread)
+6,Bannu,Midnwali,0,,1479,46804,43487,90291,61.0,61,ok,verified,frontier,frontier,370.0,61.0,computed = printed
+6,Bannu,Total,1,,3868,177503,155074,332577,86.0,86,ok,verified,frontier,frontier,370.0,86.0,computed = printed
+6,Peshawar,Peshawar,0,peshawar,374,99581,72450,172031,460.0,460,ok,verified,frontier,frontier,350.0,460.0,computed = printed
+6,Peshawar,Mardan,0,,632,44863,39076,83939,132.8,133,ok,verified,frontier,frontier,350.0,132.8,computed = printed
+6,Peshawar,Naushahra,0,,548,52373,38211,90584,165.3,142,differs,verified,frontier,frontier,350.0,165.3,computed ~ printed
+6,Hazara,Total Igor,1,,3,218616,188459,407075,,134,,verified,hill,outer_mid_hills,1250.0,,unverified (area or printed density misread)

@@ -1,0 +1,40 @@
+"# Census of the Punjab, 1881, Denzil Ibbetson, Operations p.16: Chap. XI / THE CENSUS OF THE PROVINCE. / Part I. - Preliminary Operations.  (cleaned; check flagged cells in _all_cells.csv)  [tidied: see tidy_log.csv for removed text]"
+row_type,c0 (2) (5),c1,c2 (2),c6,c7 UMBER OF,c8 Abstract No (TET) TOWNS ENUMERATORS WRITING (3) (at 3 3) (ral 2) (Ble 8) (5),c9 show (3),c10 Cha NUMBER,c11 acters VILLAG ENuME (to),c12 wri ATORS (3) (3),c13 ten WRATIN (3) (2) (6),c14 by Enu (&),c15 (15),c16 (16) (3),c17 Districts (7 48) TOTAL 9 (3) (2) (8),c18 (19) RITIN,c19 (20) (3),c20 (2 1) 1 (2)
+title,145 mera,,,,,,,,,,,,,,,,,
+title,Niug oF Nag District,,,,,,,,,,,,,,,,,
+data,1,Debii,,3,646,4). 633,,"1,006",282,,,"1,283",3,"1,652",286,,"1,941",Debi
+data,2,Gurgaon,,,,mys,,"1,077",229,,,"41,307",Soe,"1,192",229,,"1,422",Gurgaon 2
+data,3,Karnal,,,,9 180,,joo,292,,,"1,052",,933,,,"3,232",Karnal 7 3
+title,4,,,,,,,,,,,,,,,,,
+data,4,Hissar,,,177,4 on 181,,469,559,22,,"1,050",,646,563 22,,"1,231",Hissar 4 4
+data,5,Robtak,,,233,16 row. 250,,34,aSy,216,,"1,134",,867,300 217,,"1,384",Rohtak 5
+data,6,Sirsa,,,66,on 75,,487,,,,713,,533,120 115,,738,Sirsa 6
+data,,Ambala,,,319,donee Lone 310,,"2,004",36,,,"2,040",,"2,323",36,,"2,359",Ambala 7 7 2
+data,8,Ludhiana,,on,204,ves 205,,1405,327,,,"1,532",,"1,699",7,,"1,827",Ludhiana 8
+data,9,Simla,,4,,118,,37,47,,,34,4,15,,,202,Simla 9
+data,10,,,2,4i2,,,"1,767",,,,"1,767",2,"2,179",,,"2,181",fatanaas 2
+title,Jalandhar on aid wee aoe,,,,,,,,,,,,,,,,,
+data,it,ushyarpur,,,283,eee 285,,"2,738",485,,,"3,208",,"3,023",485 5,40,35553,ushyarpur
+data,,Kangra,,,66,Boo 10g,,301,375,52,1,"3,098*",,4237,396 52,,33207,42 5
+data,13,Amritsar,,3,438,wero 441,,"1,602",,,,"1,602",,"2,040",,,"2,043",Amritsar 13
+data,,Gurdaspur,,,338,,,"2,229",28,1,2,"2,260",6,25507,ugh,2,"2,604","Gurdaspur, 54"
+data,,Sialkut,,to,237,veep 247,,"2,170",,,,"2,171",10,"2,403",,,2418,Sialkot 15
+data,16,Lahore,,,435,Hope 443,,"1,337",,,,,7,"1,767",,,"1,774",Lahore 16 isis
+data,17,Gujranwala,,,218,wee,,3655,,,,"1,655",1,"1,873",,,"3,574",Gujranwala
+data,18,Firozpue,,to,4,1 wee 154,3,14340,,77,5,14454,,"1,490",16 77,5,"1,608",Firozpur 13 3
+data,19,Rawalpindi,,,,,,25792,,3,,"2,816",,31933,13,12,"3,100",Rawalpindi 1
+data,20,Jahlam,,,135,poe 135,,525,3,,,aes,,"1,660",3,,"1,063",jJahlam 20
+data,,Gujrat,,,4,130,,totng,,,,,pon,"5,794",,,"1,704",Guat
+data,22,Shahpur,,,163,,,"1,023",,,,"1,023",,"1,186",,,"1,186",Shahpur 22
+data,23,Multan,,,zat,yoo 27,,"1,300",,59,,"1,360",5,"1,590",,,"1,057",Multan 23
+data,24,Jhany,,,,be By,,,,,,Sku,,64,,,64,Jhang 24
+data,25,Montiomery,,,fry,,,7,,,,,,"1,000",,,"3,000",Montgomery 125
+data,,Muzaffargach,,,635,vat 63,,Tage,,,,"1,43",,"1,403",,,"1,493",Muzaffargarh 26
+data,27,Derah Ismail,Khan,,,weidon 205,,Bsa,,ign,,L344,,"1,363",190,,1533,Derah Ismail Khan 27
+data,,Derah Ghazi,Shan,,,vee ane wed 135,,,,7,,709,,820,7,,44,Derah Ghazi Khan 28
+data,20,Banou,,,,ete 55,,shy,,,,,,44,1,,44,Bannu 29
+data,,Peshawar,,27,Bhat,,,"1,1n0",,16,14,"1,130",27,14,,14,"1,525",Peshawar 30
+data,31,Hazara,,41,58,vee,,6335,,,,"3,307",4,1393,20,,23,Havara
+data,,Kohat,,wed,3,wee,,45,,,,,,47,,,497,Kohat 32
+data,,,,106,"6,760","54 6,954",2,"39,952","2,874",810,82,"46,029",108,"46,712","2,938 811",83,"52,083",Total
+title,Noli Includi siting Pahari ins ville 22 in towns The chedu Lok Spiti vere clan and then tra tala,,,,,,,,,,,,,,,,,

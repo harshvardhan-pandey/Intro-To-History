@@ -1,0 +1,93 @@
+"# Census of the Punjab, 1881, Denzil Ibbetson, Results, pp 1-421 p.97: FLUCTUATIONS / OF POPULATION; / Part III. - Increase and Decrease of Population.  (cleaned; check flagged cells in _all_cells.csv)  [tidied: see tidy_log.csv for removed text]"
+row_type,c0,c1,c2,c3,c4
+title,OF 189,,,,
+title,FLUCTUATIONS POPULATION Chap. III,,,,
+title,Part 1 and Deerease of wation,,,,
+title,Inerease,,,,
+title,"rates above the eastern from the wester districts, Sirsa and Simla bein the only eastern districts which lie",,,,
+title,"Abstract No. 42, showing Increase of Population etueen 1868 and 88x for Districts arranged in order",,,,
+title,of nitude,,,,
+title,7 8 ele elo 1,,,,
+title,ene NoMBER pte tat,,,,
+title,Numpers Livixe 138 Neoeker Living or veans oN Sertac,,,,
+title,"PER 10,000 LIVING IN 10,000 WHICH POUNLED POFULATION OR HALWBD WOULL ING ORUBR Nos, OF INCREASE snow. 2",,,,
+data,,1868,LIVING IN THE PRECEDING,AT RATES SHOWN,7
+title,"& Districts AND YEAR IN CoLuMNS 6, 7, 3 Drsterets AND 2 3",,,,
+data,,an Divistons. 3,8,3,"Tes Divisions,"
+title,3 3,,,,
+data,,,5 5,,5
+data,,4 4,2,,5 8
+title,ene eens,,,,
+data,,"gaKohit 12,779 12,139 12,484","10,150 0,172",367 467 409,2 Kohat
+title,"Simla. 24769 1240s 22,699 30,139 10,167 30,182 369 ard 386 7 rySunta",,,,
+title,"6 Sitsa 12,849 12,223 12,015 10,131 10,156 10,142 3 ago 3 2 3 Sirsa 6",,,,
+data,,"20 11842 11,677 1,764","10,135 0,120 10,126",33,4 6 Jhelam 20
+data,2,"28 phetiam Derah Ghazi Khan 11,773 11,725 13,751","10,136 10,123 10,125",S66 558,5 9 7 Derah Ghazi Khan 28
+title,"18) Firompur 0. 14,766 1,923 11,836 19,426 10,136 10,130 5V2 6 8 4 Firompur 18",,,,
+data,AN,"Rawalpindi 11,353 11,536","10,098 10,110",577 G09 3,7 16 3 5)
+title,"Peshawar Divi- j1,688 1,120 11,426 10,121 10,082 10,103 578 S49 676 70) 17a Peshawar Divi-",,,,
+title,"jLahore sion 9. 662 11,798 11,721 10,119, 10,128 10,023 S86 546 67 6 Lahore sion, 16",,,,
+data,2,"29 Banos 41,636 11,577","10,123 10,120",595 366 58,9 10 Bannu
+title,"Multan. 0. 2631 11,758 11,688 10,117 10,26 soo 878 10 Multan 23",,,,
+title,"Montgomery 24614 12,108 11,834 10115 10,148 10,130 6o2 471 536 4 Montgomery 5.) 25",,,,
+data,,"Peshawar. 5, 14822 11,097 11,329","10,110 10,080 10,096",636 366 722,15 Peshawar 90
+data,3,"Derajat Division, 11,510 111,496 T1,01","10,109 j10,108 10,108",641) 646) 644,140 ria Derajat Division.
+data,6,"Hazara 483 tot 11,149","10,107 10,057 0,084",651 1213 849,"3 20 roHazéra,"
+data,,"VI Lahore Division. i464 11,773 1 1,602","10,106 (10,126 10,11",660 552) 607,13 74 10a Lahore Division
+data,by,"VIE Réwalpindt 14.445 (11,503 '11,472","10,405 10,108 10,106",667 643 656,"134, 148) 116 Rawalpindi vision. VII"
+data,3,"VILL Multdn vision, Division. 11,433 111,777 11,586","10,104 10,127 10,114",673 sso 612,"134 106, Multdn Division. VIIE"
+data,,22 Shabper 238 114567 tayaag,"10,097 19,163 10,104",38 668,14 13 Shahpor 22
+data,3,26 Muzatfargarh 1 ttedag 111356,"10,093 10,105 10,098",666 709,13 15 14 Muzatiargarh 26
+title,"27 Derah teméfl Khan 11,208 11,156 41,184 10,088 10,084 10,086 39 So's 16 17 Derah tsmail Khan 27",,,,
+data,,"24) Jhang 11,748) 11,390","19,081 10,125 10,108",859,7 8) 13 Juang bad
+title,"& an Bark 10,908 11,178 19,089 10,108 10,086 303'7 6y8 Borg 8 8 Gujrat Yat",,,,
+data,2,"17 Gujranwala 10,885 t1,590 11,197","19,065 10,114 10,087",1063 611 797,19 7
+data,,"Total British t0,642 10,780 10,705","19,048 10,058 10,053",1449 1200,198 19 20a Total British
+title,& Territory Territory,,,,
+title,"8 iludbiana 20,594 10,538 10,369 70,044 10,040 10,044 156'3 i719 156.5 20' 33 arLudhiana. 8",,,,
+title,"13 Amritsar 4 20,580 10,948 10,726 10,041 10,070 10,054 168'2 128 21 49 goAmritsar. 6 33",,,,
+title,"III Ambéla Division 10,543 (10,429 10,492 10,041 22033 10,037 170'3 2143 1876 zia 23a Arubdla Division.",,,,
+title,"Hissdr Division 10,06 10,911 '10,689 10,038 10,067 10,051 182'5 1034 135'3 218 200 Division. 11",,,,
+data,2,"giAmbila 9. 10,490 T0315 10,378","10,033 10,024 10,029",290.9 2429,25 ayjAmbéla 7
+data,,"Dehli. 2098S 10,986 10,353","10,025 10,029 10,027",2382,23 21003) 34 25 Dehli
+title,"Rohtak 10,243 10,640 10,423 10,019 10,048 10,032 376'0 1453 aio Bizeak tot",,,,
+title,"4 Hissir 10,203 10,647 10,403 10,018 10,048 10,030 44893 143'8 328 aoa 4",,,,
+data,&,"3 Karnth 4 10,045 10,113 10,075","10,003 10,009 10,004","1,9936 1,2129",26 3
+title,"& 15 Sialkot 9884 10,301 10,074 9.99 10,023 10,006 7719 j04'2 1,2192 27 26 27 Sialkot 13",,,,
+title,"& Jélandhar 4,881 10,005 9,930 9,991 10,001 9995 7533 14,132'S 1,4670 28 Jalandhar 10",,,,
+data,,"Dehli Division 9,856 9,936 9,893","9.989 9,995 9,992","6220 1,3999 8385","28a, 29a 28a) Dehli Division"
+title,"Amritsar Division 9,761 10,176 9,947 9.981 10,0131 9.995 3719 5168 1,694'9 285 26a 27a Amritsar Division",,,,
+data,,"Jalandhar sion. Divi- 9,700 9,876 9,781",9997 999 9.983,2959 71991 4069,"28c) 29a Jalandhar sion, Divi-"
+title,"12 Kangra 2 91677 9,091 9,825 9,975 o,999 9,986 2746 5096 29 29 agKangea ota",,,,
+data,,"Hus ayarpur 9589 9,675 9,613","91985 9,975 9,961",998 32841,30 30 30 Hushyérpor
+data,,"5) 357 938 9,315","994t 9,951 9,946",141 1270,31 Gurion
+data,3,14 Gurdaspur 88944 9.334 9090,"9,947 9,927",768 1307 OFS,32 2 32 burdaspur 4)
+title,"3 eee 18g. Increase since 1868, Eas ern elow this line northern districts of the Eastern",,,,
+title,"6 Plains stand highest. Lying immed ately below the ver-crowded sub montane districts, they have received",,,,
+title,their surplus population but they iave suffered ter ibly from sickne and somewhat less severely from,,,,
+title,"drought during the 13 years since last Census, are for the ost part fully developed, and their",,,,
+title,resources will not bear any furthe strain. The pening of the rhind canal now promises to afford,,,,
+title,them timely between relief. and In 4 these cent. distri the increase 1 males varies be tween 4 per and in both,,,,
+title,"sexes Next to them 7 stand per the distric of the Jamna one and here isease has been even more rife, and",,,,
+title,famin far more severe than in the group,,,,
+title,"Abstract No. 43, showixg annual Death-rates 1866 just scussed, and in the dry and healthy",,,,
+title,to 1881 for Divi ions uplanc of Hissér and Rohtak the small,,,,
+title,amour tofincrease must be attributed to this,,,,
+title,Be cause The figures of Abstract No. 43,,,,
+title,8 als leaiets Tge in the margin show how terrible death,,,,
+title,ele Eye evailed in this of,,,,
+title,rate portion the Pro,,,,
+title,"Deri, 6 16 29 25 23 26 24 2 96 22 22 6 701 223 aol vince luring 1878-79",,,,
+data,,Hest 25 16 faz,21 16 15 30),3 39,in Dehli and Karnal artificial con
+title,Ambala fas Jor 33 24.418 32 35 7) 29 23 But,,,,
+title,"IV jalandhar, 23 32 28 28 23 20 22 44 354 9 20) 291 dition exist to which the smallness of",,,,
+data,,Amritsar 21434 29 23 29 26) 1,39 211 32) 34,7 36 29,
+title,increa must be largely attributed,,,,
+title,Vitahore 2. 8 17 26 23 2 424) 34 22 7 32 25 2 alla to the terrible evils which have,,,,
+title,VIL Rawalpindi 2 23 27 fas fan 21 201 31) 43 Siaspasi,,,,
+title,VIL Multan 20) fra 23 at 39 22 9 24 25 20 aan 27 31 been llowed to grow along the course,,,,
+title,Derajat 6 2 8 17 20 19) 20 14 154 37 22 20 Baye,,,,
+title,Peshawar. 2 6 08 & par as of the Western JamnaCanal. Saline efflo,,,,
+title,Toran. 45 26 25 fac 25 20 2 23 20 36 38 7 rescer has covered many square miles of,,,,
+title,once ertile fields and driven their owners,,,,
+title,"new homes in Jind, while miles of",,,,

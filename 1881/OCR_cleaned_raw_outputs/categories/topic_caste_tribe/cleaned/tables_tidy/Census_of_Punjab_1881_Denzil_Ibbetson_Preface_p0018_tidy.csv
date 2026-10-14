@@ -1,0 +1,80 @@
+"# Census of Punjab, 1881, Denzil Ibbetson, Preface p.18: STATISTICAL ABSTRACTS. / Leading. Statistics for the Natural Divisions of / the Province.  [tidied: see tidy_log.csv for removed text]"
+row_type,c0,c1 No.,"c2 Sunarcr,",c3,c5,c6 Page.,c7 No.,c9,c10 Suusect.,c11,c12,c13,"c14 Page,"
+title,STATISTICAL ABSTRACTS,,,,,,,,,,,,
+title,nae 5,,,,,,,,,,,,
+data,,1,,,Leading Statistics for the Natural Divisions of,,34,,,,,Gatn and Loss by Exchange of population,
+data,,the,Province,,,6,,,,,,"tween Districts, arranged in order of density",76
+data,,2,,,Urban and Rural populations of the Province,17,35,,,,,Gain and Loss by Migration for Districts,
+data,,3,Classification of,,Towns and Villages for the,,,,,ranged in order of magnitude.,,,77
+data,3,,Province,,,17,56,,,,,Increase of population in Towns arranged,
+data,,4;,,,Distribution of population over Towns and Vil-,,,cording to size,,,,,78
+data,8,,,,"lages grouped according to size, for the Pro-",,37,,,,,Detatls of migration to and from each District,
+data,8,,vince.,,,20,,,of British Territory.,,,,82 f086
+data,5,,,,Distribution of population among Towns and,,38,,,,,Decrease proportion of Males at successive,
+title,"Villages grouped according to stse, Sor Eng- entumerations tor Districts, arranged in order",,,,,,,,,,,,
+data,2,,land and the Panjdéb,,,21,,of magnitude,,,,,89
+data,,6,,,Average population per Village and Town for,,39,,,,,Gain by migration compared actual,
+title,"Districts and major States, arranged in order crease for Districts 91",,,,,,,,,,,,
+data,,,of magnitude,soos,soe,22,40,,,,,Increase of population compared with Density,
+data,,7,,,Relative sises and average population of Vil-,,,for Districts.,,,,,92
+data,,,,,lages and Towns for the Provinces of India,24,41,,,,,"Increase of population between 1555, 1868, and",
+title,"8 Proportion of Rural to total population in 1881 for Districts, arranged in order of mag-",,,,,,,,,,,,
+data,3,,,District in order of magnitude,,24,,nitude.,,,,,93
+data,,9,,,Proportion of Rural to total population for each,,42,,,,,Lacrease of population between 1868 and 188+,
+data,3,,Religion ineach Division,,,,,,,,,"for Districts, arranged in order magnitude.",95
+data,2,10,,,Prevalence of eack Religion compared with its,,43,,,,,Aunual Death-rates from 1866 to 1886 tor Divi-,
+data,2,,,,proportion of Rural population for each,,,sions.,,,,,95
+data,3,,Division,7,,26,44,,,,,Increase urban and total population for Dis-,
+title,Distribution of the population of the Province 97,,,,,,,,,,,,
+data,5,,,,"among Districts and States, arranged in order",,45,,,,,Proportions of each Religion to total population,
+title,"& of magnitude 28 for Indian Provinces, arranged in order",,,,,,,,,,,,
+title,"12.) Distribution of the urban, rural, and total magnitude. 10g",,,,,,,,,,,,
+data,2,,,,population of British Territory among Dis-,,46,,,,,Composition of the population by Religron tor,
+title,"iricts and Divisions, arranged in order of Districts and States, arranged in order",,,,,,,,,,,,
+data,,,magnitude.,,,29,,magnitude.,,,,2),195
+data,2,13,,,"Area, Population, and Density for Panjab Divi-",,47,,,,,Urban clement in each Religion for Divisions,100
+data,2,,,,"sions, Indian Provinces, and European States,",,48,,,,,Composition of each Religion by Caste for the,
+data,,,,arranged in order of density,,32,,Province.,,,,,107
+data,,,14 Density of rural and total,,opulation together,,49,,,,Progress of each Religion since 1868,2,leg
+title,"2 with statistics of painfi irrigation, and Distribution of Hindus by Districts and States,",,,,,,,,,,,,
+title,"cultivation for Districts, arranged in order of arranged in order of magnitude. errs",,,,,,,,,,,,
+data,2,,density.,,,35,,,,,,Distribution of male Hindus by Caste for Divi,
+data,,15,,,"Density of total, rural, and agricultural",,,,,,,,125
+title,"pulation on Cultivated and Culturable areas, 52 Distribution of Fatus by Districts and States,",,,,,,,,,,,,
+title,"together with statistics of ratnfall, cultiva- arranged in order of magnitude. 132",,,,,,,,,,,,
+data,3,,,,"tion, and trrigatron Districts, arranged in",,53,,,,,Distribution of male Fains by Caste for Divi-,
+title,order of density 37 sions. rer,,,,,,,,,,,,
+data,,16,,,Average distance from village to village for,,54,,,,,"Distribution of Sikhs by Districts and States,",
+data,,,,,,39,,,,,arranged in order of magnitude.,,138
+data,3,17,,,Number of familtes and persons be House for,,55,,,,,Distribution of male by Caste for Divisians,139
+title,"Districts and States, arranged in order of 56 Sikh population at successive enumerations for",,,,,,,,,,,,
+title,2 magnitude certain,,,,,,,,,,,,
+data,,18,,,Number of persons per Family for Districts and,,57,,,,,Proportions of Sects among rural and,
+title,5 145i& 4 Musalmdn population for Districts arranged,,,,,,,,,,,,
+data,,19,,Prices of grain from 1840 to 1880,,53,,,in order of magnitude,,,,OAS
+data,,20,,,Quinguennial statistics of Progress from 1863,,58,,,,,Distribution of Musaimdns by Districts and,
+title,"to 1880 55 States, arranged in order of magnitude",,,,,,,,,,,,
+data,,21,"Annual vital statistics,",,"rainfall, and prices",,59,,,,,Distribution of male Musalmdns by Caste for,
+data,,,1862 to 1880,,,55,,visions.,,,,,149
+data,,22,,,Proportions of the Sexes among Migrants for,,60,,,,,Distribution of Protestant Nattve Christians,
+title,Districts. 2 0. 60 by sects and Districts.,,,,,,,,,,,,
+data,,23,,Migration from and tothe Panjab,,61,,,Languages of the Panjab,,,,057
+title,241 Drban and rural immigration from extra- 62 Local distribution of Languages Sor Districts,,,,,,,,,,,,
+data,,,Indian Asta,,,64,,,,and States in order of locality,,,153
+data,,25,,,Migration between the Panjdb and the Rdjpu-,,63,,,,,Number of Books published in each Language,
+data,,,tdna Stares soe,,,65,,,,,"in the Panjab, 1875 to 1880...",,10
+data,,26,,,Urban and rural immigration from extra-Pro-,,64,,,,,General distribution of Castes for Districts and,
+data,,,vinctal India.,,,67,,,,,,,186
+data,,33,,Migration to and from Bahdwalpur,,,65,,,,,"Béloches, Pathdus, aud allied races for Districts",
+title,28 between British Territory and States and States. Tot,,,,,,,,,,,,
+data,,7,,,of the Eastern Plains for Districts and States.,,66,,,,,Principal Bilock Tribes for Districts and States,196
+data,,29,,,Migration between certatn Otstricts and certain,,67,,Afinor Biloch Tribes,,,,tgo
+data,,,,States of the Eastern Plains,,72,68,,Princtpal Bilock Clans.,,,,1y0
+title,30 Migration between British Territory and Hill ees,,,,,,,,,,,,
+data,,,,Gates for Districts and States,,13,69,,,,,Principal Divisions of the Pathién Nation,
+data,,31,,,Migration between certain Districts and certain,,,,,,,,205
+title,Frat States. 73 Distribution of the principal Pathén Tribes tor,,,,,,,,,,,,
+data,,32,,,Proportion of population Indigenous to each,,,,Districts and States.,,,,206
+title,"District, arranged 74 Fats, Raj prits, and allied castes tor Districts and",,,,,,,,,,,,
+data,,33,,,Proportion of its population Indigenous to each,,,States.,,8,,,219
+title,73,,,,,,,,,,,,

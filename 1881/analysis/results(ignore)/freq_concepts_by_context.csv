@@ -1,0 +1,74 @@
+concept,label,category,code,n_hill,per10k_hill,pct_sections_hill,n_mixed,per10k_mixed,pct_sections_mixed,n_plains/other,per10k_plains/other,pct_sections_plains/other,n_no place,per10k_no place,pct_sections_no place,hill_to_plains_ratio
+fever,fever / malaria,disease,neutral,0,0.0,0.0,24,3.17,4.6,9,1.45,2.0,1,0.25,0.4,0.0
+smallpox,smallpox,disease,neutral,0,0.0,0.0,7,0.93,2.0,3,0.48,1.2,0,0.0,0.0,0.0
+cholera,cholera,disease,neutral,0,0.0,0.0,9,1.19,2.0,5,0.81,1.2,0,0.0,0.0,0.0
+plague,plague,disease,neutral,1,0.29,0.8,0,0.0,0.0,5,0.81,0.4,0,0.0,0.0,0.36
+goitre,goitre / cretinism,disease,neutral,0,0.0,0.0,13,1.72,1.5,0,0.0,0.0,0,0.0,0.0,
+leprosy,leprosy,infirmity,neutral,16,4.67,0.8,30,3.97,2.6,0,0.0,0.0,5,1.23,1.1,inf
+insanity,insanity / idiocy,infirmity,neutral,1,0.29,0.8,41,5.42,4.1,0,0.0,0.0,12,2.94,0.8,inf
+blindness,blindness,infirmity,neutral,1,0.29,0.8,42,5.55,2.6,1,0.16,0.4,7,1.72,1.9,1.81
+deafmute,deaf-mutism,infirmity,neutral,2,0.58,0.8,40,5.29,2.6,0,0.0,0.0,5,1.23,1.1,inf
+eye_disease,ophthalmia / eye disease,disease,neutral,0,0.0,0.0,6,0.79,0.5,0,0.0,0.0,0,0.0,0.0,
+bowel,dysentery / diarrhoea,disease,neutral,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,
+consumption,consumption / lung disease,disease,neutral,0,0.0,0.0,1,0.13,0.5,2,0.32,0.8,0,0.0,0.0,0.0
+venereal,venereal disease,disease,neutral,0,0.0,0.0,2,0.26,0.5,0,0.0,0.0,0,0.0,0.0,
+skin,skin disease / itch,disease,neutral,0,0.0,0.0,1,0.13,0.5,1,0.16,0.4,0,0.0,0.0,0.0
+epidemic,epidemic (generic),disease,neutral,3,0.87,1.5,23,3.04,5.1,13,2.1,2.4,3,0.74,1.1,0.41
+famine,famine / scarcity,shock,neutral,3,0.87,2.3,80,10.58,16.3,46,7.44,5.5,8,1.96,1.5,0.12
+mortality,mortality / death-rate,vital,neutral,2,0.58,0.8,27,3.57,5.6,27,4.36,4.3,26,6.37,4.2,0.13
+infanticide,female infanticide,vital,neutral,0,0.0,0.0,9,1.19,3.1,28,4.53,2.0,6,1.47,1.1,0.0
+infant,infancy / childbirth,vital,neutral,4,1.17,2.3,18,2.38,5.6,54,8.73,5.1,15,3.68,2.7,0.13
+dispensary,dispensary / hospital,state_medicine,state,0,0.0,0.0,3,0.4,0.5,2,0.32,0.8,6,1.47,1.5,0.0
+vaccination,vaccination,state_medicine,state,0,0.0,0.0,1,0.13,0.5,0,0.0,0.0,2,0.49,0.4,
+medical_officer,medical officer / sanitation,state_medicine,state,0,0.0,0.0,7,0.93,3.1,2,0.32,0.8,3,0.74,1.1,0.0
+registration,vital registration,state_medicine,state,1,0.29,0.8,10,1.32,3.1,15,2.42,2.4,5,1.23,1.5,0.12
+hakim,hakim (Unani physician),healer,traditional,0,0.0,0.0,0,0.0,0.0,5,0.81,1.2,0,0.0,0.0,0.0
+vaid,vaid / baid (Ayurvedic),healer,traditional,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,1,0.25,0.4,
+midwife,midwife / dai,healer,traditional,2,0.58,0.8,0,0.0,0.0,3,0.48,0.8,4,0.98,0.8,1.21
+oracle,oracle / chela / exorcist,healer,traditional,4,1.17,1.5,3,0.4,1.0,2,0.32,0.8,6,1.47,0.8,3.66
+charm,charm / amulet / spell,healer,traditional,7,2.04,2.3,2,0.26,1.0,3,0.48,1.2,8,1.96,2.3,4.25
+ascetic,faqir / jogi / sadhu,healer,traditional,5,1.46,3.1,40,5.29,5.6,28,4.53,3.9,15,3.68,3.4,0.32
+sitala,Sitala (smallpox goddess),deity,traditional,0,0.0,0.0,6,0.79,1.0,2,0.32,0.4,0,0.0,0.0,0.0
+deota,village deota / devta,deity,traditional,19,5.54,6.9,24,3.17,6.1,14,2.26,3.5,5,1.23,1.5,2.45
+saint_cult,saint & snake cults (Gugga etc.),deity,traditional,23,6.71,8.5,74,9.78,11.7,47,7.6,6.7,14,3.43,3.4,0.88
+spirits,spirits / evil eye / witchcraft,belief,traditional,17,4.96,6.2,5,0.66,2.6,8,1.29,2.0,3,0.74,0.8,3.84
+sacrifice,sacrifice / offering,belief,traditional,23,6.71,8.5,34,4.5,6.1,12,1.94,3.9,15,3.68,3.4,3.46
+buckwheat,buckwheat,diet,neutral,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,
+barley,barley,diet,neutral,0,0.0,0.0,1,0.13,0.5,0,0.0,0.0,0,0.0,0.0,
+wheat,wheat,diet,neutral,1,0.29,0.8,5,0.66,2.6,5,0.81,1.2,1,0.25,0.4,0.36
+maize,maize,diet,neutral,1,0.29,0.8,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,inf
+rice,rice,diet,neutral,3,0.87,0.8,5,0.66,1.5,5,0.81,1.6,0,0.0,0.0,1.07
+millet,millets,diet,neutral,0,0.0,0.0,1,0.13,0.5,0,0.0,0.0,0,0.0,0.0,
+milk_ghi,milk / ghi,diet,neutral,5,1.46,2.3,17,2.25,4.1,10,1.62,2.4,6,1.47,1.1,0.9
+meat,meat / beef / carrion,diet,neutral,24,7.0,8.5,29,3.83,8.2,16,2.59,4.3,14,3.43,3.4,2.7
+liquor,liquor / drink,diet,neutral,12,3.5,6.2,34,4.5,7.7,16,2.59,3.9,2,0.49,0.8,1.35
+intoxicant,opium / tobacco / hemp,diet,neutral,0,0.0,0.0,3,0.4,1.5,17,2.75,3.9,4,0.98,1.5,0.0
+kanet,Kanet,caste,neutral,27,7.87,7.7,32,4.23,5.1,0,0.0,0.0,0,0.0,0.0,inf
+rathi,Rathi / Thakar,caste,neutral,13,3.79,4.6,57,7.54,6.6,2,0.32,0.8,0,0.0,0.0,11.84
+ghirth,Ghirth / Chahang,caste,neutral,4,1.17,3.1,34,4.5,4.1,0,0.0,0.0,1,0.25,0.4,inf
+gaddi,Gaddi,caste,neutral,22,6.42,3.8,3,0.4,1.5,0,0.0,0.0,0,0.0,0.0,inf
+bhot,Bhot / Lahuli / Tibetan,caste,neutral,44,12.83,12.3,15,1.98,4.1,1,0.16,0.4,1,0.25,0.4,80.19
+brahman,Brahman,caste,neutral,53,15.46,23.1,128,16.92,17.9,51,8.24,10.2,65,15.93,8.4,1.88
+rajput,Rajput,caste,neutral,93,27.12,20.0,316,41.78,32.7,189,30.55,20.9,34,8.33,6.1,0.89
+dagi,Dagi / Koli,caste,neutral,151,44.04,7.7,14,1.85,4.6,2,0.32,0.4,2,0.49,0.8,137.62
+chamar,Chamar,caste,neutral,22,6.42,6.2,35,4.63,7.7,35,5.66,4.3,20,4.9,3.0,1.13
+chuhra,Chuhra / sweeper,caste,neutral,10,2.92,4.6,36,4.76,5.1,38,6.14,4.7,10,2.45,2.7,0.48
+lohar,Lohar / Tarkhan / Barhai,caste,neutral,19,5.54,4.6,36,4.76,4.1,3,0.48,1.2,5,1.23,1.5,11.54
+dumna,Dumna / Domra / Sepi / Turi,caste,neutral,22,6.42,5.4,5,0.66,2.0,0,0.0,0.0,0,0.0,0.0,inf
+jat,Jat,caste,neutral,46,13.41,16.2,266,35.17,30.1,164,26.51,16.9,39,9.56,8.0,0.51
+gujar,Gujar,caste,neutral,11,3.21,3.8,70,9.25,8.7,5,0.81,1.6,4,0.98,1.1,3.96
+leatherwork,leather / hides / dead cattle,occupation,neutral,20,5.83,6.2,44,5.82,7.1,26,4.2,3.9,56,13.72,4.6,1.39
+smithwork,smith / metal work,occupation,neutral,9,2.62,3.8,12,1.59,3.1,10,1.62,3.9,13,3.19,3.8,1.62
+scavenging,scavenging,occupation,neutral,11,3.21,5.4,19,2.51,5.1,37,5.98,7.1,18,4.41,3.0,0.54
+pastoral,herding / shepherding,occupation,neutral,30,8.75,12.3,54,7.14,12.8,24,3.88,6.7,21,5.15,3.8,2.26
+cultivation,cultivation / agriculture,occupation,neutral,72,21.0,17.7,214,28.29,35.2,179,28.94,26.0,84,20.58,15.2,0.73
+begar,porterage / begar,occupation,neutral,16,4.67,9.2,20,2.64,6.6,31,5.01,3.9,12,2.94,3.0,0.93
+altitude,altitude / elevation,environment,neutral,16,4.67,4.6,5,0.66,2.0,5,0.81,1.6,0,0.0,0.0,5.77
+cold,cold / climate,environment,neutral,22,6.42,11.5,23,3.04,7.7,9,1.45,2.0,2,0.49,0.8,4.43
+rain,rain / humidity,environment,neutral,8,2.33,3.1,71,9.39,11.7,21,3.39,5.1,8,1.96,1.5,0.69
+water,water / springs / swamp,environment,neutral,35,10.21,17.7,59,7.8,15.3,55,8.89,11.0,25,6.13,8.0,1.15
+forest,forest,environment,neutral,13,3.79,7.7,14,1.85,6.6,21,3.39,5.5,9,2.21,2.3,1.12
+road,roads / communications,connectivity,state,11,3.21,6.2,20,2.64,6.6,24,3.88,4.3,23,5.64,4.6,0.83
+railway,railway,connectivity,state,10,2.92,4.6,41,5.42,9.2,86,13.9,6.7,26,6.37,5.7,0.21
+isolation,isolation / remoteness,connectivity,neutral,24,7.0,10.8,26,3.44,12.8,8,1.29,2.4,8,1.96,2.7,5.43
+school,school / education,connectivity,state,75,21.87,5.4,58,7.67,8.2,24,3.88,5.9,43,10.54,9.9,5.64

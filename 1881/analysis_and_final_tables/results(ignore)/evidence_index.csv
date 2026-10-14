@@ -1,0 +1,141 @@
+theme,rank,doc,pages,section,chapter,context,hill_share,score,concepts,places
+epidemiology,1,Results,56-58,129,III Fluctuations of population,mixed,0.09,7.63,cholera;epidemic;famine;fever;infant;mortality;smallpox,ambala;amritsar;bahawalpur;dehli;dera_ghazi_khan;firozpur;gurgaon;hazara;hills_generic;hissar;jalandhar;jhelum;karnal;lahore;montgomery;multan;plains_generic;sirsa
+epidemiology,2,Results,413-415,822,X Infirmities,mixed,0.23,7.38,blindness;deafmute;eye_disease;insanity;leprosy;smallpox,ambala;amritsar;baghal;bahawalpur;bannu;bashahr;bhajji;bilaspur;dehli;dera_ghazi_khan;dera_ismail_khan;dujana;faridkot;gujranwala;gujrat;gurdaspur;gurgaon;hazara;hills_generic;hissar;hushyarpur;jalandhar;jhang;jhelum;jind;jubbal;kalsia;kangra;kapurthala;keonthal;kohat;lahore;loharu;ludhiana;maler_kotla;mandi;montgomery;multan;muzaffargarh;nabha;nalagarh;pataudi;patiala;peshawar;plains_generic;rawalpindi;rohtak;shahpur;sialkot;simla;simla_hill_states;sirmur;sirsa;suket
+epidemiology,3,Results,416-418,828,X Infirmities,mixed,0.18,7.08,blindness;deafmute;insanity;leprosy;skin;venereal,ambala;amritsar;bahawalpur;bilaspur;dehli;faridkot;firozpur;gujranwala;gujrat;gurdaspur;gurgaon;hills_generic;hushyarpur;jalandhar;jhang;kapurthala;lahore;loharu;ludhiana;montgomery;nalagarh;peshawar;plains_generic;rawalpindi;shahpur;sialkot;sirsa
+epidemiology,4,Results,56,128,III Fluctuations of population,plains,0.0,6.0,cholera;epidemic;famine;fever;mortality;smallpox,dehli;firozpur;jalandhar;karnal;ludhiana;plains_generic;rohtak
+epidemiology,5,Results,58-59,131,III Fluctuations of population,plains,0.0,6.0,cholera;epidemic;famine;fever;mortality;smallpox,plains_generic
+epidemiology,6,Results,418-420,831,X Infirmities,hill,0.5,6.0,blindness;deafmute;insanity;leprosy,amritsar;multan;simla_hill_states
+epidemiology,7,Results,347,668,"VII Age, sex and civil condition",mixed,0.15,5.75,epidemic;famine;fever;infant;mortality,ambala;amritsar;dehli;hills_generic;jalandhar;lahore;peshawar;rawalpindi;rohtak
+epidemiology,8,Results,98,190,III Fluctuations of population,mixed,0.43,5.72,cholera;famine;fever;mortality,dehli;gurgaon;hills_generic;kangra;karnal;kulu;lahul;rohtak
+epidemiology,9,Results,99-101,192,III Fluctuations of population,mixed,0.04,5.2,cholera;epidemic;famine;fever;mortality,dehli;firozpur;hissar;jhelum;montgomery;patiala;peshawar;plains_generic;rawalpindi;rohtak;simla;sirsa
+epidemiology,10,Results,375-377,710,"VII Age, sex and civil condition",plains,0.0,5.0,blindness;epidemic;infant;infanticide;mortality,dehli;jhang;plains_generic;shahpur
+epidemiology,11,Results,409-411,815,IX Education,mixed,0.25,5.0,blindness;deafmute;insanity;leprosy,amritsar;bannu;bashahr;chamba;dehli;dera_ghazi_khan;dera_ismail_khan;faridkot;firozpur;gujranwala;gujrat;gurdaspur;hazara;hills_generic;hushyarpur;jalandhar;jhang;jind;kalsia;kangra;kapurthala;karnal;keonthal;kohat;lahore;loharu;ludhiana;maler_kotla;mandi;montgomery;multan;muzaffargarh;patiala;peshawar;plains_generic;rawalpindi;rohtak;shahpur;sialkot;simla_hill_states;sirmur;sirsa
+epidemiology,12,Results,411-412,820,X Infirmities,mixed,0.1,4.4,blindness;deafmute;insanity;leprosy,ambala;amritsar;bahawalpur;dehli;hills_generic;hissar;jalandhar;lahore;peshawar;plains_generic
+epidemiology,13,Results,96-98,188,III Fluctuations of population,mixed,0.09,4.36,epidemic;famine;fever;mortality,dehli;dera_ismail_khan;firozpur;gujranwala;gujrat;hazara;hills_generic;hissar;jhang;jind;karnal;kohat;lahore;montgomery;multan;muzaffargarh;peshawar;plains_generic;shahpur;simla;sirsa
+epidemiology,14,Results,115-117,215,IV Religions,mixed,0.45,4.35,epidemic;fever;smallpox,dehli;hills_generic;kangra;lahore;plains_generic
+epidemiology,15,Results,261-263,492,"VI Races, castes and tribes",mixed,0.08,4.32,cholera;consumption;infant;infanticide,ambala;bahawalpur;dehli;firozpur;gurgaon;hills_generic;jhang;jind;karnal;lahore;montgomery;multan;rohtak;sirsa
+epidemiology,16,Results,412-413,821,X Infirmities,no_place,0.0,4.0,blindness;deafmute;insanity;leprosy,
+epidemiology,17,Operations,37,901,Operations,no_place,0.0,4.0,blindness;deafmute;insanity;leprosy,
+epidemiology,18,Results,13,40,I Introductory,mixed,0.33,3.99,famine;infant;mortality,hushyarpur;peshawar;spiti
+epidemiology,19,Results,411,818,X Infirmities,mixed,0.33,3.99,fever;goitre;insanity,amritsar;bajwat;hills_generic;hushyarpur;jhang;kangra;sialkot
+epidemiology,20,Results,51,117,III Fluctuations of population,mixed,0.25,3.75,famine;fever;mortality,gujrat;hazara;lahore;peshawar
+medical_care,1,Results,413-415,822,X Infirmities,mixed,0.23,3.69,dispensary;medical_officer;vaccination,ambala;amritsar;baghal;bahawalpur;bannu;bashahr;bhajji;bilaspur;dehli;dera_ghazi_khan;dera_ismail_khan;dujana;faridkot;gujranwala;gujrat;gurdaspur;gurgaon;hazara;hills_generic;hissar;hushyarpur;jalandhar;jhang;jhelum;jind;jubbal;kalsia;kangra;kapurthala;keonthal;kohat;lahore;loharu;ludhiana;maler_kotla;mandi;montgomery;multan;muzaffargarh;nabha;nalagarh;pataudi;patiala;peshawar;plains_generic;rawalpindi;rohtak;shahpur;sialkot;simla;simla_hill_states;sirmur;sirsa;suket
+medical_care,2,Results,292,528,"VI Races, castes and tribes",mixed,0.08,3.24,ascetic;charm;oracle,gujranwala;gurdaspur;hushyarpur;jalandhar;kangra;kapurthala;lahore;plains_generic;rawalpindi;sialkot
+medical_care,3,Results,119-120,229,IV Religions,hill,0.5,3.0,ascetic;charm,hills_generic;plains_generic
+medical_care,4,Results,115-117,215,IV Religions,mixed,0.45,2.9,ascetic;sitala,dehli;hills_generic;kangra;lahore;plains_generic
+medical_care,5,Results,98,190,III Fluctuations of population,mixed,0.43,2.86,medical_officer;registration,dehli;gurgaon;hills_generic;kangra;karnal;kulu;lahul;rohtak
+medical_care,6,Results,315-316,584,"VI Races, castes and tribes",mixed,0.27,2.54,ascetic;registration,ambala;dehli;hills_generic;hushyarpur;kangra;karnal;lahore;plains_generic;rawalpindi
+medical_care,7,Results,119,228,IV Religions,no_place,0.0,2.0,charm;oracle,
+medical_care,8,Results,122,236,IV Religions,no_place,0.0,2.0,ascetic;charm,
+medical_care,9,Results,145,277,IV Religions,plains,0.0,2.0,ascetic;charm,bannu;muzaffargarh;plains_generic
+medical_care,10,Results,195-196,378,"VI Races, castes and tribes",hill,1.0,2.0,charm,hills_generic
+medical_care,11,Results,287,520,"VI Races, castes and tribes",plains,0.0,2.0,ascetic;oracle,karnal;montgomery
+medical_care,12,Results,355-357,678,"VII Age, sex and civil condition",plains,0.0,2.0,medical_officer;registration,hissar;sirsa
+medical_care,13,Results,375-377,710,"VII Age, sex and civil condition",plains,0.0,2.0,charm;hakim,dehli;jhang;plains_generic;shahpur
+medical_care,14,Results,378-379,713,VIII Occupations,hill,1.0,2.0,midwife,simla_hill_states
+medical_care,15,Results,395,759,VIII Occupations,no_place,0.0,2.0,midwife;vaid,
+medical_care,16,Instructions,10-12,17,Instructions,no_place,0.0,2.0,dispensary;registration,
+medical_care,17,Instructions,14-16,24,Instructions,no_place,0.0,2.0,ascetic;oracle,
+medical_care,18,Results,318-319,591,"VI Races, castes and tribes",hill,0.9,1.9,ascetic,hills_generic;kangra;mandi;sialkot;spiti;suket
+medical_care,19,Results,128-129,250,IV Religions,hill,0.88,1.88,oracle,chamba;hills_generic;plains_generic;spiti
+medical_care,20,Results,187,360,"VI Races, castes and tribes",hill,0.6,1.6,ascetic,chamba;hills_generic;hissar;plains_generic;rohtak;simla_hill_states
+mentalites,1,Results,115-117,215,IV Religions,mixed,0.45,8.7,ascetic;deota;sacrifice;saint_cult;sitala;spirits,dehli;hills_generic;kangra;lahore;plains_generic
+mentalites,2,Results,292,528,"VI Races, castes and tribes",mixed,0.08,7.56,ascetic;charm;deota;oracle;sacrifice;saint_cult;spirits,gujranwala;gurdaspur;hushyarpur;jalandhar;kangra;kapurthala;lahore;plains_generic;rawalpindi;sialkot
+mentalites,3,Results,123,238,IV Religions,hill,0.5,7.5,deota;oracle;sacrifice;saint_cult;spirits,hills_generic;plains_generic;simla_hill_states
+mentalites,4,Results,122-123,237,IV Religions,hill,0.8,7.2,deota;sacrifice;saint_cult;spirits,hills_generic;kulu;lahul;plains_generic
+mentalites,5,Results,119,228,IV Religions,no_place,0.0,6.0,charm;deota;oracle;sacrifice;saint_cult;spirits,
+mentalites,6,Results,119-120,229,IV Religions,hill,0.5,6.0,ascetic;charm;deota;spirits,hills_generic;plains_generic
+mentalites,7,Results,120-121,233,IV Religions,hill,1.0,6.0,deota;sacrifice;saint_cult,kangra;kulu
+mentalites,8,Results,129,251,IV Religions,hill,1.0,6.0,deota;sacrifice;saint_cult,hills_generic;lahul;spiti
+mentalites,9,Results,128-129,250,IV Religions,hill,0.88,5.64,deota;oracle;sacrifice,chamba;hills_generic;plains_generic;spiti
+mentalites,10,Results,145,277,IV Religions,plains,0.0,5.0,ascetic;charm;deota;sacrifice;saint_cult,bannu;muzaffargarh;plains_generic
+mentalites,11,Results,113,210,IV Religions,hill,0.5,4.5,deota;sacrifice;spirits,hills_generic;plains_generic
+mentalites,12,Results,289,523,"VI Races, castes and tribes",mixed,0.04,4.16,ascetic;sacrifice;saint_cult;spirits,amritsar;firozpur;gurgaon;hills_generic;jalandhar;lahore;ludhiana;maler_kotla;pathankot;patiala;plains_generic;rohtak;sialkot
+mentalites,13,Results,283-285,512,"VI Races, castes and tribes",mixed,0.34,4.02,oracle;sacrifice;spirits,bashahr;bilaspur;dehli;faridkot;gurgaon;hills_generic;hissar;jhang;jhelum;jind;kalsia;karnal;maler_kotla;mandi;montgomery;multan;muzaffargarh;nabha;nalagarh;patiala;plains_generic;rohtak;simla;simla_hill_states;sirmur;sirsa;suket
+mentalites,14,Results,132-133,256,IV Religions,hill,1.0,4.0,sacrifice;saint_cult,hills_generic
+mentalites,15,Results,287,520,"VI Races, castes and tribes",plains,0.0,4.0,ascetic;oracle;sacrifice;saint_cult,karnal;montgomery
+mentalites,16,Results,285,514,"VI Races, castes and tribes",mixed,0.33,3.99,ascetic;deota;saint_cult,amritsar;bilaspur;hushyarpur;jalandhar;jhang;kangra;kapurthala;lahore;simla
+mentalites,17,Results,155-156,294,IV Religions,mixed,0.2,3.6,deota;sacrifice;saint_cult,hills_generic;hissar;plains_generic;sirsa
+mentalites,18,Results,117-118,223,IV Religions,hill,0.5,3.0,ascetic;saint_cult,gurgaon;hills_generic;kangra;plains_generic
+mentalites,19,Results,118,226,IV Religions,plains,0.0,3.0,deota;sacrifice;saint_cult,ambala;dehli;karnal;lahore
+mentalites,20,Results,121-122,235,IV Religions,hill,0.5,3.0,sacrifice;saint_cult,hills_generic;karnal;kulu;montgomery
+diet,1,Results,272-273,492,"VI Races, castes and tribes",mixed,0.45,5.8,intoxicant;liquor;milk_ghi;rice,amritsar;bashahr;dehli;firozpur;gurgaon;hills_generic;hushyarpur;jalandhar;jubbal;kangra;kapurthala;karnal;keonthal;kulu;lahore;lahul;maler_kotla;mandi;montgomery;multan;nabha;nurpur;patiala;plains_generic;sirmur;suket
+diet,2,Results,129,251,IV Religions,hill,1.0,4.0,liquor;meat,hills_generic;lahul;spiti
+diet,3,Results,138-139,265,IV Religions,plains,0.0,4.0,intoxicant;liquor;meat;milk_ghi,ambala;amritsar;gurgaon;hissar;hushyarpur;rohtak;sirsa
+diet,4,Results,338,650,"VI Races, castes and tribes",hill,0.94,3.88,liquor;meat,hills_generic;kangra;kulu;mandi;plains_generic
+diet,5,Results,274-275,496,"VI Races, castes and tribes",hill,0.8,3.6,liquor;milk_ghi,abbottabad;hazara;hills_generic;multan
+diet,6,Results,250-252,456,"VI Races, castes and tribes",hill,0.72,3.44,maize;meat,ambala;hills_generic;hushyarpur;jalandhar;kangra;mandi;plains_generic;simla;simla_hill_states
+diet,7,Results,104-105,198,IV Religions,plains,0.0,3.0,intoxicant;liquor;meat,plains_generic
+diet,8,Results,119,228,IV Religions,no_place,0.0,3.0,intoxicant;milk_ghi;wheat,
+diet,9,Results,121-122,235,IV Religions,hill,0.5,3.0,milk_ghi;rice,hills_generic;karnal;kulu;montgomery
+diet,10,Results,123-124,239,IV Religions,hill,0.5,3.0,liquor;meat,bannu;hills_generic;lahul;plains_generic;simla
+diet,11,Results,399,788,VIII Occupations,plains,0.0,3.0,milk_ghi;rice;wheat,peshawar
+diet,12,Results,115-117,215,IV Religions,mixed,0.45,2.9,milk_ghi;rice,dehli;hills_generic;kangra;lahore;plains_generic
+diet,13,Results,283-285,512,"VI Races, castes and tribes",mixed,0.34,2.68,meat;milk_ghi,bashahr;bilaspur;dehli;faridkot;gurgaon;hills_generic;hissar;jhang;jhelum;jind;kalsia;karnal;maler_kotla;mandi;montgomery;multan;muzaffargarh;nabha;nalagarh;patiala;plains_generic;rohtak;simla;simla_hill_states;sirmur;sirsa;suket
+diet,14,Results,285,514,"VI Races, castes and tribes",mixed,0.33,2.66,liquor;meat,amritsar;bilaspur;hushyarpur;jalandhar;jhang;kangra;kapurthala;lahore;simla
+diet,15,Results,307-308,566,"VI Races, castes and tribes",mixed,0.33,2.66,liquor;meat,hills_generic;plains_generic
+diet,16,Results,186-187,358,"VI Races, castes and tribes",mixed,0.25,2.5,liquor;milk_ghi,gurgaon;hills_generic;plains_generic;sirsa
+diet,17,Results,269-270,492,"VI Races, castes and tribes",mixed,0.21,2.42,liquor;meat,ambala;amritsar;chamba;dehli;firozpur;gurdaspur;hills_generic;hissar;jalandhar;jhang;jhelum;kangra;kapurthala;karnal;kulu;lahore;montgomery;multan;muzaffargarh;peshawar;plains_generic;rawalpindi;sirsa
+diet,18,Results,293,531,"VI Races, castes and tribes",mixed,0.2,2.4,liquor;meat,ambala;amritsar;bahawalpur;dehli;hills_generic;jalandhar;kohat;lahore;peshawar;plains_generic;rawalpindi;simla_hill_states;sirsa
+diet,19,Results,300-301,545,"VI Races, castes and tribes",mixed,0.17,2.34,liquor;meat,ambala;amritsar;bannu;hills_generic;jhang;lahore;peshawar;plains_generic;rawalpindi;shahpur
+diet,20,Results,297-299,540,"VI Races, castes and tribes",mixed,0.1,2.2,liquor;meat,bannu;dehli;jhang;kangra;lahore;plains_generic
+caste_health,1,Results,341,657,"VI Races, castes and tribes",hill,0.82,17.29,bhot;chamar;chuhra;dagi;dumna;gaddi;ghirth;kanet;meat,dehli;hamirpur;hills_generic;kangra;kulu;plains_generic;simla;simla_hill_states
+caste_health,2,Results,338,650,"VI Races, castes and tribes",hill,0.94,16.49,brahman;chamar;dagi;kanet;leatherwork;lohar;meat;smithwork,hills_generic;kangra;kulu;mandi;plains_generic
+caste_health,3,Results,272-273,492,"VI Races, castes and tribes",mixed,0.45,15.22,bhot;brahman;ghirth;jat;kanet;rajput;rathi,amritsar;bashahr;dehli;firozpur;gurgaon;hills_generic;hushyarpur;jalandhar;jubbal;kangra;kapurthala;karnal;keonthal;kulu;lahore;lahul;maler_kotla;mandi;montgomery;multan;nabha;nurpur;patiala;plains_generic;sirmur;suket
+caste_health,4,Results,176-178,338,"VI Races, castes and tribes",mixed,0.44,13.68,brahman;chamar;ghirth;jat;leatherwork;lohar;rajput;rathi;scavenging,bahawalpur;dehli;gujrat;hills_generic;hushyarpur;kangra;karnal;plains_generic;sirsa
+caste_health,5,Results,155,293,IV Religions,hill,0.5,12.75,brahman;chamar;chuhra;dagi;leatherwork;lohar;meat;scavenging,hills_generic;plains_generic
+caste_health,6,Results,269-270,492,"VI Races, castes and tribes",mixed,0.21,11.49,brahman;dagi;ghirth;jat;kanet;meat;rajput;rathi,ambala;amritsar;chamba;dehli;firozpur;gurdaspur;hills_generic;hissar;jalandhar;jhang;jhelum;kangra;kapurthala;karnal;kulu;lahore;montgomery;multan;muzaffargarh;peshawar;plains_generic;rawalpindi;sirsa
+caste_health,7,Results,275,498,"VI Races, castes and tribes",hill,0.69,10.98,brahman;dagi;gaddi;leatherwork;rajput;rathi,ambala;chamba;dehli;hills_generic;kangra;karnal;lahore;plains_generic
+caste_health,8,Results,261-263,492,"VI Races, castes and tribes",mixed,0.08,10.8,brahman;chamar;dagi;gujar;jat;rajput,ambala;bahawalpur;dehli;firozpur;gurgaon;hills_generic;jhang;jind;karnal;lahore;montgomery;multan;rohtak;sirsa
+caste_health,9,Results,155-156,294,IV Religions,mixed,0.2,10.8,brahman;chamar;chuhra;leatherwork;lohar;meat;smithwork,hills_generic;hissar;plains_generic;sirsa
+caste_health,10,Results,187,360,"VI Races, castes and tribes",hill,0.6,10.4,brahman;ghirth;jat;kanet;rajput;rathi,chamba;hills_generic;hissar;plains_generic;rohtak;simla_hill_states
+caste_health,11,Results,250-252,456,"VI Races, castes and tribes",hill,0.72,10.32,brahman;jat;meat;rajput;rathi,ambala;hills_generic;hushyarpur;jalandhar;kangra;mandi;plains_generic;simla;simla_hill_states
+caste_health,12,Results,319-321,596,"VI Races, castes and tribes",mixed,0.14,10.26,brahman;chamar;chuhra;jat;leatherwork;meat;rajput;scavenging,ambala;amritsar;faridkot;hills_generic;hissar;jind;kalsia;kapurthala;karnal;lahore;ludhiana;multan;nabha;patiala;peshawar;rawalpindi;rohtak;simla;sirsa
+caste_health,13,Results,186-187,358,"VI Races, castes and tribes",mixed,0.25,10.0,brahman;chuhra;dagi;jat;leatherwork;rajput;smithwork,gurgaon;hills_generic;plains_generic;sirsa
+caste_health,14,Results,305-307,558,"VI Races, castes and tribes",mixed,0.25,10.0,bhot;brahman;jat;lohar;meat;rajput,ambala;dehli;hills_generic;hissar;lahore;plains_generic;rawalpindi;spiti
+caste_health,15,Results,252-254,457,"VI Races, castes and tribes",mixed,0.36,9.52,ghirth;jat;kanet;rajput;rathi,ambala;bilaspur;chamba;dehli;hills_generic;hushyarpur;jalandhar;kalsia;kangra;kulu;ludhiana;pathankot;patiala;plains_generic;sialkot;simla
+caste_health,16,Results,115-117,215,IV Religions,mixed,0.45,9.42,brahman,dehli;hills_generic;kangra;lahore;plains_generic
+caste_health,17,Results,130-131,254,IV Religions,hill,1.0,9.0,bhot;brahman;kanet;meat,bashahr;kangra;kulu;lahul;spiti
+caste_health,18,Results,267,492,"VI Races, castes and tribes",mixed,0.35,8.78,gaddi;ghirth;gujar;jat;kanet;rajput,firozpur;gujrat;hills_generic;hushyarpur;jalandhar;plains_generic;rawalpindi
+caste_health,19,Results,283-285,512,"VI Races, castes and tribes",mixed,0.34,8.71,brahman;chamar;kanet;meat,bashahr;bilaspur;dehli;faridkot;gurgaon;hills_generic;hissar;jhang;jhelum;jind;kalsia;karnal;maler_kotla;mandi;montgomery;multan;muzaffargarh;nabha;nalagarh;patiala;plains_generic;rohtak;simla;simla_hill_states;sirmur;sirsa;suket
+caste_health,20,Results,307-308,566,"VI Races, castes and tribes",mixed,0.33,8.64,brahman;chamar;chuhra;leatherwork;meat;scavenging,hills_generic;plains_generic
+environment,1,Results,122-123,237,IV Religions,hill,0.8,9.9,cold;forest;water,hills_generic;kulu;lahul;plains_generic
+environment,2,Results,115-117,215,IV Religions,mixed,0.45,9.42,water,dehli;hills_generic;kangra;lahore;plains_generic
+environment,3,Results,275,498,"VI Races, castes and tribes",hill,0.69,9.29,altitude;cold;forest;rain;water,ambala;chamba;dehli;hills_generic;kangra;karnal;lahore;plains_generic
+environment,4,Results,129,251,IV Religions,hill,1.0,9.0,cold;water,hills_generic;lahul;spiti
+environment,5,Results,98,190,III Fluctuations of population,mixed,0.43,8.58,cold;forest;rain,dehli;gurgaon;hills_generic;kangra;karnal;kulu;lahul;rohtak
+environment,6,Results,123,238,IV Religions,hill,0.5,8.25,forest;water,hills_generic;plains_generic;simla_hill_states
+environment,7,Results,272-273,492,"VI Races, castes and tribes",mixed,0.45,7.97,forest;water,amritsar;bashahr;dehli;firozpur;gurgaon;hills_generic;hushyarpur;jalandhar;jubbal;kangra;kapurthala;karnal;keonthal;kulu;lahore;lahul;maler_kotla;mandi;montgomery;multan;nabha;nurpur;patiala;plains_generic;sirmur;suket
+environment,8,Results,119-120,229,IV Religions,hill,0.5,7.5,forest;water,hills_generic;plains_generic
+environment,9,Results,413-415,822,X Infirmities,mixed,0.23,7.38,rain,ambala;amritsar;baghal;bahawalpur;bannu;bashahr;bhajji;bilaspur;dehli;dera_ghazi_khan;dera_ismail_khan;dujana;faridkot;gujranwala;gujrat;gurdaspur;gurgaon;hazara;hills_generic;hissar;hushyarpur;jalandhar;jhang;jhelum;jind;jubbal;kalsia;kangra;kapurthala;keonthal;kohat;lahore;loharu;ludhiana;maler_kotla;mandi;montgomery;multan;muzaffargarh;nabha;nalagarh;pataudi;patiala;peshawar;plains_generic;rawalpindi;rohtak;shahpur;sialkot;simla;simla_hill_states;sirmur;sirsa;suket
+environment,10,Results,120-121,233,IV Religions,hill,1.0,7.0,forest,kangra;kulu
+environment,11,Results,56-58,129,III Fluctuations of population,mixed,0.09,6.54,rain;water,ambala;amritsar;bahawalpur;dehli;dera_ghazi_khan;firozpur;gurgaon;hazara;hills_generic;hissar;jalandhar;jhelum;karnal;lahore;montgomery;multan;plains_generic;sirsa
+environment,12,Results,261-263,492,"VI Races, castes and tribes",mixed,0.08,6.48,forest;water,ambala;bahawalpur;dehli;firozpur;gurgaon;hills_generic;jhang;jind;karnal;lahore;montgomery;multan;rohtak;sirsa
+environment,13,Results,123-124,239,IV Religions,hill,0.5,6.0,forest;water,bannu;hills_generic;lahul;plains_generic;simla
+environment,14,Results,96-98,188,III Fluctuations of population,mixed,0.09,6.0,altitude;rain;water,dehli;dera_ismail_khan;firozpur;gujranwala;gujrat;hazara;hills_generic;hissar;jhang;jind;karnal;kohat;lahore;montgomery;multan;muzaffargarh;peshawar;plains_generic;shahpur;simla;sirsa
+environment,15,Results,375-377,710,"VII Age, sex and civil condition",plains,0.0,5.5,water,dehli;jhang;plains_generic;shahpur
+environment,16,Results,6,18,I Introductory,mixed,0.17,5.26,altitude;cold;rain;water,hills_generic;jhelum;lahore;plains_generic
+environment,17,Results,99-101,192,III Fluctuations of population,mixed,0.04,5.2,cold;water,dehli;firozpur;hissar;jhelum;montgomery;patiala;peshawar;plains_generic;rawalpindi;rohtak;simla;sirsa
+environment,18,Results,132-133,256,IV Religions,hill,1.0,5.0,water,hills_generic
+environment,19,Results,355-357,678,"VII Age, sex and civil condition",plains,0.0,5.0,cold;water,hissar;sirsa
+environment,20,Results,267,492,"VI Races, castes and tribes",mixed,0.35,4.73,cold;forest;rain,firozpur;gujrat;hills_generic;hushyarpur;jalandhar;plains_generic;rawalpindi
+connectivity,1,Results,272-273,492,"VI Races, castes and tribes",mixed,0.45,7.97,begar;isolation,amritsar;bashahr;dehli;firozpur;gurgaon;hills_generic;hushyarpur;jalandhar;jubbal;kangra;kapurthala;karnal;keonthal;kulu;lahore;lahul;maler_kotla;mandi;montgomery;multan;nabha;nurpur;patiala;plains_generic;sirmur;suket
+connectivity,2,Results,56-58,129,III Fluctuations of population,mixed,0.09,7.63,railway;road;school,ambala;amritsar;bahawalpur;dehli;dera_ghazi_khan;firozpur;gurgaon;hazara;hills_generic;hissar;jalandhar;jhelum;karnal;lahore;montgomery;multan;plains_generic;sirsa
+connectivity,3,Results,98,190,III Fluctuations of population,mixed,0.43,7.15,isolation;railway,dehli;gurgaon;hills_generic;kangra;karnal;kulu;lahul;rohtak
+connectivity,4,Results,120-121,233,IV Religions,hill,1.0,7.0,road,kangra;kulu
+connectivity,5,Results,261-263,492,"VI Races, castes and tribes",mixed,0.08,6.48,isolation;school,ambala;bahawalpur;dehli;firozpur;gurgaon;hills_generic;jhang;jind;karnal;lahore;montgomery;multan;rohtak;sirsa
+connectivity,6,Results,250-252,456,"VI Races, castes and tribes",hill,0.72,6.02,isolation;road,ambala;hills_generic;hushyarpur;jalandhar;kangra;mandi;plains_generic;simla;simla_hill_states
+connectivity,7,Results,310,573,"VI Races, castes and tribes",hill,0.67,5.84,begar;railway;road,hills_generic;lahore
+connectivity,8,Results,128-129,250,IV Religions,hill,0.88,5.64,school,chamba;hills_generic;plains_generic;spiti
+connectivity,9,Results,119,228,IV Religions,no_place,0.0,5.5,road,
+connectivity,10,Results,283-285,512,"VI Races, castes and tribes",mixed,0.34,5.36,road,bashahr;bilaspur;dehli;faridkot;gurgaon;hills_generic;hissar;jhang;jhelum;jind;kalsia;karnal;maler_kotla;mandi;montgomery;multan;muzaffargarh;nabha;nalagarh;patiala;plains_generic;rohtak;simla;simla_hill_states;sirmur;sirsa;suket
+connectivity,11,Operations,54-55,935,Operations,mixed,0.31,5.24,begar;isolation;railway,hills_generic;hushyarpur;jalandhar;jhang;kangra;kulu;lahore;peshawar;rawalpindi;shahpur;sirsa;spiti
+connectivity,12,Results,132-133,256,IV Religions,hill,1.0,5.0,road,hills_generic
+connectivity,13,Results,292,528,"VI Races, castes and tribes",mixed,0.08,4.86,school,gujranwala;gurdaspur;hushyarpur;jalandhar;kangra;kapurthala;lahore;plains_generic;rawalpindi;sialkot
+connectivity,14,Results,123-124,239,IV Religions,hill,0.5,4.5,school,bannu;hills_generic;lahul;plains_generic;simla
+connectivity,15,Instructions,10-12,17,Instructions,no_place,0.0,4.5,railway;road;school,
+connectivity,16,Results,409-411,815,IX Education,mixed,0.25,4.38,school,amritsar;bannu;bashahr;chamba;dehli;dera_ghazi_khan;dera_ismail_khan;faridkot;firozpur;gujranwala;gujrat;gurdaspur;hazara;hills_generic;hushyarpur;jalandhar;jhang;jind;kalsia;kangra;kapurthala;karnal;keonthal;kohat;lahore;loharu;ludhiana;maler_kotla;mandi;montgomery;multan;muzaffargarh;patiala;peshawar;plains_generic;rawalpindi;rohtak;shahpur;sialkot;simla_hill_states;sirmur;sirsa
+connectivity,17,Results,327-328,620,"VI Races, castes and tribes",mixed,0.42,4.26,begar;railway,dehli;hills_generic;hushyarpur;kangra;lahore;multan;muzaffargarh;peshawar;simla_hill_states;sirsa
+connectivity,18,Results,252-254,457,"VI Races, castes and tribes",mixed,0.36,4.08,isolation,ambala;bilaspur;chamba;dehli;hills_generic;hushyarpur;jalandhar;kalsia;kangra;kulu;ludhiana;pathankot;patiala;plains_generic;sialkot;simla
+connectivity,19,Instructions,14-16,24,Instructions,no_place,0.0,4.0,railway;road;school,
+connectivity,20,Results,381,724,VIII Occupations,plains,0.0,3.5,begar;railway;school,dehli

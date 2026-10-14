@@ -1,0 +1,7 @@
+a,b,spearman_rho,n_units
+insanity,blindness,0.08,51
+insanity,deaf_mutism,0.21,51
+insanity,leprosy,-0.13,49
+blindness,deaf_mutism,-0.44,55
+blindness,leprosy,-0.54,53
+deaf_mutism,leprosy,0.64,53

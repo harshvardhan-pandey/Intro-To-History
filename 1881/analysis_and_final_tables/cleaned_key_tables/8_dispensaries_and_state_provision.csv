@@ -1,0 +1,9 @@
+measure,1863,1868,1873,1878-80,note
+"Dispensaries, number",41,92,121,184,printed index (1868 = 100) recomputed: agrees
+"Dispensary patients, number","261,527","471,511","825,883","1,368,429",printed index (1868 = 100) recomputed: agrees
+"Metalled roads, miles",,859,"1,036","1,467",printed index (1868 = 100) recomputed: agrees
+"Unmetalled roads, miles",,"18,193","19,762","23,156",printed index (1868 = 100) recomputed: agrees
+"Railways, miles",32,293,468,"1,056",printed index (1868 = 100) recomputed: agrees
+"Schools, number",,"1,806","1,422","2,098",printed index (1868 = 100) recomputed: agrees
+"Scholars, number",,"72,337","75,050","167,921",printed index (1868 = 100) recomputed: agrees
+Patients per dispensary,"6,379","5,125","6,825","7,437",computed = patients / dispensaries

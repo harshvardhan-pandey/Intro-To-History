@@ -1,0 +1,11 @@
+measure,1867,1868,1869,1870,1871,1872,1873,1874,1875,1876,1877,1878,1879,1880,note
+Deaths from fever (thousands),174,151,273,275,214,265,220,191,280,351,219,441,473,328,printed 5-year averages recomputed from the yearly figures: all agree
+Deaths from small-pox (thousands),31,24,53,27,26,24,26,12,14,10,12,40,50,9,printed 5-year averages recomputed from the yearly figures: all agree
+Deaths from cholera (thousands),43,1,9,,,9,,,6,6,,,26,,printed 5-year averages recomputed from the yearly figures: all agree
+Total deaths (thousands),313,268,454,419,363,431,357,317,447,497,351,629,673,473,printed 5-year averages recomputed from the yearly figures: all agree
+"Death rate per 1,000 population",,15,26,24,21,25,20,18,26,28,20,36,38,27,printed 5-year averages recomputed from the yearly figures: all agree
+"Death rate per 1,000, municipal towns",,,34,31,31,40,33,29,41,45,29,58,55,30,printed 5-year averages recomputed from the yearly figures: all agree
+"Birth rate per 1,000, municipal towns",,,,,31,30,29,37,40,37,36,34,25,32,printed 5-year averages recomputed from the yearly figures: all agree
+Deaths from all other causes (thousands) = total - fever - small-pox - cholera,65,92,119,117,123,133,111,114,147,130,120,148,124,136,"computed; includes bowel complaints, respiratory disease, injuries etc., which were not separated"
+Fever as % of all registered deaths,56%,56%,60%,66%,59%,61%,62%,60%,63%,71%,62%,70%,70%,69%,computed
+CHECK against Ibbetson's text (§190),,,,,,,,,,,,,,,"1868-80 sums from this table: all deaths 5.7 million, fever 3.7 million, cholera 57 thousand. Text says 'about six million deaths ... four millions ascribed to fever and only 100,000 to cholera': total and fever agree to the text's rounding; cholera (57 thousand in the table vs 100,000 in the text) does NOT (source inconsistency; the text may count cholera deaths outside the registered series or from 1867)"

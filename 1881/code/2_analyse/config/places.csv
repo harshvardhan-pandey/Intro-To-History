@@ -1,0 +1,80 @@
+place_id,name,variants,level,parent_1881,region,zone,approx_alt_m,successor_1961,note
+hills_generic,"the hills (generic)",hilly|hill districts|hill district|hill tracts|hill tract|hill tribes|hill people|hill-men|hillmen|hill country|the hills|in the hills|of the hills|himalaya|himalayas|himalayan|mountain|mountains|mountainous|sub-himalayan|submontane|sub-montane,generic,,hill,generic_hill,,,"generic phrases ('the hills', 'hilly districts', 'Himalayan'); may occasionally refer to the Salt Range or frontier hills: check KWIC"
+plains_generic,"the plains (generic)",the plains|central plains|eastern plains|western plains|plains of the|the plain|desert|the bar,generic,,plains,generic_plains,,,"generic plains phrases"
+kangra,Kangra,Kangra|Kángra|Kangrah,district,Panjab (British),hill,outer_mid_hills,730,Kangra district (Punjab; to Himachal 1966),altitude = Kangra town; district spans 300-6000 m
+nurpur,Nurpur,Nurpur|Núrpur|Nérpur,tahsil,Kangra,hill,outer_hills,600,Kangra district,
+hamirpur,Hamirpur,Hamirpur|Hamírpur,tahsil,Kangra,hill,outer_hills,750,Kangra district,
+dera_gopipur,Dera Gopipur,Dera Gopipur|Dehra Gopipur,tahsil,Kangra,hill,outer_hills,500,Kangra district,
+palampur,Palampur,Palampur|Pálampur,tahsil,Kangra,hill,mid_hills,1200,Kangra district,tea gardens
+dharmsala,Dharmsala,Dharmsala|Dharamsala|Dharmsála|Dharmshala,town,Kangra,hill,mid_hills,1450,Kangra district,district headquarters / cantonment
+kulu,Kulu,Kulu|Kullu|Kúlu|Kooloo,subdivision,Kangra,hill,mid_himalaya,1250,Kangra district (Kulu district from 1963),valley 1000-2000 m
+lahul,Lahul,Lahul|Lahaul|Láhul|Lahoul,subdivision,Kangra (Kulu),hill,high_himalaya,3000,Lahul & Spiti district (from 1960),trans-Himalayan
+spiti,Spiti,Spiti,subdivision,Kangra (Kulu),hill,high_himalaya,3700,Lahul & Spiti district (from 1960),trans-Himalayan
+tandi,Tandi,Tandi,village,Lahul,hill,high_himalaya,2570,Lahul & Spiti district,study village (1961 survey)
+simla,Simla,Simla|Shimla,district,Panjab (British),hill,mid_himalaya,2200,Simla district (Punjab; to Himachal 1966),summer capital
+kotkhai,Kot Khai,Kot ?Khai|Kotkhai,tahsil,Simla,hill,mid_himalaya,1900,Simla district / Mahasu,
+kotgarh,Kotgarh,Kot ?garh|Kotgarh,tract,Simla,hill,mid_himalaya,1850,Simla district / Mahasu,early apple growing
+kasauli,Kasauli,Kasauli,cantonment,Simla,hill,mid_hills,1900,Simla district,
+sabathu,Sabathu,Sabathu|Subathu,cantonment,Simla,hill,mid_hills,1400,Simla district,
+dagshai,Dagshai,Dagshai|Dagshái,cantonment,Simla,hill,mid_hills,1700,Simla district,
+simla_hill_states,Simla Hill States,Simla Hill States|hill states|Hill States|petty states,state_group,Native States,hill,mid_himalaya,1800,Mahasu district (Himachal 1948),collective category in 1881 tables
+chaupal,Chaupal,Chaupal,village,Simla Hill States (verify which state),hill,mid_himalaya,2300,Mahasu district,study village (1961 survey); parent state to verify
+jubbal,Jubbal,Jubbal|Jubal,state,Simla Hill States,hill,mid_himalaya,1900,Mahasu district,
+keonthal,Keonthal,Keonthal|Kyonthal,state,Simla Hill States,hill,mid_himalaya,1800,Mahasu district,
+kumharsain,Kumharsain,Kumharsain|Kotgurh,state,Simla Hill States,hill,mid_himalaya,1800,Mahasu district,
+bashahr,Bashahr,Bashahr|Bushahr|Bashahir|Bussahir|Basahir,state,Native States,hill,mid_high_himalaya,1000,Mahasu (Chini tahsil -> Kinnaur district 1960),Rampur 1000 m; upper Kinnaur 2500+ m
+chamba,Chamba,Chamba|Chambá,state,Native States,hill,mid_himalaya,1000,Chamba district (Himachal),
+dalhousie,Dalhousie,Dalhousie,hill_station,Gurdaspur,hill,mid_himalaya,2000,Gurdaspur district (to Chamba 1966),sanatorium
+mandi,Mandi,Mandi,state,Native States,hill,outer_mid_hills,800,Mandi district (Himachal),
+suket,Suket,Suket|Sukhet,state,Native States,hill,outer_mid_hills,900,Mandi district (Himachal),
+bilaspur,Bilaspur,Bilaspur|Kahlur|Kahlúr,state,Native States,hill,outer_hills,600,Bilaspur (Himachal 1954),
+sirmur,Sirmur,Sirmur|Sirmoor|Sirmúr|Nahan|Náhan,state,Native States,hill,outer_hills,930,Sirmaur district (Himachal),
+nalagarh,Nalagarh,Nalagarh|Hindur,state,Simla Hill States,hill,outer_hills,500,Mahasu / Punjab (verify),
+hazara,Hazara,Hazara|Hazára,district,Panjab (British),hill,outer_mid_hills,1250,Hazara district (West Pakistan),Abbottabad 1250 m
+abbottabad,Abbottabad,Abbottabad|Abbotabad,town,Hazara,hill,outer_mid_hills,1250,Hazara (West Pakistan),
+murree,Murree,Murree|Marri,tahsil,Rawalpindi,hill,mid_himalaya,2290,Rawalpindi district (West Pakistan),hill station
+hushyarpur,Hushyarpur,Hushyarpur|Hoshiarpur|Húshyarpur|Hushiarpur,district,Panjab (British),foothill,sub_montane,300,Hoshiarpur (Punjab),Siwaliks; Una tahsil
+una,Una,Una tahsil|Una tahsíl|Una valley,tahsil,Hushyarpur,foothill,sub_montane,400,Hoshiarpur / Una,
+gurdaspur,Gurdaspur,Gurdaspur|Gurdáspur,district,Panjab (British),foothill,sub_montane,260,Gurdaspur (Punjab),
+pathankot,Pathankot,Pathankot|Pathánkot,tahsil,Gurdaspur,foothill,sub_montane,330,Gurdaspur (Punjab),
+sialkot,Sialkot,Sialkot|Siálkot|Sealkot,district,Panjab (British),foothill,sub_montane,250,Sialkot (West Pakistan),includes Bajwat goitre tract
+bajwat,Bajwat,Bajwat|Bajwát,tract,Sialkot,foothill,sub_montane,250,Sialkot (West Pakistan),swampy malarious goitre tract
+ambala,Ambala,Ambala|Umballa|Ambála,district,Panjab (British),foothill,sub_montane,270,Ambala (Punjab),
+kalsia,Kalsia,Kalsia|Kalsiá,state,Native States,foothill,sub_montane,280,Punjab,
+rawalpindi,Rawalpindi,Rawalpindi|Ráwalpindi|Rawal Pindi,district,Panjab (British),foothill,sub_montane,500,Rawalpindi (West Pakistan),contains Murree hills
+dehli,Dehli,Dehli|Delhi|Dihli,district,Panjab (British),plains,plains,215,Delhi,
+gurgaon,Gurgaon,Gurgaon|Gurgáon,district,Panjab (British),plains,plains,220,Gurgaon (Punjab),
+karnal,Karnal,Karnal|Karnál,district,Panjab (British),plains,plains,250,Karnal (Punjab),
+hissar,Hissar,Hissar|Hisar|Hissár,district,Panjab (British),plains,plains,215,Hissar (Punjab),
+rohtak,Rohtak,Rohtak,district,Panjab (British),plains,plains,220,Rohtak (Punjab),
+sirsa,Sirsa,Sirsa,district,Panjab (British),plains,plains,205,Hissar (Punjab),
+ludhiana,Ludhiana,Ludhiana|Ludhiána|Ludhidna,district,Panjab (British),plains,plains,245,Ludhiana (Punjab),
+jalandhar,Jalandhar,Jalandhar|Jullundur|Jalandhar|Jálandhar|Jélandhar,district,Panjab (British),plains,plains,230,Jullundur (Punjab),
+amritsar,Amritsar,Amritsar|Amritsár,district,Panjab (British),plains,plains,235,Amritsar (Punjab),
+lahore,Lahore,Lahore|Láhore,district,Panjab (British),plains,plains,215,Lahore (West Pakistan),
+gujranwala,Gujranwala,Gujranwala|Gujránwála,district,Panjab (British),plains,plains,225,West Pakistan,
+firozpur,Firozpur,Firozpur|Ferozepore|Ferozepur|Firozpur|Ferbzepore,district,Panjab (British),plains,plains,200,Ferozepur (Punjab),
+jhelum,Jhelum,Jhelum|Jahlam,district,Panjab (British),foothill,sub_montane,230,West Pakistan,Salt Range
+gujrat,Gujrat,Gujrat|Gujrát,district,Panjab (British),plains,plains,230,West Pakistan,
+shahpur,Shahpur,Shahpur|Sháhpur,district,Panjab (British),plains,plains,190,West Pakistan,
+multan,Multan,Multan|Multán|Mooltan,district,Panjab (British),plains,plains,120,West Pakistan,south-western
+jhang,Jhang,Jhang,district,Panjab (British),plains,plains,160,West Pakistan,south-western
+montgomery,Montgomery,Montgomery,district,Panjab (British),plains,plains,170,West Pakistan,south-western
+muzaffargarh,Muzaffargarh,Muzaffargarh|Muzaffargarh,district,Panjab (British),plains,plains,120,West Pakistan,south-western
+dera_ismail_khan,Dera Ismail Khan,Dera Ismail Khan|Derah Ismail Khan|Dera Ismáil Khán,district,Panjab (British),frontier,frontier,170,West Pakistan,
+dera_ghazi_khan,Dera Ghazi Khan,Dera Ghazi Khan|Derah Ghazi Khan|Dera Gházi Khán,district,Panjab (British),frontier,frontier,120,West Pakistan,
+bannu,Bannu,Bannu,district,Panjab (British),frontier,frontier,370,West Pakistan,
+peshawar,Peshawar,Peshawar|Pesháwar,district,Panjab (British),frontier,frontier,350,West Pakistan,
+kohat,Kohat,Kohat|Kohát,district,Panjab (British),frontier,frontier,500,West Pakistan,
+patiala,Patiala,Patiala|Patiála|Puttiala,state,Native States,plains,plains,250,Punjab,
+bahawalpur,Bahawalpur,Bahawalpur|Baháwalpur,state,Native States,plains,plains,115,West Pakistan,
+nabha,Nabha,Nabha|Nábha,state,Native States,plains,plains,250,Punjab,
+jind,Jind,Jind|Jhind,state,Native States,plains,plains,230,Punjab,
+kapurthala,Kapurthala,Kapurthala,state,Native States,plains,plains,225,Punjab,
+faridkot,Faridkot,Faridkot,state,Native States,plains,plains,200,Punjab,
+bhajji,Bhajji,Bhajji|Bhaji,state,Simla Hill States,hill,mid_himalaya,1500,Mahasu district (Himachal 1948),
+baghal,Baghal,Baghal|Arki,state,Simla Hill States,hill,outer_mid_hills,1000,Mahasu / Solan (Himachal 1948),
+dujana,Dujana,Dujana|Dujána,state,Native States,plains,plains,220,Rohtak (Punjab),
+pataudi,Pataudi,Pataudi|Pataudí,state,Native States,plains,plains,230,Gurgaon (Punjab),
+loharu,Loharu,Loharu|Lohárú,state,Native States,plains,plains,230,Hissar (Punjab),
+maler_kotla,Maler Kotla,Maler Kotla|Malerkotla|Maler Kotla,state,Native States,plains,plains,250,Sangrur (Punjab),

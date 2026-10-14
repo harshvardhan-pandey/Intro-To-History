@@ -1,0 +1,1615 @@
+Census of the Punjab 1881, Results: VII Age, sex and civil condition (cleaned)
+
+
+===== page 345 (prose, pdf-layer) =====
+AGE, SEX, AND'CIVIL
+
+f P a r a. 666.
+
+CONDITION.
+
+L Chap. VII.
+
+Part I. The Ages of the People. "out of any annual period of age during any year, must be exactly equal to the number of deaths which annually take place in that period of age. Ina word, we cut out. the deaths for a tenth of a year, but did not allow for the progress of age which would have filled up the vacancies caused by those deaths. Thus the result is that our numbers for each-intermediate annual period of age are too small by one-tenth, of the annual mortality proper to that period. This error is generally small, though largest in the earlier years of infancy when mortality is greatest. But in the first year of life the error is very considerable. Here we did add all those who passed into tha period by birth, and we cut out all the deaths; but we did not deduct those who passed out of it by progress of age during a tenth of a year. Now the population being taken as stationary, the number of children who annually pass out of the first into the second year of life is the same as the number of children of between one and two years of age at any time. 1 hus our figures for under one year are too large by one-tenth of the whole number of children between one and two years of age; that is to say, our figures for the first year are too large by 6 per cent, even if we take our recorded figures for the second year of life, which have just been shown to be far too small, as accurate; and the excess is really probably something like 8 or 9 per cent. Similar considerations will show that, since all persons passing out of the last period of life by progress of age, that ia to say dying, were duly struck out, our figures for that period are too large by one-tenth of the number of persons between 60 and 61 years of age; and this correction again will be comparatively large 1. 666. Another cause of error is the tendency of people who are uncertain about their exact age to state it i.i round numbers. A man who is somewhere abous 50 years of age will say he is 5 years old, and not 49 or 51. If be does not think hu is quite so much he will say 45, but seldom 44 or 4 6; and there is a far greater tendency to say 30, 40, 50, than 35, 45, or 55. Now the periods into which our ages are divided run thus 40, 41, 42, 43, 44 45, 46, 47, 48, 49 5 5 1. 5 2 53. 54. a u i 8 on; and the numbers shown for from 40 to 45 will, owing to the tendency just noted, be unduly raised at the expense of the number* fur from 45 to 50, and so on throughout. The same tendency has been noticed in England, where the following figures were obtained for ages at burial: Age.
+
+Numbers.
+
+Age.
+
+49
+
+8,940 2.443 7,607
+
+5 S
+
+Age period. 10 is 15 20 20 25 2S 30 30 35 35 40 40 45 45 5o 50 55 55 60
+
+Total males. 1,484,679 1,098,197 1,052,349 ",047,M7 1,042,673 625,820 80,047 424,975 607,607 208,664
+
+Numbers.
+
+Age
+
+59
+
+9.899
+
+69
+
+60 61
+
+16,135 9,860
+
+70 71
+
+Numbers.
+
+'?9'3
+
+20,974 12,538
+
+The totals for the Province given in the margin, illustrate the effect of this tendency. The numbers for each successive period should not only be smaller than those for the preceding one, but should also be smaller in something like a constant proportion. Iu the earlier periods where the a 'e is better known this is to some extent the case, the exception being the period of 25 30 which is apparently too large instead of too small, a fact which may I think be accounted for by 25 years being a common age for a young man to give. But directly we reach higher;iges where there is greater uncertainty, the numbers for the periods in even tens are enormously increased at the expense of those in even fives. The error can be almost eliminated by taking decades instead of lustrums; and since the greatest error is, to return to our old example, at the even tens, the most accurate results will be obtained by taking our periods at 35 to 45, 45 to 55, and so on. But this breaks the continuity at the beginning and end of the series, and moreover Table VI has been arranged by groups running from 30 to 40, 40 to 50, and so forth. I shall therefore, when using ten-yearly-periods, follow this latter arrangement.
+
+I have consulted many judicial officers of experience as to whether there is in their opinion any tendency to exaggerate or to understate their age among the natives, or whether they think that the mind is impartial in its inaccuracy. The weight of opinion eems to be to the effect that the aged have a very marked tendency to exaggerate their age; that middle aged females have some slight tendency, though not nearly so marked as among Europeans, to understate their age; and that there is no other tendency observable. Thus we arrive at the following probable or certain errors: (1). The numbers for between one and two years of age are probably too small owing to many children ovt*r one year of age being recorded as two years old, whereas children of under one year of age were not nearly so often recorded as one year old. (2). The numbers for under one year of age are too large by some 6 to 8 per cent, owing to the interval between the preliminary record and the final Census. (3). The numbers for 60 and upwards are a good deal too small owing to the same cause. (4). The numbers for all intermediate periods are slightly too small owing to the same cause. (5). The numbers for such periods as 40 to 45 are much too large, and those for such periods as 45 to 50 mucli too small owing to the preference for round numbers, and this especially in the higher periods of age. The period of 25 to 30 is probably an exception. The error is nearly eliminated by taking ten-yearly periods. (6). In the more advanced ages the age is probably greatly exaggerated; while in the median periods for women the numbers are probably too small, and in the next earlier periods correspondingly too large. An argument of this sort which is perfectly clear to the writer so often appears confused and dubious to the reader, that it is perhaps worth while to put the above reasoning into symbols Let A the number of persons of n years of age at any time; loss A A.-, I a a n the annual death-rate for that period of age net loss TVCA.,-1 (1 a"-i) A (I a") Then, since the persons of any year of age are the survivors from iV (AM-I An) Au an.j An the preceding year Ana0 A n A n -i(l 0V1) 10 or, A41-I A AB-I ttiw or, one-tenth of the mortality of the nth year of age. and An (1 aa) the number of persons who pass from n to n 1 For the first age-period, Ao, there is no loss, and the gain is years of age during any year by progress of age. A (l- *o) A, Now, for the period of n- years of age, the gain owing to the 10 10 absence of adjustment at the final Census of the ages enor, a tenth of the number of children between one and two tered at the preliminary record, or one-tenth of a year earlier, years of age. is equal to the number of people who have passed from n to For the last age-period there is no gain, and the loss is iT T years of age during that period, and who ought to have been out out. The IOBS is equal to the number of people who have passed from n I to n years of age during that -period, and who ought to have been brought in, or, gain ife A (X a
+
+Asa A, 10 10 or, a tenth of the number of people between 60 and 61 years of age.
+
+343
+
+===== page 347 (prose, pdf-layer) =====
+Para. 66y. L Chap. VII.
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part I, The Ages of the People. 668. The figures speak for themselves. The death-rates we know to be inaccurate, especially in the west of the PanjaU But we know that they are never in excess of the truth, and that though a slight annual increase is probably due to improved registration, yet that increase has been for many years very small, and that the relative figures comparing one year with another in the same district are probably very fairly accurate. If we were to take the male death-rates only, the results would be still more striking. The death-rates however are not the only test; distress from want is even more potent in checking births than is actual disease. The trouble began in 1875 with a singularly unhealthy season, and in that year were begotten the children who were returned in February 1881 as between 4 and 5 years of age. The next year Was still more unhealthy, especially in the hills and in the sub-montane, central, and Jamna dist ricts; and in that year the children between 4 and 5 were born and those between 3 and 4 begotten. In 1877 and 1878 there was something like famine in the east of the Panjab, combined with terrible fever and disease; and in 1879 and 1880 the crops in the west were bad, while the health, in 1879 at least, was even worse than in 1878, and the epidemic of fever spread to the Salt-range districts. It was these years of famine, when the children returned at the Cen1870. sus as between 2 and 4 were born and those 1877. 1875. 1878. 1879. between 1 and 3 were begotten, that did the Dmsioir. 4-5 2 3 -'4 1 2 0 1 evil work; and an examination of the figures given above will show how far more they 42 6i told upon the population of the eastern dis46 loo 73 Dehli 82 loo 53 5S 74 tricts, where distress was most severe, than IOO 56 71 4S 83 Ambala upon that of the western portion of the 66 78 loo 52 Jalandhar V IOO 59 69 69 5i Amritsar Province. The figures for Gurg on, Kamal, IOO 61 67 67 57 Lahore. Rohtak, and Ambala are simply terrible. The III IOO 98 82 Rawalpindi 58 iOO 92 95 table in the margin conveniently summarises 59 1 1 9 IOO 114 SS 68 Derajat the results. The figures in the body of 101 122 IOO 69 139 Peshawar this small table show the number of males recorded for each of the first five years of life, 8l IOO British Territory 88 55 taking those under one year as 100 in each IOO 00 8l 91 67 Native States IOO 8l division. But the most significant figures 7 57 88 Province are the years given at the top of the table, above the age periods. Those years are the years in which the children shown below each were begotten. In the Dehli and Hissa divisions the figures for 1877 are smallest, and it was there that the famine was worst and its results would be most immediately felt. In the central divisions the figures below 1878 are smallest,' and there it took two years of distress to produce the greatest effects. In the western divisions the figures below 1875 and 1876 are high, and those of 1877 a s high as they would naturally be after deducting the infant deaths for three full years, while those for 1878 and 1879 are low; and there the distress began in 1878 and was followed by disease in 1879. It must be remembered that when the Dehli figures show that for every 78 male children of between 4 and 5 years of age there are only 42 of between 2 and 3, it does not merely mean tha£ children were born in those proportions in 1876 and 1878 respectively, but that the children born in 1876 were so numerous compared with those born in 1878, that whereas two years "sufficed to reduce the latter to 42, four years of life and death only reduced the former to 78; and so throughout. It will now be understood why I say that, even if we had absolutely accurate age statistics for the population of the Panjib as it stood on the Census night, they would be very far from affording us a fair representation of the normal distribution by age of the people. In fact I do not believe that any single Census can give us such a representation. A Census taken in 1871 would have presented the same features as the.present one. The Census taken in 1868 would, had it given ages in detail, have erred in exactly the opposite direction, and have shown an abnormally large proportion of very young children. In fact it did show so large a proportion of children that the figures were suspected of being wholly incorrect. The mortality in times of distress is so great and the decrease of fecundity so marked, that it is onlv by the most extraordinary fecundity when more favourable conditions recur that the population of the PanjSb can increase at all; and thus the children come in waves, and not in a steady flow. By adding together the figures of successive enumerations made under varying conditions and at different phases of the wave, we may neutralise the inequalities and obtain a standard set of age figures about which the population is ever oscillating. But no one set can be anything but exceptional; and the set we have obtained at the present Census is perhaps unusually so. Thus we must dismiss the figures for the first five years of life as wholly abnormal, and remember that their total is very far smaller than it would be under ordinary circumstances, and especially so in the eastern districts.
+
+669. Panjab ages compared with European standards. Abstract No. 109 on the next page shows the male age figures for France, Italy, Greece, England, and the Panjab side by side: The first group, arranged by five-yearly periods, is as already explained untrustworthy, the figures for England, and probably for the other countries also except perhaps Greece, having been corrected so as to remove errors due to carelessness and ignorance, while we have no trustworthy data of births and deaths by which to correct the Panjib returns in a similar manner. The first thing that strikes us on examining the figures is that the character of the last five years in the Panjab has brought down the proportion of children under five years old far below the English figures, though it is still higher than in any of the other countries, Greece however almost rivalling it. Notwithstanding this, the greater longevity of the English than of the Panjab population, and the larger proportion of children and smaller proportion of elderly people that distinguish the latter, are very strongly marked. Since all the figures are proportional, those for the higher ages are unduly raised in the Panjib by the abnormally small number of births during the last five years, while the corresponding figures for England are much lower than they would be if no emigration took place. Notwithstanding this, and the tendency to exaggerate old age which has been corrected in the English but not in the Panjib figures, England shows one-third as large again a proportion of people over 55 years as does the Panjib, while her numbers between 5 and 15 years of age are more than 12 per cent. smaller than ours. The age of 10 divides the two populations in almost identical proportions, there being as nearly as possible 26 per cent, below and 74 per cent, above that age in each country. The turning point appears t o be about the age of 35, up to which point we have larger, and after it smaller numbers than-England. But the numbers between 15 and 25 are curiously smaller than they should be in the Panjab. This is probably partly owing to the tendency of young men to return 25 as their age which has
+
+345
+
+===== page 350 (prose, pdf-layer) =====
+Far*. 6yi. "1 Chap. VII. J
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part L The Ages of the People. western the smallest numbers, but after 25, and still more markedly after 30, the western divisions come first, notwithstanding the way they have to make up owing to their excessive number of children. The central divisions occupy an intermediate position almost throughout the table 1. 671. Turning to districts and taking the figures for ten-yearly periods, which I do not give in any table, as they can be worked out for the whole Province by one clerk in an hour by adding together pairs of columns from Supplementary Table M, we notice the very large numbers both of children under 10 and of old men over 50 in Hissar, Sirsa, and Ludhiana among the eastern, and in Sialkot and Gujrfmvala among the central districts, and the large number of children in Firozpur; while among the western districts the children and old men are in defect in Montgomery, still more in Muzaffargarh, and most of all in Multcin. The manner in which the number of young children and old men vary together throughout both "districts and divisions is most marked, and seems to show that the two are affected by similar climatic influences. The figures for Peshawar, Rawalpindi, Jahlam, and Derah Ismail are distorted by the large number of immigrants of middle age; while no doubt a similar cause affects the figures for all the districts which contain large cantonments. Turning to the Native States we find the same broad features, though here the populations are often too small for the figures to be worth much. The number of children is greatest in Faridkot and Bahiwalpur, and extraordinarily small in the Hill States excepting the high mountain tracts of Chamba and Bashahr; while the proportion of old people is very high in the central States of the Eastern Plains and extraordinarily high in the Hills. Summing up, we may say that in the great Western Plains the people are both more fecund and longer lived than in the eastern districts, and therefore must increase with far greater rapidity; while the central districts occupy an intermediate position. Of the western districts those which have the most plentiful canal irrigation are most unfavourable both to fecundity and to long life; while in the centre and east of the PanjAb the districts and states which consist of open unirrigated plains are most favourable to longevity, though they share with their neighbours that liability to periodical famine which is such an effective check upon increase of population. In the Hills the birth-rates seem exceedingly low except in the highest parts; but on the other hand the population is exceedingly long lived. These conclusions must be taken for what they are worth. The figures upon which they are based are known to be utterly inaccurate in detail. But the numbers dealt with are large, the results coincide with the known facts regarding increase of population, and above all the figures show a most extraordinary regularity when carefully examined. As they stand in the tables they seem a mass of irregularity. But if ten-yearly periods be taken instead of five-yearly, and the figures examined item by item as I have examined them, not only will it b e found that the apparent discrepancies can almost always be accounted for, but that the figures present the same characteristics in districts in which the conditions of life are similar, and this to a degree which has surprised me. I sat down to the examination of the age statistics feeling that my time would be wasted. I rise from it with the highest respect for them. Of course they are inaccurate. So are the Census figures of all countries. In England they do not even publish in any detail the age figures as recorded, but doctor them, sometimes to the extent of five per cent., before using or printing them 2. And our figures are infinitely more inaccurate than theirs. But, taken in large numbers, I believe that they are a very fair and useful approximation to the actual facts. 672. Agestatistics for different religions. The age statistics for the different religions will be found in Table Vll. The results may be summarised thus:
+
+Abstract No. i n, showing Age Statistics for the Males of each.Religion. RELIGION.
+
+10
+
+30
+
+2.39S 2,267 1,889 2,799
+
+2,157 2,098 2,134.567 2,056
+
+1,819 1,724 1,952 1,515 1.594
+
+1,385 i,3'6 1.331 1,955 1.333
+
+1.025 1,011 1,143 1,165 966
+
+672 772 1 734; 91Q 640
+
+533 661 439 990 612
+
+IO.OOC 10 000 I0.0GO IO.O O IO,OuO
+
+2,262 2.387
+
+2,303 2,35o
+
+1,076 1,867
+
+1.354 1.308
+
+1,003 947
+
+655 662
+
+447 479
+
+10,000 10,00
+
+4 3 59
+
+1 '-.oco IO,ooc
+
+536 744 575
+
+IO (HI 10.000 10,0c It
+
+570 703
+
+10,000
+
+a
+
+HLI SION.
+
+ikh SJain Buddhist.a,
+
+*H it)
+
+m PI
+
+Hindu Musalman
+
+All,
+
+1 Hindu Musalman
+
+2,152 2,099
+
+1,90-5 1,781
+
+1,319 1,244
+
+1,011 916
+
+717! 683;
+
+2,332 2,592
+
+2,200 2,039 2.305
+
+1,672 1.581 1.573
+
+1.401 1-3/3 1.326
+
+1.032 1,106 995
+
+656 S25 634 i
+
+2.735 3,065
+
+1,887 I,S24
+
+1,702 1,443
+
+1,378 1,304
+
+1,046 1,000
+
+676 650 1
+
+2.415 2,687
+
+1 Sikh
+
+is) TAN SION.
+
+i
+
+0
+
+i Hindu
+
+1S(
+
+10.00.
+
+1
+
+1 I am sorry that 1 did not take as my illustrative figures, the proportions that the percentages of the total population of ench a e which are included in any district, bear to the percentage of total population of all ages which is included in that district. Such figure-; would have given a far more useful representation of the age-distribution of the population; for though the proportions between the figures for different districts within the Same age-period would remain the same as they are now, yet the figures for the several a -eperiods would not be, as they now are, additively dependent upon one another. Unfortunately the difficulty of comparison which the disproportion in the numbers of young children creates did not occur to me till 1 carne to examine the figures; and it was then too late to prepare another set. 9 See Census Report of England and Wales, 1871, Vol, IV, p. 46f and xi.
+
+348
+
+===== page 351 (prose, pdf-layer) =====
+Fara. 674. L Chap. VII.
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part I. The Ages of the People. The first group of figures are the figures for the Province as a whole. But they alone can tell us little, for vital statistics are so largely influenced by climatic conditions and the religions of the Province are so locally distributed, that it is impossible from these totals only to say how far the discrepancies observable are due to physical and how far to social causes. Our only hope of thus discriminating between the two classes of agents at work lies in taking parts of the Province where the members of the several religions exist under as diverse conditions as possible, and enquiring how far the discrepancies are persistent. I have chosen Dehli where most of the Musalmins live in towns, Hissar the most Hindu of our divisions but where the Musalmans are largely villagers, Amritsar where the three religions are more evenly balanced than in any other division, and Multan almost exclusively MusalmSn with its Hindu population wholly confined to the towns. The proportion of children is smallest among Buddhists; but this is apparently due to the extraordinary longevity of the hill population which has already been remarked, the proportion of persons of over 50 years of age being more than half as large again among Buddhists as among either Hindus or Musalmans. The Jains have the next smallest proportion of children, and a smaller proportion of old men than any other religion. But this is chiefly due to their being found almost entirely in the east and chiefly in the Dehli division 1 for their numbers do not compare so unfavourably with the Hindus of Dehli and Hissar. The small difference there is, is perhaps due to the unhealthy life led by the mercantile classes to which almost all the Jains belong. They are found only in cities and large villages, and sit in their shops from dawn till sunset. On the other hand they seldom suffer from want. Perhaps the fact that the Jain Bhabras are not allowed by tribal custom to take a second wife, even though the first should prove barren, may have some small effect upon the figures. After the Jains come the Sikhs, with a slightly lower percentage of children than the Hindus and a much lower one than the Musalmans, but with a very much larger proportion of old men than either. But to compare them fairly we must take the figures for the Amritsar division, for climatic conditions will affect the totals for the Sikhs, Hindus, and Musalmans, who are chiefly found in the centre, east, and west of the Province respectively. In Amritsar the difference between Hindus and Sikhs is even still more marked, though that between Sikhs and Musalmans is less than in the totals. But the smaller proportion of children among Sikhs is chiefly due to the larger proportion of aged. Of the population of the Amritsar division under 50 years of age, 2 7 7 is less than 10 years old among Sikhs, 28'6 among Hindus, and 29/5 among Musalmans; and the figures become respectively 3 1 9, 32'3, and 33'3, if only the population below 40 years old be taken. Thus the birth-rate of Sikhs appears to be slightly lower but the longevity markedly greater than among either of the two great religions. This is hardly to be wondered at. The Hindu population includes almost all the mercantile classes whose unhealthy life has just been described, and most of the outcasts, many of whom live a hand-to-mouth existence of the most unhealthy nature; while the Musalmans include a considerable proportion of artisans who lead a purely sedentary life, and in the city of Amritsar itself comprise the Kashmiri shawl-weavers, perhaps the poorest community in the Panjab. The Sikhs on the other hand are the picked peasantry of the Province, almost wholly agriculturists, and as a class exceedingly well-to-do. Their physique is notoriously fine, and their longevity is, 1 think, to be ascribed to these facts rather than to any social or religious differences. 673. There remain to be compared the Hindus and Musalmans. In the figures for the Province the Hindus are far behind their rivals, both in respect of fecundity and also, though not nearly so markedly, of longevity. But this, as already explained, proves nothing. In the Dehli and Hissar divisions the same differences occur, but far less markedly; in the Amritsar division the figures for the two religions correspond almost exactly, though the slight difference is still in favour of the Musalmans; while in the Multan division the figures for Musalmans are very markedly more favourable in regard of both fecundity and longevity than those for Hindus. Now I have already remarked that the Hindu population includes almost all the mercantile classes who, though free from want, lead a wholly sedentary life. There are very few of these classes among the Musalmans. Again the great majority of those vagrant and gipsy tribes who live almost like the jackals they feed on, wandering about from place to place with no shelter against tinsun or rain beyond such rude grass huts as they can make in an hour or two, living almost by chance, and often exposed to dire distress, are classed as Hindus. So too are all the outcast menials, who eat carrion and the flesh of diseased animals, and are generally, excepting perhaps the Chamar, extremely poor. The number of such persons included among. Musalmans is comparatively quite insignificant. In Amritsar, the only division where the two religions meet on an equality, there is practically no difference between the two sets of figures; and on the whole I am inclined to think that the considerations I have just enumerated have far more to do with the differences which the figures disclose, than have any distinctive customs whether social or religious., The Musalmans of the Dehli division consist very largely of the well-todo classes; in Hissar, too, this is very much the case, though perhaps not so markedly as in Dehli. The Multan figures are the most difficult to explain; and I should be inclined to attribute the difference to the fact that Hindus marry on the whole at an earlier age than Musalmans. This is true also of the east and centre of the Province; but there the marriage in both cases takes place so early that cohabitation does not immediately follow upon it, and is probably not deferred to a later age among Musalmdns than among Hindus; while in Multan a Hindu girl will marry at 15 and a Musalm n at 20, and both will go to live with their husbands at once. But this is a mere suggestion. Thus we may conclude from our figures that on the whole there is but little evidence of differences of religion having any great effect upon the vital statistics; that the Sikhs, the picked men of the Province, combine great longevity with normal fecundity; that the Buddhists owe their long lives to the mountain life they lead, and the Jains their short life to their sedentary habits; while the inferiority of the Hindu to the Musalman is largely due to the unfavourable conditions of life in the mercantile and outcast sections and the lower strata of the Hindu population, though perhaps the earlier age at which they marry has some effect upon the figures. 674. Femaleage Statistics. I believe that the age figures for females are far less accurate than those for males; for here deliberate misstatement comes into play, and as its tendency is wholly in one direction no largeness of numbers will neutralise the error. Several officers note the difficulty experienced in inducing the people -to state the exact ages of their females, especially of the younger women; and this difficulty was apparently experienced in all parts of the Province. But it was not confined to the younger women only; there 349
+
+===== page 352 (prose, pdf-layer) =====
+Para. 675. Chap. VII. J
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part I. The Ages of the People. was a strong objection in many places to giving any information at all about any woman whatever. Abstract No. 112 below shows side by side the distribution of males and females of all ages by decades for the whole Province, for each religion, and for the divisions already selected as typical with the addition of Peshawar'.
+
+Abstract No. 112, showing Male and Female Age Figures compared.
+
+*in" lU f)
+
+z)
+
+AGE
+
+I
+
+H
+
+i
+
+AGES 0,0
+
+M
+
+r.
+
+1 02,099 1,907
+
+30jo1.704 1,790
+
+'.354 '.358
+
+995 1,013
+
+662
+
+1,025
+
+672
+
+1 034
+
+1.031
+
+so-
+
+0
+
+All
+
+am-.
+
+2,746
+
+2,409
+
+5S2
+
+10 0 0 0 10 0 0 0
+
+533 3r'3
+
+10 0 0 0
+
+633
+
+772 7 o S
+
+661 626
+
+It, 0 0 0 1 u 000
+
+614
+
+2.S76
+
+2-157 947
+
+1,819 1,868
+
+..1S5 1.379
+
+Males Females
+
+2,398
+
+2.098
+
+1,723
+
+2.490
+
+1.8/4
+
+1.S64
+
+.3 5 ".359
+
+1,079
+
+Males
+
+966 986
+
+I 0 r.rji.
+
+i.SSo
+
+1.333 1.342
+
+612
+
+1.594 1,720
+
+6,0
+
+2,799 2,916
+
+2.056
+
+585
+
+5/1
+
+I (J UU'J
+
+2,304 2,064
+
+.951 1,981
+
+'353 1.373
+
+090 1 054
+
+657 660
+
+J 55 Sio
+
+10 ooo 1 0 000
+
+1,874 1.S7S
+
+1,300
+
+9S7 1.004
+
+708
+
+06
+
+645
+
+559
+
+lO/.Or IO OOu
+
+1,021 1,029
+
+659 610
+
+5S2
+
+1,009 980
+
+5n;
+
+6:8
+
+544
+
+i't: 5
+
+53509
+
+549 5 7
+
+1U 00*
+
+1
+
+Z
+
+i' R
+
+2,604
+
+Females
+
+2
+
+Females
+
+,01
+
+s) 0 I, Males
+
+0
+
+s)
+
+S l) FMeaml ea sl e s
+
+2,200
+
+2.349
+
+Males Females
+
+2485 2,655
+
+2,140
+
+Males Females
+
+2.534 2.623
+
+2.233 2,011
+
+1.613
+
+1,358
+
+1.787
+
+1.374
+
+Females
+
+3.247
+
+1.833 1,676
+
+1505 1,644
+
+1.304
+
+Males Females
+
+2,853 3425
+
+1.956
+
+1.757
+
+1,449
+
+004
+
+75S
+
+789
+
+1.3S7
+
+925
+
+s f
+
+u Sc rs
+
+1.316
+
+I
+
+u
+
+11?
+
+*ii
+
+i
+
+.5'?!
+
+1
+
+1.943
+
+1
+
+H
+
+1,320
+
+5
+
+IO.OOO I 0 i n.,0
+
+IO.OuO 10.. o c
+
+10.000 10 0 0 0
+
+The first point worthy of note is the smaller longevity of women in comparison with m m. Fur the Province the number of women of over 50 years old per 10,000 of all ages is only 1,1S6, while tin corresponding figure for males is 1,244. This disproportion is observable in every religion, ami in all the selected divisions except Dehli; but it is very slight in the Hissar division ami among Hindu;generally. The general rfesult is hardly to be wondered at. Women in this country lead a life either of unceasing toil or of unwholesome seclusion; and added to this, thev marry without exception, and receive no skilled care in the perils of childbirth. On the other hand the men, though they too commonly lead a laborious life, are exposed to none of those special perils which render male so much worse than female life in English statistics. The dangers of mines and machineries, of crowded strei. ts, of ships and railways, and of a thousand other incidents of civilisation which imperil men rather than women in the west, are unknown to the males of the Panjab, and in almost all points of different 1 between the sexes in this country the woman has the worst of it. Why the diiference should W n much smaller among Hindus than among the other religions, and in the east than in the ueM, ii is v m difficult to say. If it were due to any social custom such as that of early marriage, which indeed one would expect to produce precisely the opposite result, the Sikh figures would probably show the same features. I can only suggest that the difference may be due to the effects of the late distress, which was really severe only in the eastern or Hindu portions of the Province, and most severe in the Dehli division. We should expect the aged to die first in seasons of scarcity; and we know that the effect of privation is far more fatal with males than with females. In the distress of 1 77-78 the number of deaths per mille among adults admitted to the poor-houses of the North-West Provinces was. Sjo among males and only 43'i among females; and Surgeon-General Townsend tells me that the disproportion was even far more marked in those months during which distress was most severe. 675- Turning to the other end of the scale, we find that the proportion 1
+
+of females under 10
+
+It is perhaps worth while saying that wherever districts and divisions have been selected as typicr. the selection has been triads before the figures had been examined, so that it has been influenced by no bias, either conscious or uncousi
+
+35
+
+===== page 353 (prose, pdf-layer) =====
+Para. 67S. I Chap. VII.
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part I. The Ages of the People. "years of age is always larger, the proportion between 10 and 20 years old always smaller, and that between 20 and 30 always larger than that of males. Taking longer periods, we find that the proportion of women under 20 years old is always smaller than that of men, except in the Mult n and Peshawar divisions where it is larger; and that under 30 years old the figures for females are almost identical with those for males, being very slightly in excess of those for males in all cases except in the Dehli and Hissiir divisions, where they are smaller. This last difference is not larger than would be due to the greater longevity of females in Dehli and Hissar and their smaller longevity in the other divisions; and We may take it that the proportion of females and males under 30 is practically identical. But within that period their distribution varies immensely. The figures of Abstract No. 113 below show this distribution more clearly. Here the total number under 30 years of age is taken as 1,000 in each case.
+
+Abstract No. 113, showing Distribution by Age of Males and Females under 30 years old. PEO
+
+HlN n u.
+
+INGE.
+
+MUSA LMAN.
+
+SlKH.
+
+MULTA --A1U---ALMAN9.
+
+A c H PERIOD, Male.
+
+Female.
+
+Male.
+
+Female.
+
+Male.
+
+Female.
+
+Male.
+
+Male.
+
+Female.
+
+192
+
+213
+
+176
+
+ig3
+
+180
+
+208
+
+206
+
+227
+
+237
+
+261
+
+0
+
+2'5
+
+213
+
+201
+
+205
+
+J 90
+
+192
+
+228
+
+221
+
+247
+
+lo 15
+
+189
+
+164
+
+I go
+
+166
+
+186
+
+165
+
+88
+
+161
+
+73
+
+15 20
+
+139
+
+132
+
+148
+
+138
+
+'5"
+
+136
+
+31
+
+7
+
+14
+
+239 147 107
+
+0 15 15 20
+
+20 25
+
+133 132
+
+142I44
+
+So
+
+42
+
+21
+
+20 25
+
+1,000
+
+1,000
+
+?5 I,O0O
+
+1,000
+
+25 1,000
+
+25 30
+
+1,000
+
+136 1,000
+
+11S
+
+Z,000
+
+143 1,000
+
+135 129 1,000
+
+III
+
+I41
+
+5' 48
+
+23
+
+136
+
+192
+
+213
+
+176
+
+198
+
+208
+
+205
+
+227
+
+237
+
+261
+
+407
+
+426
+
+403
+
+400
+
+433
+
+448
+
+484
+
+5"o
+
+0 5 0 10
+
+590
+
+569
+
+571
+
+565
+
+621
+
+609
+
+657
+
+707
+
+722
+
+701
+
+752
+
+0 25
+
+596 735 868
+
+864
+
+377 567 7'5 859
+
+89.185
+
+864
+
+S52
+
+77' 882
+
+0 25
+
+1.000
+
+1,000
+
+1,000
+
+1,000
+
+1,000
+
+875 1,000
+
+736 871
+
+0 30
+
+857 1,000
+
+647 754 875
+
+1.000
+
+1,000
+
+1,000
+
+0 30
+
+0
+
+5
+
+25 30
+
+Total 0 5 0 10 0 15 0 20
+
+722
+
+5
+
+5 10
+
+Total
+
+0 15 0 20
+
+The thick lines show the points at which the figures for males begin and cease to exceed those for females. It will b e observed that in the groups from 10 to 15 and from 15 to 20 years of age the females are everywhere fewer than the males, while in all religions except the Hindu they are also fewer in the group between 5 and 10 years old. Now this is the nubile age for women in the Panjab, that is to say, the age at which parents and husbands object most strongly to give the age of their girl?; and there can be no doubt whatever that the female figures for these ages are under the truth. The important question is, have the women been omitted altogether from enumeration, or have their ages merely been wrongly returned? Now the fact that the proportion of females under 30 years of age is slightly in excess of that of males is in itself a strong argument that they have not been omitted. In the Province as a whole the proportion per 10,000 of all ages is 6,443 f r females and 6,401 for males. And when in addition to this we find that the proportions in-the earlier ages are far larger for females than for males. although we know that male births exceed female, it seems to me almost proved that the girls have been enumerated, and that the only error is in the return of their age. Why the Hindus alone should show more girls than boys proportionally between 5 and 10 years of age, I do not know; but the difference in all cases is exceedingly slight, the prejudice under discussion only beginning to operate at about 8 or 9 years of age. It is noticeable that the age must have been overstated in some cases; but this again is natural, as it is chiefly during the* earlier years of womanhood that there is an objection to discuss the age of females. Thus we may draw the following conclusions from our female age statistics; that women are distinctly shorter lived than men; and that the age of females between 10 and 20 years of age is understated in very many, and overstated in some few instances. These points are brought out still more strongly by the figures of Abstract No. 119 given at page 367. 676. The effects Of earlymarriage. I t has been suggested that the custom of early marriage so prevalent in India accounts for the large proportion of children; and at the Census of 1868 Mr. Elsmie brought forward arguments and figured illustrations to show that the earlier the customary period of marriage, the larger must b e the proportion of children, other things being equal. These arguments, together with a remark of a similar tendency by Mr. J. W. Smyth, were endorsed and published in the Report. Now if the conclusion thus arrived at were true, we should expect to find a much larger proportion of children among Hindus than among Musalmdns and in the eastern than in the western districts, marriages being notoriously earlier in the former than in the latter cases. But it has already been shown that the actual facts are precisely the reverse, children being most numerous among Musalmans and in the western districts; and though I have given my reasons for thinking that no difference in social customs has very much to do with the disproportion, yet I have also been driven to suggest that the earlv marriages among Hindus decrease rather than increase the proportion of children. This suggestion however is based upon-injury to the mother and consequent increase of female mortality, and is apart from Mr. Elmslie's argument, which I now proceed to discuss. The custom of early marriage can only affect the infant population in two ways. It may increase the number of children born to each married woman; and this point will be discussed presently in section 678. Again, supposing the number of children to be unaffected, it almost certainly results in those children being born earlier than they would be where mothers marry later in life. That is to say, of two women born on the same day who marry, one at 20 and the other at 30 years of age, the children of the former will on the average be born before those of the latter. It is to this fact, and not to any difference
+
+35'
+
+===== page 354 (prose, pdf-layer) =====
+Ctap.VH.J
+
+AGE, SfiX AND CIVIL CONDITION.
+
+Part I. The Ages of the People. in the number of children produced by each mother, that Mr. Elsmie attributed the effect of early marriage upon the proportion of children to total proportion. Now it seems to me that, given that the average number of children borne by each woman and the rates of mortality are identical, the stage in the life of the mother at which those children are born, whether early or late, will not affect the proportion of children to adults. I speak with great diffidence. These actuarial matters cannot be discussed with any certainty without training of a very special nature; for in no other class of questions unless it be perhaps in questions of political economy is the path of error so broad and easy, or what seems obviously true so certain tobe false. It appears to me, however, that Mr Elsmie's illustration was incomplete. What he did was to put two sets of women, with the necessary complement of husbands, on two desert islands, and then take their Census before even the first generation had had time t o die, and compare the results. If he had waited till his populations had, as an engineer would say, got into train," his conclusions would I think have been different. 677- A stream of population in train may b e considered as composed of a series of successive generations, each enjoying the same average length of life supposing mortality to be constant, and the number of people in each bearing a constant ratio to the number in that which immediately preceded it supposing fecundity to b e constant. If the children are born at an early stage in the life of the parental generation, the generations will succeed each other at shorter intervals, and the number of generations alive at the same moment will be greater; if at a later stage, the interval between two successive generations will be greater, and the number of contemporary generations smaller. But supposing birth and death rates to be constant, the proportion of children to adults will not vary. I will illustrate the argument by the following diagram:
+
+Here AMNB, A MNB are two streams of population in full train. All horizontal lines represent generations and all vertical lines represent moments of time, so that a vertical line cuts all the generations alive on any given day at the respective stages of their lives at which they have arrived on that day. In AMNB the children are born late in the lives of their mothers, and the generations succeed each other less quickly than in A MNB where the children are born early; consequently the former stream of population is inclined at a greater angle to the vertical than the latter. Now let M N, the life of a generation, b e divided in d, so that Md is the life of a child and d N the adult life of those who survive childhood; and take the Census of each of the populations at any times represented by the vertical lines O Y and O Y'. Then ab, be will represent the number of generations of children and adults respectively which are enumerated in the one population, and a'b b'c will do so in the other. But the proportion between these two lines in each case is the same as that of M d to d N, and is quite independent of the inclination of the stream of population to the vertical. Now if both the populations arc
+
+352
+
+===== page 355 (prose, pdf-layer) =====
+AGE, SEX, AND CIVIL CONDITION.
+
+Para. 678. VII. E Chap.
+
+Part I. The Ages of the People. increasing or decreasing at the same rate, or are stationary, the numbers in each generation will bear a constant ratio to those in the one preceding; that is to say, the numbers at successive points on a c and Y respectively will increase or decrease in the same ratio. Thus the number of children enumerated, represented by a b and ctb will bear the same proportion in both cases to the total number enumerated, represented by a c and a' c'. If indeed the one population is increasing faster than the other, the proportion of children to adults will be larger in the former than in the latter, because the numbers in each of the generations included in a b will be more in excess of the numbers of each of the generations included in b c. So if the average life of the adult be shortened in the one case, while that of the child remains the same, the proportion of children will be increased, for the ratio of a b to 6 c will become larger; while if the average life of the child be reduced, the opposite result will follow. But the former of these last two relations depends upon the density of the horizontal lines, that is of the generations, at different points along any vertical line, that is at any moment of time; the latter, upon the ratio of M d to d N, that is of the life of the child to the life ef the generation. Both therefore are governed wholly by the relation between the total population, the birth-rates, and the death-rates; and are entirely independent of the inclination of the stream of population to the vertical, that is to say, of the stage in the life of the mother, whether late or early, at which the children are born
+
+678. Causes of the high proportion of children to adults. Thus the ratio of children to adults depends upon the rate of increase of population and upon the average life of the generation, infant mortality being constant. And the rate of increase depends upon the proportion of annual births to total population, infant death-rates being constant. Thus the ratio of children to adults depends upon (1) the number of children annually born in a given population; (2) the rate of infant mortality; (3) the average life of the generation. In other words you can increase the proportion of children to total population in three ways, by producing children in greater numbers, by reducing infant mortality, or by killing off your adults at an earlier age. Now to which of these three conditions is the high proportion of children in the Panjab due? There can be little doubt that the Panjib population is less long lived than that of England 2. It would indeed be strange if it were not so. The peasant of our villages leads a life of unceasing labour, even if that labour be not so severe as that of the English workman. He inhabits a mud hovel in the middle of a crowded village surrounded by festering dunghills and stagnant pools, the water of which latter is not seldom his only drink. His food is poor, and he has to make up by quantity what it lacks in quality. His life is monotonous almost beyond conception. He is born, sickens, and dies almost like a beast of the field, with only such rude care as his neighbour's ignorance can afford. Below him is the outcast, the conditions of whose existence have already been described. Above him is the sedentary merchant or the too often profligate gentleman. The healthy life of the English middle classes is almost unrepresented in the PanjSb. Whether mortality among children bears a higher or a lower proportion to that amon adults in the Panjab than in England I cannot say; nor are there any statistics on the subject which can be accepted as trustworthy. The climate appears more favourable to infant life if proper cared for than that of England; but native children grow up in the kennel, and take their chance of life and death. I doubt whether the rates of infant mortality are not even higher in proportion to those of adult mortality in the Panjib than in England. But as to one cause of the excessive proportion of children there can be no doubt whatever; and that is the large number of births. That this is not due to marriage taking place at an early period of life, supposing the number of children borne by each mother to be constant,! think I have already shown. Thus the only causes to which the excess of births can be due are, either greater average fecundity on the part of the individual wife, or a larger proportion of married women. Prima facie it would appear that the custom of early marriage must increase the number of children borne by each wife. I am informed on the best authority that the child-bearing period of female life is much the same in the Panjdb as in England, the difference in climate having far less effect than is commonly supposed. But of this potential period of child-bearing, only that portion is effective for the production of children which is passed in the married state. Thus of two women, one of whom marries at 20 and the other at 30 years of age, the former has ten years longer than the latter in which to produce offspring, and, other things being equal, should apparently give birth to a larger number of children. Let us now examine the facts. The children shown as under one year of age in our returns are 750,457: and though the birth-rate of 1880 was probably below the average, yet the numbers returned are in excess of the births by some 6 to 8 per cent, because of the interval between the preliminary record and the final Census, so that the numbers may be taken as a fair average. Now there are 2,903,003 married women between the ages of 20 and 40; so that we have 25-8 children born for every 100 married women between these two ages, while the corresponding figure for England is 35-87; and if we take lower ages the comparison will be still more unfavourable for the Panjib. There can be little doubt that early marriage, bv forcing the girl into premature puberty, or at least into child-bearing before she is fully developed, not onlv reduces the number of wives who survive to become mothers, but lessens their reproductive powers. For the Multin division, where early marriage is unknown, the number of children per 100 wives between 20 and 40 years old is 31-5; and though the difference is perhaps partly due to a more healthy climate, yet it
+
+1 The above argument is based upon the assumption that the date of marriage is constant in each of the two populations. It is evident from the figure that if, at the moment of time M, the custom changes from late to early marriage, the proportion of children to total population will continually increase during the interval of time M d, will reach its maximum at the moment of time d, and will then continually decrease again, till at the moment of time N, when the last of the late-marrying generations has entirely died out, it becomes the same as it was before the change. 'Colonel Minchin, as Commissioner of Hissar, quotes an instance of "an old man in Sirsa who died in 18S1, and who had been kept prisoner for two years by George Thomas as a hostage in 1801. He was said to be n o years old, and declared he was of mature age in the terrible famine of 1783. He showed me with great pride his third set of natural teeth, which were like those of a full-grown man of twenty-five."
+
+353
+
+===== page 356 (prose, pdf-layer) =====
+TB
+
+A&S, SIX, Atffl CIVIL CONDITIOS.
+
+Part I. the Ages of the People. is eSfo I belieVe* tamely a result of marriage at a mote reasonable age. We must look then to the proportion" of mirrkitl Women to explain the large excess of children; and here we arrive at what is, to my mind, the' great cause of the peculiarity tinder discussion, and that is the custom, not of early but of universal marriage. In England in 187J there were 3,504,35* women between the ages of 20 and 40, of whom 1,423,360 or 41 per cent, were unmarried; while 48 per cent., of the women over 15 years old were unmarried. In the Panjab the corresponding proportions are 11 and 26 per cent., widows being of course reckoned as unmarried in all cases. As it is, even with this universal marriage, the fecundity of each married woman is so small and the mortality so high that the population of the Panjib scarcely increases faster than that of England; and were the same proportion of the women to remain unmarried here as there, it is probable that population would actually decrease. 67a. Average life, rates of mortality, expectation, and probable age. The average length of life, the rateS of mortality at different periods of life, and the expectation of life at each age are all capable of being deduced from the figures of Table VII. But they are merely the arithmetical results of those figures, and put the facts which I have discussed in a new shape only, without adding aught to them. I have examined the rates of mortality and find that they suggest nothing new, merely confirming the remarks made in the preceding paragraphs. The average length and expectation of life I have not had calculated, as the process is laborious. The fact is that these statistics, though exceedingly valuable for actuarial purposes, are of little Other use; and it would be absurd to attempt to base upon figures so irregular and abnormal as I have shown our age figures to be, any sort of actuarial calculations. Even in England these statistics are based upon the registration of births and deaths and not upon the Census statistics; indeed the Census figures for age as recorded are torrected by those statistics before they are published. The probable distribution of the population by age, however, would certainly have been useful, and would not have been difficult to arrive at; and if I could have met with a man able to plot curves accurately and neatly I should have undertaken the examination of the figures. But the time allowed is too short for me either to teach a man or to make the plots myself, and I leave the subject untouched. A set of the most probable age curves can easily be worked out in the Sanitary Commissioner's Office from the figures of Table VII; and I think that the examination of those figures which has been made in the present chapter may afford useful hints for their treatment.
+
+3S4
+
+===== page 357 (prose, pdf-layer) =====
+ACE. SEX, AND CIVIL CONDITION.
+
+("Para. 682. L Chap. VII.
+
+Part II. The Civil Condition of the People.
+
+PART II.-THE CIVIL CONDITION OF THE PEOPLE. 680 Introductory. The statistics regarding civil condition will be found in Tables V and VI of Appendices A and B, the former giving total figures for town and village populations separately, while the latter shows the civil condition of the followers of each religion classed according to age. The statistics for civil condition are, I suspect, fairly accurate. So far as they depend upon age the actual figures necessarily share the inaccuracies and variations of the record of age which have already been discussed; but these can be to a great extent eliminated by considering the proportions of single, married, and widowed within each age period, and it is fn this form only.that I shall examine the figures. It is true that it is in many parts of the Province and among many sections of the community considered shameful to have a nubile daughter unmarried; but I suspect that this difficulty has been overcome by understating the age of girls in this position, a practice which we have already seen reason to believe is not uncommon, rather than by returning them falsely as married. I doubt much whether a native would consider it right to do this, though he would have no hesitation whatever in understating his daughter's age. But this is one of those questions of native feeling upon which the opinion of most Englishmen is worth so little. Before proceeding to the discussion of the actual figures I shall briefly sketch some of the principal conditions and customs which rule marriage relations in the Panjab. 68l. Marriage distinct from cohabitation. The primary and most essential difference between marriage in the Panjab and in England is, that in the latter the ceremony is always immediately followed by cohabitation, while throughout a large portion of the former consummation does not take place till some years after marriage. When the parties have arrived at puberty before the ceremony they usually proceed at once to consummation; But wherever infant marriage is the custom, the bride and bridegroom do not come
+
+marriage takes place, the later cohabitation begins. For instance, in the eastern districts Jats generally marry at from 5 to 7 years of age, and Rajputs at 15 or 16, or even older; but the Rajput couple begins at once to cohabit, whereas the parents of the Jat girl often find her so useful at home as she grows up that some pressure has to be put upon them to induce them to give her up to her husband, and the result is that for practical purposes she really begins married life later than the Rajput bride. Even after the consummation or mukld-wa the bride stays only a few weeks with her husband, after which she returns to her parents for six months or ayear; and it is not till after that time that she goes to live permanently in her new home". Thus the marriage ceremony, so far as regards its immediate effect upon the manner of life of the couple, is a very different thing in many parts of the Panjab from what it is in Europe". Indeed it is in those parts, as Mr. Wilson points out, rather a ceremony of inviolable betrothal than an actual marriage in the sense in which we understand the term; and for all purposes of vital and most purposes of social statistics, the muklawa and not the wedding is the really important point. Mr. Wilson suggests that girls might, at a future Census, be returned as married only if they have actually gone to live with their husbands; and if trustworthy statistics could be obtained I believe that the results would be more valuable than those for the actual ceremony of marriage. But I doubt whether an attempt to distinguish would not result in confusion, whereas it is easy to get accurate figures for married and unmarried. At the present Census the enumerators were specially warned to enter as married those whose wedding had taken place, whether or no they had gone to live with their husbands. 682. Restrictions upon intermarriage. The restrictions upon intermarriage in the Panjab are of three kinds, according as they are based upon a religious, a tribal, or a social sanction. The religious restrictions are comparatively lax. Among Hindus a man may not marry a woman of the same patronymic (gotra) as his father or mother, or who is descended from paternal ancestors within six degrees; while among Musalmcins only the sister, niece, and aunt are excluded in addition to those in the direct line of descent. In both cases foster-kinship is as great a bar as blood relationship. But throughout the whole of the eastern Panjab, excepting perhaps the colonies of foreign Musalmans such as Saiyads Mughals, and the like who may have settled there, and the educated class of Mahomedan converts who are almost wholly confined to the towns, tribal restrictions of a far more rigorous nature have taken the place of these religious rules; and the great mass of Mahomedan converts, Gujars, Rajputs, and the like, are as much bound by them as are their Hindu brethren. These tribal restrictions are based upon the two laws of exogamy and endogamy. The caste, or sometimes the section of the caste, is endogamous; that is to say a Jat must marry a Jat and a Giijar a Gujar, or a Sarsut Brahman must marry a Sarsut and a Gaur Brahman a Gaur. Secondly the tribe is exogamous; that is to say a Man Jat must not marry a Mdn Jat, but a Jat of some other tribe. But the restrictions go further than this. A man must not only not marry into his father's, that is to say his own tribe; but his mother's and his father's mother's tribe among most, and his mother's mother's also among some castes, are likewise forbidden to him. Moreover, as I have already stated in discussing migration (section 136), a man may not marry a woman of his own yillage or of any village which marches with it, and should as a rule take a wife from some little distance from his home. Moreover in the east of the Panjab exchange of betrothal is thought disgraceful, and if desired is effected by a triangular exchange, A betrothing with B, B with C, and C with A. In 1 Mr. Douie tells me that 11 months is also a permissible interval. 3 I here describe the custom of the eastern districts, the only part of the Province of which I have an)' personal experience. But tile custom is probably much the same throughout those parts of the Panjab in which early marriage is the rule. Of course in the southwestern districts, where both sexes marry as adults or almost so, cohabitation begins at once.
+
+355
+
+===== page 358 (prose, pdf-layer) =====
+AGE, SEX, AND CIVIL CONDITION.
+
+ca p.vir. J
+
+Part II. The Civil Condition of the People. the west on the contrary among all classes, in the bills and sub-montane districts apparently among all but the highest classes, and among the Jats almost everywhere except in the Jamna districts, the betrothal t y exchange is the commonest, form. 683. The third class of restrictions are based upon social position and pride of rank; and beyond the nominal limitations imposed bythe law of Islam, they may be said to be the only restrictions observed by the Musalmins of the Western Panjib. But unfortunately many of the Hindus of the central and sub-montane districts, and especially the higher classes of Khatris and of Hill Rajputs and Brahmans, have superimposed these social restrictions upon the tribal restrictions just described. The social rules which govern intermarriage are not binding so far as to make a marriage void and its offspring illegitimate, as would be the cause if it were contracted in opposition to the tribal rules; but they have at their back the whole weight of public opinion and of that hereditary pride of descent which is so strong among the higher classes in India, and an infringement of them would reduce the family who had committed it to a lower level in the social scale. They also may be referred to two laws, which I shall call the laws of isogamy and of hypergamy By isogamy or the law of equal marriage, I mean the rule which arranges the local tribes in a scale of social standing, and forbids the parent to give his daughter to a man of any tribe which stands lower than his own. By hypergamy or the law of superior marriage, I mean the rule which compels him to wed his daughter with a member of a tribe which shall be actually superior in rank to his own. In both cases a man usually does not scruple to take his wife or at any rate his second wife from a tribe of inferior' standing. The law of hypergamy is, I believe, almost confined to the Khatris and Hill Rajputs and Brahmans, all of whom are also endogamous as regards the caste. The law. of isogamy, while it necessarily governs the marriages of the very highest classes of these three castes, since there is none higher into which to wed, is professed at least by all the dominant Musalman tribes or races of the western Panjab. A Saiyad always says that he marries his daughters to none but Saiyads or perhaps Qureshi Arabs; a Biloch or Pathan, that he will give his girls to none but his equals in social rank. There is no doubt whatever that, especially among the poorer classes, this rule is by no means always observed. Mr. O'Brien found that the papers of the present Census in Muzaffargarh conclusively proved that Jats not unfrequently had Biloch or even Saiyad women to wife. But there is equally no doubt that the feeling is a very strong one, among the better families so strong as seldom if ever to be violated; and that it is present to all as a standard of which only necessity compels them to fall short. The tribal customs of exogamy and endogamy seldom lead to any serious difficulty in procuring a wife. Occasionally a small colony of emigrants far removed from members of their own caste may experience some trouble in finding suitable matches for their sons or daughters, but such occasions are rare. The social customs of isogamy and hypergamy on the other hand are among the most fertile causes of distress or even ruin; and in old days, if not now, led to female infanticide on a large scale. The poorer classes of those castes who are bound by the rule of isogamy overstrain their resources in the effort to purchase a suitable alliance for their daughters; while this is still more the case with the hypergamous castes. But the custom seems to a certain extent breaking down; and there have been in several districts organised movements with a view to alter the rule, and to generally reduce the expense of female marriage. Mr. Coldstream writes from Hushyarpur: Among all classes of natives the expense of marrying a daughter is as a general rule excessive, with regard to the means of the father. The expensiveness of marriages is one of the commonest causes of the ruin of families in the district. It seriously affects all classes, and often leads to the loss of landed property: for the paternal acres are sold or heavily mortgaged to pay the debt incurred to defray the expenses of a daughter's marriage, The tribes do not always lie still under these social fetters. With increasing intelligence, a more equal distribution of wealth, and the growth of free institutions,social revolutions in respect of these old rules, and agitations for the purpose of chanirinir and "modifying them are not unknown. For 12 years past certain classes of Khatris of the Bari and Rechna Doabs have been agitating to "extend the principle of isogamy, and to free themselves from the rule of contracting hypergamous alliances for their daughters."
+
+684. Inducements to and restrictions upon marriage. The pious Hindu believes that if his daughter grow up to puberty in his house unmarried, several generations of his descendants will most certainly be damned. Perhaps but a small portion of the Hindus of the Panjab are pious; but the feeling that it is a shameful thing for a daughter not to be married at the customary ao-e prevails no less strongly among them, and this is the case in all religions and among all classes, though perhaps more strongly among Hindus and in the east than among Musahnans and in the west. The case of a son is different, as whether he shall marry or not is simply a question of personal preference or of ability to procure a.wife. If he remains single no social stigma attache* to the parents, though where early marriage prevails they would probably feel that they had not fully done their duty by a son whom they allowed to grow up without a wife. As a rule however a wife is a costlv luxury. She has to be bought, and paid highly for; and thus it is to their daughters that poor parents look to enable them to marry their sons by an exchange of betrothals. Among the highest classes, indeed, and in the Jamna districts the reverse is the case, not only where a husband of a higher grade has to be bought, but also generally, because it is not customary to take money for a daughter, and the expense of a daughter's marriage is fixed by custom at something a good deal larger than the parents can afford. I shall return to this subject in discussing the question of infanticide. Again, the practice of polygamy renders marriage of girls possible under circumstances where it would be impossible to marry boys. Though a girl be blind or deformed, money will procure her a husband, for he will marry another wife also. But a boy similarly unfortunate would probably be unable to procure a wife at all, or at any rate would find the greatest difficulty in doing so. There can be no doubt whatever that the question, not only whether a wife can be supported, but whether the expense of the children that will probably follow would endanger the ancestral acres, is often present to the mind of a father when he is debating whether he shall marry his son, and that it often decides him not 1 I am indebted to Mr. Coldstream for these two words. Hypergamy indeed would appear rather to mean too much marriage than marriage in a higher rank; but the highest classical authority in India prefers it to anoterogamy, the only alternative which suggests itself.
+
+356
+
+===== page 359 (prose, pdf-layer) =====
+Para. 687. Chap. VII.
+
+C
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part II. The CM Condition of the People. t o do so. disgrace.
+
+In the case of a daughter however, prudential reasons cannot stand against the dread of social If she can b e married without ruin well and good; if not she must still be married.
+
+685. Widow marriage. It is well known that the modern Hindu law forbids the remarriage of widows. But this law is observed only among certain castes or tribes who pride themselves upon their social standing; and one of the commonest distinctions between two tribes, both of undoubted Rijput origin, but one of whom has lostcaste and sunk in the social scale, is that the one does and the other does not practise widow-marriage. Nor do the Musalmans of the western Panjib, who although of Hindu origin do not marry by the phera or circumambulation of the sacred fire, forbid as a rule the remarriage of widows; while the foreign Musalmins such as Saiyads and Pathans have no prohibition against it. At the same time it i s remarked by district officers from several distant parts of the Province, that a prejudice is gaining ground among the higher classes of Mahomedans akin to that which exists among the higher castes of Hindus, and that among them also the remarriage of a widow is becoming less and less common; and Mr. Frizelle writes of Shihpurthat the remarrige of widows is almost unknown in the district, even among the commonest classes', and that the custom simply does not exist as a custom, at any rate among the Musalmans. In the east and centre of the Panjlb however, or east of the Chanab, the custom is universal among all but the highest castes, that is to say among the Jats and all on the same or a lower level; though as a woman can under -no circumstances perform phera twice over; the ceremony employed is a less formal one known jinder the name of karewa. And it assumes among them two very distinct forms. The first, and probably the original form is nothing more or less than the Jewish Levirate, by which the younger brother takes the widow of the elder and raises up seed to his brother. In some cases the child so begotten actually succeeds to the property of the deceased brother as his son. But the custom has been extended so as to permit of a man marrying by knrewa a widow of another caste whom he could not have married as a virgin by phera. This practice, however, is generally reprobated, even though the widow should b e of a higher caste than the man. 686. Civil condition in Europe and the Panjab. The proportions of total population of all ages who are respectively single, married, and widowed in the PanjAb are exceedingly misleading, as the figures are affected far more by fluctuations in. the proportion of children than by any diversity in marriage customs. It will be sufficient therefore so far as the general question is concerned to give the following figures, which are interesting as bringing out very forcibly the contrast between marriage customs in Europe and in the Panjab:
+
+PROPORTIONS PER 10,000 OF ALL CONDITIONS. MALES.
+
+Panjab Dehli Division Multan Divisiun Hindus Musalmans.
+
+Married. widowed.
+
+S.333 6,061 6.455 6,129
+
+til If! 5!
+
+France Italy Greece England
+
+FBHALBS.
+
+Single.
+
+5.217 4.477 5.900 4-993 5.407
+
+PBKSONS.
+
+Single.
+
+Married.
+
+Widowed
+
+537 409 288 360
+
+4,826 5496 5.43' 5,859
+
+4.083 3.588 3.470 3.387
+
+1,091 gv6 1,099 754
+
+617 831 522
+
+3.565 2,951 4,33"
+
+4,089 5.365 4.359
+
+1,446 1,684 1,310
+
+701 541
+
+3.153 3.928
+
+5.193 4.779
+
+1.654 1,292
+
+Single.
+
+14 II! till
+
+TSSBITQKT.
+
+TEBBITOBY.
+
+Married.
+
+Widowed,
+
+4,io7 3 559 3.359 3.452
+
+815 661 680 562
+
+4-544 5,006 3.934
+
+056 1,228 880
+
+Panjab Delili Division Multan Division
+
+4.706 4.387
+
+i.i34 889
+
+Hindus Musalmans
+
+France Italy Greece England
+
+I select the Dehli and Multan divisions, because in them the married bear the largest and smallest proportions respectively to the total population. It will be observed that although the proportion of young infants is greater in the Panjab than in the countries of Europe, a far smaller proportion of the male population is single in the former than in the latter; although in Multin, where the proportion of infants is largest, the figures approach more nearly the European standard, and actually exceed those of France where the proportion of infants is abnormally low. The proportion of widowers on the contrary is higher in the Panjab than in Europe; as is also the proportion of husbands, though the difference is not strikingly great. Among females, however, the disproportion is far more strongly marked. Even in France only 41 per cent, of the female population are wives, and in England only 34 per cent.; while the corresponding figures for the Multin and Dehli divisions are 44 and 54, the average for the Province being 50 per cent. Nor are the figures for widows less remarkable, the proportion of widows being nearly double that which obtains in England. The custom of universal marriage among females decreases the proportion of single throughout, while that custom combined with the custom of early marriage increases the proportion of widows and widowers. 687. Civil condition in various parts of the Province. I now turn to a comparison by separate ageperiods; the only comparison Which is not affected by fluctuations in age statistics due to diversity of phvsical conditions. Abstract No. 114 on the next page gives the proportions of single, married, and widowed in each age-period for each division, for males and females separately. It may fairly be assumed that all general causes, such as tendency to state age in round numbers, error due to the interval between preliminary and final enumeration, and the like, Jiave affected the sexes equally in each age-period, and they may therefore be neglected. But the understatement of women's ages already discussed affects bur figures largely; and it is much to be regretted that our tables give us no details of civil condition within the first 10 years of life. Within that period however the effect of the misstatement of women's ages will probably not be very large.
+
+357
+
+===== page 361 (prose, pdf-layer) =====
+("Para. 80. L Chap. VII.
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part II. The Civil Condition of the People. 688. I will examine the male figures first. Perhaps the most striking point about them is the considerable proportion of men who never marry at all. Of the whole male population between 30 and 40 years of age no less than I4 5 per cent, are single, and in the Derajat the proportion rises to 20 per cent. After that age the proportion of single men steadily declines in every division, period by period, up to the end of life; and unless it be assumed that some men marry for the first time after 40, 50, and even 60 years old, this shows either that among males, a married life is better than a single after the age of 40 (I use the word better in its actuarial sense), or that old men are ashamed of their bachelorhood and have returned themselves as husbands or as widowers. It is almost certain that the fact that so considerable a proportion of the male population abstains altogether from marriage is due to prudential considerations. I shall presently show that the proportion is smaller in the towns, where people are generally speaking better off than in the villages. Many of the district officers speak of the effect of considerations of economy in determining whether a man shall remain single or not; and in the west of the Province, and apparently in the hills and sub-montane tracts, and among many classes in all but the Jamna districts, where a wife can be obtained only either by an exchange betrothal or on payment of a considerable sum of money, it is often no easy matter for a poor man to procure one, especially as all the women are married young and the parents are unwilling to give a young girl to wife to an old man. The next point is the steady advance in the average age of male marriage as we pass from the eastern to the western portions of the Province. In the eastern half, marriage within the first ten years of life seems to be commonest in the J landhar and Dehli divisions. In any case the proportion of husbands at this period of life is merely nominal. In the west of the Province it may almost be said to be nil. The next five years of life sees some 15 to 20 per cent, of the males of the eastern Panjab married, while in the centre only 7 to 9 and in the west only 3 to 5 marry before the age of fifteen. In the next period, from 15 to 20, nearly half the males are married in the east, not one-third in the centre, and not one-fifth in the west. Between the ages of 20 and 25 the proportion of married males rises rapidly throughout the Province, and even in the west some 40 to 47 per cent, of the whole are married; while within the next five years of life two-thirds of the western and three-quarters of the eastern males are either married or widowed. After that age the figures for single men become more irregular, though the same differences between east and west may still be observed. The figures for widowers naturally follow those for single men in reverse order, since the earlier a man marries and the more of them marry, the more numerous must be the widowers. 689. I now turn to the figures for females. The same general features, the same advance from east to west in the usual age of marriage is to be noticed in them, but in a far more marked degree. The marriages among females of under 10 years of age are considerable in number in the eastern divisions. Between 10 and 15 years of age nearly half the women are married in the east, whereas four-filths of the men are still single; while even in the west about a fifth of the girls have found husbands. By the time they are 20 years old 92 per cent, of the girls are married or widowed in the east and 70 per cent. in the west; while after 25, and still more after 30 years of age, the proportion of single women is quite nominal in the east and very small in the west. After 30 years of age there is not one woman in 200 single in the Dehli division, and not 3 in 100 in the Peshawar division. Female marriage is earlier and more general in the hills than in the plains, whether the comparison be made in the east or in the west of the Province; and it is perhaps earliest of all in the Kingra district. Generally speaking it is earliest among the highest castes; for instance, the Brahmans and Khatris of Multin marry their girls far younger than do the Aroras. But the Rajputs form an exception to this rule in both the hills and the plains, and Mr. Kensington explains the peculiarity by pointing out that the more strictly the women are "secluded, the less necessity is there supposed to be for early marriage." I believe however that the early marriages of Brihmans, Banyas, and other strict Hindus are originally due to religious ideas of duty, rather than to any question of the chastity of the woman. The misstatement of girls' ages of course affects these figures; and the proportion of married females is probably somewhat too small in the period between 10 and 15, and to a less extent in that between 15 and 20. But even taking the figures as they stand, I doubt whether they adequately represent the prevalence of early marriage in the east of the Panjab. I doubt very much whether as many as half of the girls between 10 and 15 years of age are really unmarried in the Dehli division; and I cannot help thinking that in some cases very young girls who ha e not yet gone to live with their husbands must have been shown as single, although the marriage ceremony has actually been performed. But this is only an impression, and is worth little. The Deputy Commissioner of Muzaffargarh, indeed, believes that the figures represent the statistics of betrothal rather than those of marriage; and the Commissioner of Multan endorses the opinion. But I do not believe that as many as 28 per cent, of the girls of the Multan division between 15 and 20 years of age remain unbetrothed, and I do not think the objection taken is well founded. Generally speaking, we may say from a comparison of the figures for the sexes that men marry some 5 to 8 years later than women, and that the proportion of widows is consequently uniformly larger than that of widowers; a fact which is also due to the circumstance that there is nowhere either rule or prejudice against the remarriage of widowers, as there is against that of widows. But during the years of early and middle life the disproportion is far smaller in the east and centre than in the west of the Panjab; and this is due to the prevalence in the former tract of karewa or widow-marriage. Except in the western districts and among the higher castes, a young widow marries again almost more certainly than a young widower. T o quote an example: in the Dehli division between the ages of 20 and 25 the figure for widowers is 529 and for widows 569. In the Peshiwar division the corresponding figures are 352 and 695. In more advanced life the proportion of widows is far greater in all parts than that of widowers; probably because, as husbands are in demand rather than wives, an old man can get a young wife and therefore will not marry an old one. The proportion of women who die unwed is extraordinarily small. Even in the Derajat only 2 per cent, of,the women between 25 and 30, and 1 of those between 30 and 40 are single;
+
+359
+
+===== page 362 (prose, pdf-layer) =====
+Pm. s o. "l Chap.VH.J
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part II. The CM Condition of the People. while the corresponding figures for males in the same division are 33 and 17 per cent. In the east of" the Panjal) it may be said that practically speaking all the women marry. 600. The comparatively late age at which both sexes, and especially women, marry in the Multin and DerajSt divisions, has already been noticed. In parts of the Multin division adult marriage, that is to say marriage after both parties have arrived at their full sexual vigour, and not at mere puberty, is the rule; a youth is not allowed to wear a turban of marry a wife until he has stolen a buffalo and thus proved his ability to support her; and there is a proverb to the effect that "marriage without consent is death," a sentiment which would be simply meaningless in the east of the Panjib. Mr. Perkins, Commissioner of Multin, writes on this subject: I will not detain you as to the social statistics farther than to draw prominent attention to the gratifying fact that the "custom of early nuptials of children is widely discouraged in this part of the world. Even among Hindus it seems to be much "less the rule than elsewhere, while among Moslems it is evidently quite the exception. There can I suppose be no doubt that this is the reason for tne exceptionally fine strength of the dwellers here. Both sexes come together at a period of life when they -are physically mature, and the resulting progeny are strong as might be expected. Moreover, the generally wild treel ess of-their life tends to call out their athletic strength, and to discourage the unwholesome passions engendered in towns, and the influence of these matters on the children's physique cannot but be benefioial. I t seems to lead to a considerable number of illicit amours, but as this is a subject foreign to our present purpose I will not pursue it."
+
+A t the same time adult marriage is not an unmixed good, as is shown by our criminal statistics. Apparently the nubile girl is better content to live with a husband chosen by her parents in her infancy than with no- husband at all, and often remedies this latter state by taking to herself a lover; while the power of choice allowed to the virgin is often retained and exercised by the wife, and grievous scandals are the result. 691. Civil condition in theseveral religions. Abstract No. 115 on the opposite page gives similar figures for the various religions to those which have just been given for divisions, adding details for typical divisions as before: The figures present the same general features as do those just discussed, if for east we read Hindu, for centre Sikh, and for west Musalmin. But these figures enable us, by comparing the statistics for the same religion in different parts of the Province, to decide how far local custom and how far difference of religion is responsible for the peculiarities observed. It will be seen that while early marriage, especially among females, is far more prevalent, and marriage of females far more nearly universal among Hindus than among Musalmans, and that in every part of the Province, yet the Hindus of the west marry later and less generally and the MusalmSns of the east earlier and more generally than do their brethren at the opposite end of the PanjSb. But a very curious feature marks the male figures. While the proportion of single among the Hindus is invariably smaller than among the MusalmSns in the early ages, it becomes larger in the Amritsar division after 15 years, in the Peshiwar division after 25 years, and in the Dehli, Hiss£r, and Multan divisions after 30 years; and when it once has become larger it invariably continues so throughout the succeeding periods of life. This seems to point to the conclusion that when once a Hindu male has reached middle age unmarried, he is much less likely to marry than is a Musalmin under similar conditions; and the explanation of this circumstance may perhaps be found in the fact that Hindu girls are so generally married at a very early age, that middle iged men find far greater difficulty in procuring a wife than is.the case among Musalmans whose women remain longer single. The Sikh males appear to marry later and less generally than do the Hindus if the Province be taken as a whole, and up to the age of 25 to preserve an intermediate position between the two religions; but after that age the proportion of single males remains larger than among Hindus, and as Sikh girls marry later than Hindu girls, this fact throws some doubt upon the explanation just put forward. Perhaps the comparatively large number of the ascetic and monastic orders of celibates among.Hindus and Sikhs has some effect in raising the proportion of single men in the later stages of life, as compared with Musalmans. In the earlier periods the earlier marriage of those who intended to marry at all would conceal the difference. Moreover, 1 believe that many of the ascetics do marry as children, but abandon their wives when they adopt a religious life, and thenceforth count themselves as unmarried. In the Amritsar division the same point is observable after 30 years of age; but up to that period Sikh males marry more generally than do Hindus, a fact perhaps due to the-generally prosperous condition of the Sikh peasantry of the Central Panjab. The proportion of widowers increases as a matter of course as the age of marriage is earlier. The late age at which Buddhist males marry, the comparatively large proportion of them who remain single, and the small number of widowers are very noticeable. The first fact is probably due to the later maturity which generally marks inhabitants of cold countries; the second to the fact that all the younger sons go to monasteries where they live as celibates;. the last to the exceeding ease with which a wife is obtainable in the high hills, cohabitation being almost equivalent with marriage 1. 692. Turning to the female figures, we find female marriage much earlier and much more general among Hindus than among Musalma'ns and, for the same religion, in the east than the west; so much so in fact, that the Hindu girls of the south-west marry later than do the Musalman girls of the east. The Sikh girls marry much later in life, but also much more generally than do the Hindus. The number of widows among Sikhs is also very much smaller than among either Hindus and Musalmdns, probably because such a very large proportion of the Sikhs are Jats, with whose widows remarriage is a universal custom. The Buddhist girls marry as much later than those of other religions as do the Buddhist boys; and as among the men and from the same cause, the proportion of women who remain single is comparatively large, many of the women entering nunneries and there living celibate lives. So the proportion of widows is, except at the later ages, very markedly smaller than among other religions; for as the Buddhist women do most of the field-work, a young widow is not compelled to retain her weeds for longer than she chooses. Marriage among Jains is somewhat earlier and more general than among Hindus, and especially in the case of males. The Jains are one of the most wealthy classes of the community. The proportion of both widows and widowers is very large, for not only is widow-marriage unknown, but the Bhabra Jains are not allowed to marry a second wife under any circumstances whatever. 1 Moreover, the fact that the Buddhist father is superseded by his son as head of the household on the marriage of the latter, inclines him to put off the marriage as long as he can.
+
+360
+
+===== page 364 (prose, pdf-layer) =====
+Pan. J. "I Chap. VII. I
+
+AGE,
+
+SEX, AND CIVIL CONDITION.
+
+Part II. The Civil Condition of the People. 693. Civil Condition Of the Sexes compared. Abstract No. 116 on the opposite page brings out in an exceedingly striking manner the difference between the civil condition of men and women respectively. In it is shown the proportion of females to every thousand males who are single, married, or widowed in each age-period. Thus if there were 2,000 married men and only 1,000 married women between the ages of 10 and 15, the entry in the Abstract would be 500, or 50 females for every 100 males. Of course these figures, unlike those we have just been discussing, are affected by the general proportion of the sexes in each age-period, and, the number of women being always smaller than that of men, are always somewhat lower than they would be were the sexes present in equal numbers; while the variation due to this cause is greatest where the proportion of females is smallest. But after making all possible allowances on this account the figures are exceedingly striking. The extraordinary excess of females married at the earlier ages, the equally extraordinary excess of males married at the later ages, and the great excess of widowed females at all ages are brought out in the greatest prominence. The figures represent no new facts, and are only a different and somewhat less accurate representation of the facts we have already discussed; and there-is no occasion to dwell on them. I give them as a most effective summary of the difference between the civil condition of males and females respectively. 604. Civil Condition in towns and villages. Abstract No. 117 on page 364 shows the distribution of every l.ooo persons of all ages and of each sex according as they are single, married, or widowed, for each division in the Province, giving separate figures for towns and villages: The variations observable between the figures for the several divisions are chiefly due to the variations in distribution by age already discussed: for instance, the fact that in the villages of the Dehli division only 29/8 per cent, of the females are single, while in the Multin division the corresponding percentage is 44-1. is chiefly though not wholly due to the fact that children of too young an age to be married form a much larger proportion of the total population in the latter than they do in the former. The age of marriage has already been discussed; and I shall here confine myself to the difference between the figures for towns and villages respectively in one and the same division. It will be noticed that a much smaller proportion of the males are single and a much larger proportion married in the towns than in the villages. This is almost certainly due in great part to the fact that the urban classes are, taking them altogether, better oft and more generally able to afford marriage than are the peasantry; and it is probably also due to some extent to the fact that migration from villages to towns is more common than from towns to villages, and that the migrants are generally married adult males who often leave their wives and children behind them This same migration also probably explains the fact that the proportion of widowers is slightly but uniformly larger in tpwns than in villages, and most markedly so in the divisions where the towns have gained most largely by immigration; for the adult immigrants raise the percentage of the higher ages at which widowhood is most common. 695- Among females the proportion of married is almost always less in the villages than in the towns. but the difference is always small in comparison with that which exists in the case of males, and is greatest in the western divisions. The comparative smallness of the difference in the east is probably partly due to the far stronger feeling against daughters remaining unmarried than against sons being left in similar case, especially in the Hindu portion of the Province; and partly no doubt to the excess movement ol adult mates to towns leaving their wives in the villages, which has already been alluded to. But there is another, and probably a more potent cause. It will be noticed that the disproportion between the figure for single persons in towns and villages respectively is almost identical in each division for the two sexes. Therefore the disproportion between the figures for married and widowed taken together must be also identical, since the sum of single, married, and widowed is constant. But the disproportion in the married figures is less among the females than among the males; therefore the disproportion in the widowed figures must be greater among the females than among the males. Thus the disproportion between the figures for towns and villages is greater among widowed and smaller among married for females than for males, the excess in both cases being on the side of the town population. This can only be accounted for bv the women of the villages being transferred from the widowed to the married status, in other words bv iarewa, which is far more commonly practised among the peasantry than among the stricter Hindus who are found in the towns. 696. Polygamy. By law and custom alike a Musalma'n may marry four and a Hindu two wives. But as a fact the privilege is very rarely taken advantage of by Hindus, and not often by Musalm.-ins excepting the more wealthy section of the community, unless the first wife proves barren or bears daughters only. The unanimity of district officers on this point is very general, the usual remark being that the people are too poor to afford a second wife. There is indeed one well-marked exception, and that is the PeshSwar division and in a less degree the Salt-range Tract, in both of which polygamy is said to be an almost general rule among Musalm ns. But I shall presently show that this estimate is exaggerated. And generally, in all parts of the Province, the practice is more common with Mahomedans than with Hindus. In the higher hills indeed, where marriage is a form which is hardly thought necessary and women are valuable as labourers, it is common to have several wives or concubines; but the state of the conjugal relations in this part of the Province will be described in the next section under the head of Polv"andry. Thus throughout the plains of the Panj b polvgamy may be said to be practicallv confined to the rich. By polygamy, however, I here mean the marrying of two wives selected for that purpose. The natural process of devolution by which the widow descends to the younger brother which constitutes the primary form of karewa is, as already stated, almost universal amongst all but the highest castes throughout the east and centre of the Panj£b; and this naturally leads to a man h;iving two wives in a very great number of instances. Abstract No. 118 on page 364 shows the number of married women per 1,000 married men for divisions, religions, towns, and villages. 362
+
+===== page 366 (prose, pdf-layer) =====
+ABE;
+
+SEX,-'AND CIVH, CONDilTION.
+
+Part II. The C M Condition of the People. Abstract No 117 showing Civil Condition in Towns and Villages for Divisions. PROPORTION PER I.OOO. M&LS8, DlYIBimTfl, &0.
+
+Married.
+
+Single, 3
+
+'i s
+
+FBHALBB.
+
+a
+
+i
+
+Married.
+
+Single.
+
+Widowed.
+
+3
+
+1
+
+3D
+
+a
+
+DIVISIONS, &C.
+
+Widowed.
+
+I63 144 152
+
+Delhi Hissar Ambala
+
+454 SOS 496
+
+493 462 468
+
+463 425 435
+
+86 7' 77
+
+82 70 69
+
+280 302 303
+
+298 335
+
+527 526 525
+
+539
+
+321
+
+520 526
+
+463 473 478
+
+503 524 S45
+
+451 448 4S
+
+434 415
+
+86 77
+
+63
+
+536 524 Sl6
+
+169
+
+5" 486
+
+172 l62
+
+38
+
+54
+
+308 351 395
+
+188
+
+72
+
+276 304 321
+
+524
+
+400
+
+118
+
+Jalandhar Amritsar Lahore
+
+497
+
+443. 395 354 398 380 415
+
+58
+
+542 522
+
+557 595 S73
+
+349 358
+
+356
+
+421 441 423
+
+494 472 469
+
+459 432 457
+
+156 170
+
+63
+
+47 52 47
+
+7S
+
+120 127 120
+
+Rawalpindi Multan Derajat
+
+S25
+
+586
+
+418
+
+373
+
+58
+
+4i
+
+362
+
+432
+
+472
+
+446
+
+166
+
+123
+
+Peshawar
+
+Total British Territory Total Native States. Total Province
+
+474 -470 475
+
+531 5lS 529
+
+448 448 449
+
+4x0 419 411
+
+81 74
+
+59
+
+313
+
+60
+
+302 312
+
+309 331 363
+
+513 514 513
+
+493 5i8 497
+
+174 184 175
+
+138 151 140
+
+Total British Territory Total Native States Total Province
+
+P42? 466 455
+
+I92 I72 171
+
+Jalandhar Araritsar Lahore
+
+Rawalpindi. Multan Derajat Peshawar
+
+61
+
+61
+
+I2
+
+Abstract No. 118, showing proportions of Wives to Husbands for Religions and Divisions.
+
+Hindu Sikh Jain
+
+Buddhist Musalman Zoroastrian Christian
+
+i
+
+So
+
+990
+
+1.033
+
+1,026
+
+'.037
+
+All religions. Villages Towns
+
+998 1,033 1,003
+
+975
+
+1.033 1,030
+
+s
+
+1
+
+.1 s
+
+961
+
+1,069
+
+1,054
+
+977
+
+961
+
+awalp
+
+NUMBER OF MARRIED FEMALES PER i.oo0 MARRIED MALES.
+
+914
+
+i
+
+I il if
+
+Pi
+
+93.S
+
+910
+
+546
+
+1,004
+
+1,007
+
+987 1,034 1,042 1,004 1,023 1,019 1,026 1,012
+
+569 1,049 1,038 991 1,055 1,052 952 853 1,000
+
+9f2 1,013 890
+
+1,006 1,031 818
+
+1. 1 1
+
+j
+
+1,008 1,012 980
+
+1,021
+
+853
+
+099
+
+Hindu
+
+975 Sikh 1,006 Jain 1,057 1,009 1,020 Buddhist 1,021 Musalman Zoroastrian 401 56 Christian
+
+566 1,010
+
+I,008 1,029
+
+1,017
+
+H
+
+1,027 912
+
+1,015 1,021 972
+
+I,oil 1,025 920
+
+All religions Villages Towns
+
+The number of wives to each husband is uniformly larger in the villages than in the towns. But this is not because polygamy is more common in villages than in towns; indeed the reverse is notoriously the case in parts where karewa is not customary, the richer classes of the cities marrying more than one wife far oftener than the poorer inhabitants of the villages. The reason of there being more wives in proportion to husbands in the villages than in the towns, is that many of the husbands are away from home on service or in trade in the cities and cantonments, leaving their wives in the villages. Thus in Hissax where there are no cantonments the inequality is much reduced, while in Pesha var and Rawalpindi where large cantonments, rapid growth of towns, and special demands for labour at the time of Census combined to attract a large immigrant population, the disproportion is at its highest. A portion of the inequality however is undoubtedly due to karewa in those parts where karewa is practised, for widow-marriage is allowed chiefly among the peasantry and not at all among the mercantile classes of the cities; and this is probably the cause ofthe excess in the Hissa division. Taking villages and towns together, the high proportion of wives in the JaMandhar division is probably due to the emigration from- Hushyirpur which has taken place of late years, and the polygamous habits of the, hill people. In the Amritsar division it is again probably due to both polygamy in and emigration from Siaikot and GurdSspur, as the proportion in the Amritsar district is very moderate. But, as in HissSr, it is probably caused in part by thelarge Jat population who universally practise karewa. Districts from which emigration is taking place naturally show more wives than husbands, as the men move first and send for their wives only when they have made for themselves a permanent home. On the other hand, districts like Sirsa which are being stocked by immigration show a large proportion of husbands,' notonly because the married male immigrants leave their wives behind them, out still more because their sons -generally marry out of the district in the neighbourhood of their homes, and their wives are-often absent at their parents' houses, especially in time of drought. 697.-Turning to religion we find that polygamy is far more common among Musalm ns than amono 364
+
+===== page 367 (prose, pdf-layer) =====
+ACE.
+
+P r. 699.
+
+SEX, AND CIVIL CONDITION.
+
+L Chap. VII.
+
+Part II. The Civil Condition of the People. Hindus, except in the Jdlandhar and Amritsar divisions which have already been discussed. The small proportion of wives among the Hindus of the Peshlwar division shows how largely the Hindu population consists of temporary immigrants. The proportion of wives to husbands among the Sikhs is curiously small. They are notoriously well off, they practise karewa more generally than do the members of any other religion, and I can only explain the figures by supposing that some of the Hindu women who have married Sikn husbands have been returned as Hindus. Yet this seems extremely unlikely, as all that a Hindu woman does- on becoming a Sikh is to tie up her hair in a somewhat different fashion. If, as I myself believe aad shall explain in the next paragraph, the Jats practise polyandry, this might perhaps account for the figures, as the great mass of the Sikhs are Jats. But even then all but the eldest brothers would probably return themselves as single. The large proportion of wives among the small Buddhist population is said to be due rather to the husbands being away on journeys or working elsewhere and leaving the aged females behind them, than to any general habit of polygamy. The small number of wives ainon Christians and Zoroastrians is of course owing to their sojourn here being only temporary. The districts that show more married men than married women among the village population are Karn'il, Sirsa, Ambila, Simla, Lahore, Multdn, and Kohit; while in all these, and also in Dehii, Firozpur, Rawalpindi, Derah Ghdzi Kh£n, and PeshaVar the number is larger among total population. In no case are the husbands in excess in the villages and not in the towns of any district. On the whole polygamy is shown by the figures to be very rare. Indeed I am almost driven to surest that widows who have been remarried by karewa must sometimes have been shown as widows, though it appears very unlikely that this should be so. It seems improbable that in the HissaY division for mstance, only 3 out of every 100 married men should have taken a second wife if cases of kan-.va are included as well as those of polygamy proper. If, indeed, my belief in Jat polyandry is well founded, the smallness of the figures would be explained, for the younger brother would be nominally unmarried when the widow came to him. Or it may be that my suspicions expressed in section 689 are well founded, and that the figures are to be explained by the fact that very young girls who have not yet gone to live with their husbands have in some cases been returned as single, although the marriage ceremony has actually been performed. In the whole Province our figures show that there are 101 wives for every 100 husbands. But, as pointed out by Mr. Frizelle, this does not mean that so many as one in every 100 husbands take a second wife; for those who are well enough off to take a second often take a third and a fourth also, and thus the number of men who marry more than one wife is smaller than the excess of wives over husbands. 698. Polyandry. Polyandry as an open and recognised institution is only found in parts of the Kulu sub-division. The whole relations of the sexes in conjugal matters are so peculiar in that part of the country, and doubtless in the Hill States adjoining it, that I quote at length in the next paragraph Mr. Anderson's description of them. But polyandry proper is almost confined to Lihul and SeoraJ, and in the latter the custom seems to be dying out. Mr. Lyall writes of it; Polyandry in Seor j is in reality a mere custom of community of wives among brothers who have a community of otber goods. In one house you may find three brothers with one wife, in the next three brothers with four wive all alike in common; in the next bouse there may be an only son with three wives to himself. It is a matter of means and of land; a lar e farm requires "several women to look after it. Where there is only one. wife to several brothers, it will generally be found that fame of t lie brother* are absent for part of the year working as labourers. In La'hul polyandry, or the taking- to wife of one woman by several brothers, is a recognised institution, and is very general; the object is to prevent the division of estates. I remember a c; e which came before me, in which one of two brothers living in polyandry much wished to separately marry a girl by whom he had had an ilictjitiiii.-ite "child; but the wife objected strongly, claiming both brothers as husbands, and refusing to admit another woman into the household, and she eventually prevailed. In Spiti polyandry is not recognised, as only the elder brother marries and the younger ones become monks; but there is not the least aversion to the idea of two brothers cohabiting with the same woman, and I believe it often happens in an unrecog" nised way, particularly among the landless classes who send no sons into the monasteries."
+
+Now it is my own private opinion, and the opinion of several other officers who have mixed much with the people, that exactly what Mr. Lyall describes in the sentences quoted above prevails to a very considerable extent among the Jats of the Eastern Plains, or at least among those of the jamna zone. A family of brothers lives in community of goods; the eldest alone marries a wife and all cohabit with her; the eldest dies, the next brother becomes the head of the house and the nominal husband; but throughout the woman lives with all the brothers as their wife. It may be, as Mr. Lyall says, that a solitary man mav have two wives to himself, a pair of brothers a wife each, and a pair of brothers a wife between them; but where, as is not uncommonly the case among tribes in which the Levirate or primary form of l- irc:cj is the -rule, the eldest only of two or more brothers living together is married, I believe that it is the rule and not the exception for the wife to cohabit with all the brothers. The practice is not openly recognised or admitted to the general public; but the suggestion of it is often denied with a laugh. Mr. Delmeriek. who has great knowledge of native custom, writes: I n the Ambala sub-montane tract from the Jamna to the Safluj polyandry is very extensively practised. Indeed a si-ter-in" law is looked upon as common property, not only by uterine brothers, but by all MJi'.v, including first cousins. This is tin e.w among all castes of Hindus, including outcasts such as ChamaYs. It is also a partially ieeos;nised custom anion-; the Hindu.l.e* atid Gdjars in the plains. Among them it is easier for a man to get a wife if he have brothers because she cannot then n inaui a widow, and they say she then becomes a sada sohagan, a perpetually married woman."
+
+1 can give no proof of the prevalence of the custom; and though I have noticed several peculiarities in the Census figures which seem to support my contention, they are so slight that 1 base no argument upon them. But the question deserves further enquiry. 699. Relations between the Sexes in Kulu and Lahul. Mr. Anderson's description of the relations existing between the sexes in Kiilu and Lihul is as follows: "Polyandry is common among all classes in Seorttj except the BrtChmans of Nirmand; but people an' ashamed o( it and the Custom is disappearing. I t exists also iu part of Wnzfri Rupi. The woman is contend the wile of the ehh'.-t hivt her and all the children are considered his children. This was the rule recorded at settlement, but it is not now the recognised custom. In A recent case, the evidence showed that the woman is. allowed to state who the father is, and the Miecession is in accordance ith ha allegations. She is careful to ascribe the paternity of a son to the bread earner of the family, or whoever happens to be the richest
+
+0 5
+
+===== page 368 (prose, pdf-layer) =====
+jftak'- B V AND CIVit CONDITION/
+
+Part II. The" Civil Condition of the People. "among the brothers. This ifl common in Lihul also. Cases are not unknown where several brothers have two wives in common and curious questions arise astothe succession. The change from community of wives to separation is going on, and polyandry "will disappear, though at present it probably exists to a greater extent than is admitted The relations between the sexes in KoUu are of the very lowest order, and the principal work of the Courts, both civil and criminal, consists in deciding cases arising out of the low state of morality. Cohabitation is considered equal to marriage, and the sons of a woman who bas been received into a house and treated as a wife succeed equally with the legitimate children. Marriage by any form is rather -thei exception than the rule. A widow, whether she was a wife by marriage or only by reputation, is allowed to keep possession of her deceased husband's, estate so long as she lives in his house, however immoral her character may be. polygamy is common in Ktilu proper, as a land-owner as soon as he finds that he cannot till all his land with those already in his house looks out for another wife, and it is common for him to have to buy the consent of big first wife. He probably had made an agreement with her not to take another wife. It is very common for wives to be living in their parents' homes, not with their husbands; but they will, even when there, have some share of their husbands* laud to cultivate and to enjoy. In Ktilu generally the women have the upper hand of the men, but they do most of the field work except ploughing. 1 "There is not much restriction on marriage within the same caste. A man will many his mamu-M-beti, daughter of his maternal uncle, or his phwphi-ki-beti, the daughter of his paternal aunt, but pot his massi-ki-beti, daughter of his maternal aunt. The reason for this does not appear evident. It does not depend on the got, nor on considerations of common milk as among Mnsalmans. So far as I could ascertain, got is very, rarely considered except among Br hmans. Many, indeed most, had no idea of their gots. They were ready however to adopt a got without considering what effect it might have. "Early marriages are not common in Ktilu, as women are valued only as they are useful for labour in the fields. Tbey are in a way bought and sold, the price being fixed by the age. "Women however in the end choose their own husbands, for they will live only where they please, and as it is only a matter of rupees the exchange is soon made. Where a man cannot afford to pay for Ibis future wife, he often agrees to work for her living in her father's house. Polyandry exists more or less on all the three rivers of L6hul; but it is dying out. This probably arises from an impvove"mentin tiie condition of the people, which has also produced greater division of families- The custom of polyandry is now consi" dered shameful and is not willingly admitted. The younger brothers will allege that the woman is their elder brother's wife, not theirs. Trade has very much increased during the last ten years. The male population has now many new ways of earning a living and hence the circumstances that gave rise to this custom are disappearing, and with them the custom itself. It is not customary "to marry young, women being generally between 15 and 20 years of age (vide Cunningham's Laddie, page 289). Even the better classes have as a rule only one wife, unless she should have no son. Women are not married in L£hul merely to till their hus" bands' lands. It is very common to engage labourers for that purpose." I should explain that the got of which Mr. Anderson speaks is the Brahminical gotra, and not the clan. The fact that the daughter of the maternal aunt is forbidden as a wife, while the daughters of the paternal aunt and maternal uncle may be married, is very interesting, and is obviously a survival from the custom of tracing kinship through the woman only, which would naturally possess greatest vitality in a country where polyandry was the rule. So in the plains the people are beginning to add the mother's mother's clan to those into which it is forbidden to marry, or even to substitute it for the father's mother's clan; and this is apparently a last stage in the change from relationship through women to relationship through men. The Deputy Commissioner of Kangra notices a very ancient custom by which the bridegroom elect com" monly binds himself to earn" his wife by working for his bride's family for sometimes as long as 9 or 10 "years and the same custom is noticed in the extract just quoted from Mr. Anderson. I presume, however, that it obtains only in the higher hills, as it appears that infant marriage is universal in Kangra proper.
+
+366
+
+===== page 370 (prose, pdf-layer) =====
+IPara. Voa.i Chap. VII, J
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part HI. The Prqgortions of the Sexes. probably partly due to over-statement. It is noticeable that the same feature characterises the figures throughout the religions and divisions of the Province, but that the decrease begins earlier and continues longer among Sikhs and is later and smaller among Buddhists than in the case of any other religion, while it is markedly smaller among MusalmSns than among Hindus. Turning to the later years of life we note how much more generally inaccurate the return of female seems to have been than that of male age, at any rate in respect of giving round decades instead of the intermediate lustrums; for to no other cause can be attributed the fact that the proportion of females to males is invariably smaller at the five-yearly than at the ten-yearly periods. W e see moreover how much worse female life is than male life, the proportion in the later years of life, in which there is practically no-inducement to mis-statement, being invariably small, far smaller than in the earliest years; and we notice also that this is most largely the case with Hindus, less so with Sikhs and Musalmans, and least of all with Buddhists and Jains; perhaps because among the first early marriage is general and poverty common, while Sikhs and Jains are usually well off and Musalmans and Buddhists marry later in life. The female mortality during the ages of child-bearing, which the doctors tell us is enormous, is to a great extent obscured by the mis-statement of female age; but not wholly so. During the first ten years of life there can be no inducement to return wrong ages, after 20 there is little, and after 25 less or none. Thus the normal proportion of females in early infancy may be taken at about 950, while between 20 and 25 years of age it drops to 911, between 25 and 30 to 873, and between 30 and 35 to 868. This sudden decrease is especially noticeF EMALESBEEI 000 HAL2S. able among the early-marrying Hindus, BELIGIOW. and takes place later among Musalmans, 0 2 20 25 35 30 30 35 while among Sikhs it is very slight, as the figures in the margin show. But the 82o 838 819 855 figures for female age, at any rate after the 859 867 847 945 first four years of life, are so vitiated by 962 905 967 889 835 990 intentional and unintentional mis-statement, 1,289 1,042 1,250 779 Buddhist and the figures for Buddhists and Jains are so small, that no detailed conclusions or comparisons can be based upon them, and all that they can be taken to establish is general tendencies indicated by uniform increase or decrease in one and the same direction. So far they have supported the conclusions already arrived at in the part of this chapter devoted to age; but the only light they have thrown on the general question of the proportion of the sexes is, that they have emphasized and brought out more strikingly than before the much smaller longevity of females than of males, and the excessive mortality among women during the period of child-bearing. These facts, however, have a bearing on that question the importance of which can hardly be overrated. 702. Proportion of the sexes at birth and in infancy. I now turn to the consideration of the proportion of the sexes at birth, and I repeat in Abstract No. 120 below for convenience of reference, the figures already given for the first five years of life, adding the next lustrum also for the sake of compariAbstract No'. 120, showing thtProportion of the Sexes in the first five years of life for Divisions and Religions. FBMALB
+
+lie.
+
+lis
+
+DIVISIONS,
+
+jalandhar. Amritsar Lahore
+
+PEE 1,000
+
+MALBS.
+
+0
+
+1
+
+2
+
+3
+
+4
+
+0 5
+
+5-10
+
+1879.
+
+1878.
+
+1877.
+
+1876.
+
+875.
+
+1S75-9.
+
+1870.4.
+
+DlVISJON-. 4 0.
+
+939 952 926
+
+935 985 897
+
+927 948 951
+
+985 I,0O3 942
+
+903 9 3 879
+
+937 958 9,8
+
+862 Dehli 869 Hissar 809 Ambala
+
+944 959 936
+
+979 936 896
+
+'954 925 93'
+
+972 948 '938
+
+9'3 895 921
+
+950 935 926
+
+87 j 828 837
+
+Jalandhar Amritsar Lahore
+
+980 974
+
+962 955 958
+
+927 927 901
+
+964 957 967
+
+865 S43 784
+
+Rawalpindi Multan Derajat
+
+Rawalpindi Multan Derajat
+
+975 960 969
+
+1,013
+
+991 975 1,031
+
+Peshawar
+
+927
+
+987
+
+',051
+
+998
+
+952
+
+98!
+
+826
+
+Peshawar
+
+950 935 948
+
+954 935 951
+
+966 953 964
+
+963 952 961
+
+914 884 912
+
+948 930 945
+
+842 839 842
+
+British Territory Native States Province
+
+941 864 870
+
+95" 847 1,014
+
+9S2 803 1,030
+
+974 834 880
+
+899 831 960
+
+941 839 936
+
+S52 Hindu 752 Sikh 892 Jain
+
+1,093 967 841
+
+1.39" 967
+
+i,M3 993 955
+
+1.529 968
+
+1,160 924 928
+
+1,255 962 953
+
+1,043 Buddhist 846 Musalman 1,031 Christian
+
+British Territory Native "States. Province Hindu Sikh Jain
+
+Buddhist Musalman Christian
+
+1,030
+
+1,052
+
+These five years are for our present purpose by far the most important. In the first place the figures are certainly far more accurate than those for the later ages, partly because the age of an infant is more exactly known than that of an adult, but still more because there is comparatively little inducement to
+
+368
+
+===== page 371 (prose, pdf-layer) =====
+Para. 704, C Chap. VII.
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part III, The Proportions of the Sexes. mis-statement,'though" perhaps the figures for the third and fourth years may be slightly raised by understatement of female age. The error due to the interval between preliminary and final enumeration affects both sexes equally, and does not. appear at all in these figures. But there is another respect in which the figures are of special importance. Iliave already pointed out that the excess of males in the Panjab must be due to some Or all of three causes, a smaller proportion of female births, female infanticide, and excessive female mortality. Now the Inspector-General of Police in the North-West Provinces, where special attention has been paid to the subject of infanticide, writes to m e: I t is generally held that infanticide is not practised after the age of One year, that is that death is not actively accomplished; but female "children are allowed to perish of inanition and inattention up to the age of three years." Thus if this opinion be well founded, and it is based upon very extensive inquiry and experience, it follows that any flecrease in the proportion of females after the first three years of life is due to natural causes. There is a preliminary point which I must notice before I proceed to the discussion of the figures. Our statistics even for the first year of age do not represent the proportion of female births to male births, but only the proportion of females to males under the age of one year, including not only newborn infants but babies of 11 months or more. Now in European countries at least the mortality in the earlier years of infancy is far greater for males than for females, being in England for.the first five years of age 66 5 for males and 56'5 for females, and the mortality during the first year of life being nearly 19 per cent. greater for males than for females. W e should therefore expect to find the proportion of females steadily rise during the first few years.of life if the same rule obtains in the Panjab; and as a fact, taking, the Province as a whole we find that it is so, the proportion for the first three years being 950, 954, and 966, though I shall presently show that other causes may affect the figures. Thus if only natural causes have been at work, our proportion of females derived from the figures for infants of under one year of age is probably larger than the proportion of female births, as the mortality within the year has reduced the number of males more largely than the number of females. The difference can scarcely be great, and will perhaps hardly affect the comparison of our Panjab figures with European birth-rates, which are the only foreign figures I can obtain; but so far as it goes the comparison will be slightly more favourable to us than "it should be. 703. I now turn to the figures for divisions. I have added in Abstract No. 120 at the head of each column the year in which the children to which the figures in that column refer were begotten or conceived. Now a very striking peculiarity is to be observed in the figures. As I have just observed, the proportion of females should increase, and does increase slightly on the whole from year to year. Yet the figures in the east of the Province are smallest under the year 1877, the drop from 1876 to 1877 being exceedingly large and sudden; and they are larger under 1878 than under 1877, and in the Dehli, Ambala and Amritsar divisions under 1879 than under 1878. In the Lahore division the sudden decrease is under 1878. In the Rawalpindi and Multdn divisions there is" no sudden decrease during the first three years, while in the extreme west of the Province the sudden decrease is under 1878 and continues to 1879. Now although the variations are not so uniform here, yet their tendency is exactly the same as was noticed in the numbers for the several ages and discussed in section 668, the proportion of females being smallest when and where the number of children, was smallest, that is, when and where the distress which reduced the birth-rates was most severe. That distress was at its height in 1877 in the east, in 1878 in the centre, and in 1878 and 1879 in the west of the Province. Is it then the case that poverty and want not only reduce the total number of births but also reduce the proportion of female to male births? The figures look as if it were so. I find that Darwin, after discussing the proportion of the sexes among uncivilized races, says there (i may be some unknown law leading toan excess of male births in decreasing races which have already become somewhat infertile; and if this be the case, temporary conditions which reduce fertility may also tend to increase the proportion of male births. But I would go further than this. If a lower degree of fecundity is accompanied by a higher proportion of male births, then the excess of male births in the Panj£b is explained, in part at least; for we have already seen in section 678 that the number of births per 100 wives of child-bearing age is far smaller in the Panjib than in England. Indeed the difference of conditions which temporarily checks fecundity in the Panjab if we compare a year of distress with a year of plenty, is a constant difference if we compare the Panjab with Europe. The standard of living is lower, the margin above the bare means of subsistence is smaller, the average life is shorter, the fluctuations of physical conditions and the change from sufficient food to absolute want are more frequent and more violent; while all the aids which civilization affords in the struggle for existence are wanting. If then the conditions which impair fecundity also reduce the proportion of female births, we should expect to find that proportion far lower in the Panjab than in England. It must, however, be borne in mind that there is another possible explanation of the small proportion of female infants in years of distress. Whether or no female infanticide prevails in the Panjab to any considerable extent and I believe that it does not there can be no doubt whatever that the female is less welcome and worse cared for than the male infant. Now this perhaps almost unconscious depreciation of female child-life would tell most severely against the female children in years when even the male children must suffer; and it is probable that it has not been without its effect on the figures. How far the small proportion of female infants in years of want is due to this cause, and how far to an actual decrease of female as compared with male births, I am wholly without the means of judging. 704. The figures for religion do not call for detailed examination. Two points however stand out most prominently, and are exceedingly difficult of explanation. I mean the small proportion of females among Sikhs and the large proportion among Buddhists. In discussing the figures for Sikh females I have always written with some hesitation, as I have never felt quite certain that their wives when taken from Hindu families were not returned as Hindus. But this explanation will not help us in the matter of infants. It will hardly be suggested that a male baby in arms will be returned as Sikh while its infant sister will be returned as Hindu. Nor do I see any other explanation, unless it be that Sikhs either practise or have in former generations been wont to practise infanticide to an extent which has never even been dreamed of by us.
+
+369
+
+===== page 372 (prose, pdf-layer) =====
+'Paftt' Dg.nCHiip.VH.J
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part IH. The Proportions of the Sexes. T o reduce their proportion of females from 948, the average of all religions, to 864, they must kill nine per.cent, of their female children, a supposition which it hardly seems possible should be true. It does not appear that there is any great inaccuracy in the figures, for a reference to Abstract No. 119, page 367, will show that the proportion remains fairly constant throughout all the age-periods. The effect of poverty that we have just discussed S l K D VSMALBBTO I, 00 H&C8B. should tend,to make the proportion of females larger among Sikhs DiSTald. 2 0 1 than in any other class, as they are certainly better off than most sections of the community. I give in the margin the figures for the 842 Sio Sirsa743 principal Sikh districts, and shall return to this subject when I come 817 847 Ambala 837 to discuss the question of infanticide. The second striking fact is 746 834 919 Liidhiana Talandhar 7S0 896 814 the extraordinarily large proportion of females among Buddhists. Hushyarpur 848 929 975 Here again the absence of the males on journeys or in the vallevs 737 814 Amritsar. 772 S02 842 Gurdaspur. 925 will not help us, for they would hardly take with them the male in804 Sialkot 775 774 fants and leave the female infants behind. And here again Abstract 80s Lahore 744 7S9 764 809 Gujranwala No. 119 show's that the peculiarity runs through all periods of age. 831 8 1 1 740 856 Firozpur. In his Census-Report of 1872 for the North-West Provinces Mr. Plowden suggested that the proportion of females decreased as the heat of the climate increased, and gave figures in support of his proposition; and this may perhaps explain the excess of females among the inhabitants of these high Himalayan valleys. The population concerned is very small; but the figures are so regular that the difference under discussion can hardly be accidental. The Christian population is so small that the figures possess but little value, the total number of children under 5 years old being only about 3,000. At the same time it is worthy of note that among a European population living under an Indian climate, and with no possibility of intentional and very little of even accidental error, the proportion of females to males in the first and third years of life is actually smaller than among the native population. 705. Birth rates of thesexescompared for t h e P a n j a b a n d E u r o p e. D o our birth-rates, however, really compare FEMALEBIRTHSPERI,000 MALE BIRTHS so unfavourably with European rates as is usually supposed? England (10 years) QS7 Greece. 909 I give some figures in the margin. It must be remembered that Philadelphia. England (1857) 9 5.951 the European figures are true birth-rates, while our figures reE urop; (estimate) 943 Panjab Q4 N. Wales (10 years) 942 Ambala division 926 present the proportion between the sexes for the first year of life. 942 Rawalpindi division Austria I have added to my table the two divisions in which that propor942 Hindus France (44 years) 9.18 Sikhs Italy tion is respectively lowest and highest. It will be seen that our 864 967 918 Musalmans Russia figures do not compare so unfavourably with those of Europe as might have been expected from all that has been said and written on the subject. The Sikh proportion only is lower than any of the European figures, while the proportion in Rawalpindi is the highest in the list. But I doubt much whether any really satisfactory comparison is possible with the figures of one Census only to deal with. I have already pointed out how violently Indian vital statistics fluctuate, and how abnormal are the figures of the present Census. At the same time if my suggestion that distress reduces the proportion of females be well founded, our figures are rather abnormally unfavourable to us than the reverse. But even in the civilised countries ol Europe there is no other single branch of vital statistics in which fluctuations are so large and apparently so unaccountable, as they are in the proportion of female to male births. The point is discussed, and some very striking statistics given at pages 242 ff of Darwin's Descent of Man x. The passage is too long to quote, but I will select one instance of extraordinary variation: I t is a singular fact that with Jews the pro" portion of female births is decidedly smaller than with Christians. Thus in Prussia the proportion is as 885, in Breslaw as 877, and in Livaria as 833 to 1,000, the Christian births in these countries being the same as usual, for instance in Livaria, 962 to 1,000." Here we get, among the Livarian Jews, a proportion even lower than among our Sikhs. Now there are possible and probable reasons why we should expect that the proportion of female births would be markedly smaller in the Panjab than in European countries. I have shown that the generally lower standard of living possibly has an effect in reducing this proportion. Mr. Plowden has shown that in hot climates the proportion apparently tends to become small, and our figures for Buddhists have supported the observation. Again if still-born children be included, the proportion of male to female births in Europe is much larger than would appear from the figures quoted above, for from 135 to 145 males are born dead for every 100 females who perish under similar circumstances. Now this disproportion is generally attributed to the larger cranium of the male and the consequently greater danger of injury in delivery. But in this as in every hot country the muscles and ligaments are notoriously more lax than in the colder climates of Europe, and consequently that portion of the excess of males actually begotten which disappears at the birth in European countries may be supposed to contribute to the living population of the Panjib. Further, whether female infanticide is now practised or not, we know certainly that it was a common custom among certain castes, and had been so for generations; and I shall show presently that this would result in a hereditary tendency to produce more male than female children. Finally, our figures compare by no means unfavourably w ith those of Europe. Thus, so far as our statistics go and I have already explained why I do not think they form a satisfactory basis for comparison the proportion of female to male infants does not appear to be smaller than might reasonably be expected when we compare at once the statistics of the sexes and the conditions of life in the PanjSb with those of European countries.
+
+706. The proportion of the sexes in towns and villages and in different districts. There remain three aspects in which the sex figures may be examined, in towns and villages, in different districts, and among the several castes. The first two I shall dispose of very briefly. I have already in Chapter II. P a r t I, section 78 of this report made some remarks upon the distribution of the sexes over urban and rural population. W h e n I wrote that paragraph I had not examined the figures for migration; and I now see that the great concentration of emigrants in the towns of the western Panjib, and more especially in those of the Rawalpindi and Peshawar divisions, goes far to explain the disproportion I then discussed. 1 The one-volume edition of 1874. The whole discussion is much enlarged in this edition, and the passage which I shall presently quote regarding infanticide is not to be found in the earlier editions. In the quotation in the next sentence I substitute the corresponding proportions of female for those of male births given by Darwin, in order to admit of more ready comparison with my figures.
+
+37
+
+===== page 373 (prose, pdf-layer) =====
+f Para. 707. I Chap. VII.
+
+AGE, SEX, AND CIVIL CONDITION.
+
+Part III. The Proportions of the Sexes.
+
+Ill
+
+There are other considerations also which affect the proportion of the sexes among urban population; and it may perhaps be well to summarise the whole briefly. The fact that men often go from villages to towns in search of work, leaving their families behind them, but less often from towns to villages, tends to reduce the percentage of females in towns; and the more recent the immigration the more marked will be the tendency. On the other hand certain towns are notorious for the large proportion of their inhabitants who take service in the army or in offices, leaving their women at home, and in such towns the percentage of females will be high. The generally prosperous condition of the urban population as a whole tends to raise the proportion of females by removing the prudential considerations which, as we have already seen, keep a considerable proportion of males single, and by encouraging or rendering possible polygamy. It is notorious that women are more generally married from villages into.towns than from towns into villages. On the other hand the close seclusion to which the mercantile and higher classes, who are most numerous in the towns, subject their women is most unfavourable to female life, more especially at the child-bearing age; while the open-air life led by most women in the country probably.more than compensates for the severer labour which they FBMALES PBB 10,000 HALES. are called upon to perform. It is unnecessary to consider the Villages. Towns. TOTAi. figures for towns in detail. The above considerations will, as a rule, completely explain the variations. The number of females among every 10,000 of both sexes is shown in the margin. Tht 8,464 British Territory 8,539 8,282 Native States 8,262 reverse difference that exists between urban and rural population Province. 8,433 8,49' in Native States as compared with British Territory, is due to the fact that the towns of the former are smaller than those of the latter and comprise no large cities, so that the urban population is less distinctively urban in Native States than in British Territory. I have had tables prepared showing the proportion of the sexes in each district for urban, rural. and total population. But the variations depend upon so many and such various considerations, such as the proportion of immigrant population, the comparative accuracy of enumeration, the greater of less severity of distress, which as already shown kills more males than females, locality, religion, and the like, that as these considerations have already been indicated and their effects discussed, I do not think it worth while to print the tables or to examine the figures. They can easily be abstracted from Table IV if required. 707. The proportion of thesexesamongthevarious castes. I give in Abstract No. 121 on the next page the number of males among every 1,000 persons for each caste in the Province, excluding however (i) all castes numbering fewer than 5,000 souls, as they are generally immigrants, and in any case the numbers are too small to be relied upon; (2)- all religious orders and faqirs such as Gosain, Ud si and Maddri; (3) all immigrant castes such as Kori (the only example I think even though they exceed 5,000 in number. The general distribution of the castes is very marked. At the top come most of the higher castes, in the middle the artisans, at the bottom the outcasts and vagrants; and if castes of under 5,000 souls had not been cut out, this last point would have been even very much more marked. In other words, the castes who prostitute their women and therefore find them especially valuable are at the bottom, and those who used at least to kill their girls, if they do not still do so, at the top. The FEMALES TO MAXES PER MILLS. 1 prostitute caste is naturally last of all. I give in the margin the figures for the higher castes, including all who can possibly be sus678 Taga 84S I Karral pected of any tendency or temptation to infanticide. 761 Biloch Thakar 852 Daiidpotra Khatri 770 55 All the foreign Musalmins, such as Saiyads, Shekhs, Biloches, Kayath 776 Shekh S55! 786 Banya Kharral 859 Mughals and the like, with the single exception of Patha*ns,are well Ahir. 792 Kambeh. 859 below the average; and the exception is accounted for by the large jat Rawat 873 799 S76 Sdd 821 Bhat number of Pathan coolies and labourers temporarily within the S83 828 Mughal Bhabra Panja'b at the time of the Census. The Rawal f Rathi, Dhund, and 8S7 832 Tanaoli Brahman Kahut, all of Rajput standing or thereabouts, are almost at the Saiyad Dogar 894 Hi* Rajput 838 Meo bottom of the list. Even the Meos and Tagas so commonly acPathan 83S Rathi 905 cused of infanticide, and the Gakkhars who 750 years ago were a Arora 838 Awan 916 All castes 8 4 2 Gatckhar. bye-word for the practice, are low down. The Karr l is, excepting 93' Dhund Giijar 934 842 the Pathdn, the only frontier tribe who is high u p; and possibly Ror. 842 Kahut 934 many of them are graziers who have temporarily come down from KhoMiar S42 the Chibhil hills into Hazira. But the Thakar, the Khatri, the Kiyath, all tribes who find difficulty in marrying their daughters, are very high; while the Jat, the Brlhman and the Rajput are above the average, and if small sections of them are taken still higher figures will be obtained. I give some details FEMALBB BB 1,000
+
+Jat Total Musafman Hindu Sikh Amritsar, total Amritsar, Sikh
+
+MALES IM SBLBCTBS CASES.
+
+799 S38 795 747 741 730
+
+RAjp*ts. Tote Musalman Hindu Kangra, Hindu. Hushyarpur, Musal-) mAn y Hushyarpur, Hindu. Gurdaspur, Musal-)
+
+*3S S56 776 906
+
+Gurdaspur, Hindu. Rawalpindi, Musal-1 man
+
+738
+
+8S0
+
+Brdhman. Total
+
+Hushyarpur
+
+Kh atris. Total
+
+9'3
+
+8S5
+
+774
+
+Sikh
+
+745
+
+Hushyarpur.
+
+774
+
+Gurdaspur
+
+66;
+
+860 873
+
+S32
+
+Kangra
+
+in the margin. The hill Brahmans seem to be absolved of all suspicion of infanticide, as do the Rajputs of K ngra as a class. The figures for Hindu Rdjputs are suspiciously low. especially in Gurddspur. The Sikh Jats have a lower figure than any single caste taken as a whole, while those of Amritsar are especially low, though this last fact is perhaps partly accounted for by the number of celibate devotees congregated at the centre ofSikhism, some of whom may have returned their caste and not their religious order. The proportion of females among the Khatris is terribly small;. while among those of Gurdaspur, the head-quarters of the Bedi division who are said in the old days to have never allowed a female infant to survive, there are nearly half as many males again as females.
+
+371
+
+===== page 375 (prose, pdf-layer) =====
+rPara. 710. LChap. VII.
+
+ACE, SEX, AND CIVIL CONDITION.
+
+Part III. The Proportions of the Sexes. can do is to furnish us with a clue; for they deal with large masses of the people and not with small sections. But the figures for Sikhs generally, for Sikh Jats and Khatris particularly, and for the Hindu Rajputs of the low hills, are suspiciously low; while those for the Sikh Jats of Amritsar, and still more for the Sikh Khatris of Gurdaspur, are more than suspiciously low. At the same time Mr. Hobart, InspectorGeneral of Police in the North-West Provinces, tells me that infanticide is not even suspected in a tract unless the proportion of females to every 1,000 males under 12 years of age falls as low as 666; and that a village is not proclaimed under the Act if the proportion is above 613. Now no single one of the classes I have examined falls as low as this; though if the proportion for the Khatris of Gurdaspur generally is as low as 667, it is certain that it will be much lower for some sections of that class. Is there then any cause besides a present and existing custom of female infanticide which can account for this small proportion of females? I will quote in reply a passage from Darwin's Descent of Man (page 255 1 to which Mr. Benton has directed my attention. Dr. Darwin writes as follows: Colonel Marshall Has recently found on careful examination that the Todas, a hill tribe of India, consist of 112 males and 84 females of all ages that is in a ratio of 100 males to 75*02 females. The Todas, who are polyandrous in their marriages, during former times invariably practised female infanticide; but this practice has now been discontinued for a considerable period. Of the children born within late years the males are more numerous thau the females in the proportion of 100 to 80 65. Colonel Marshall accounts for this fact iu the following ingenious manner: Let us for the purpose of illustration take three families an representing an average of the entire tribe; say that one mother gives birth to six daughters and no sons; a second mother has six sons only; whilst the third mother has three sons and three daughters. The first mother, following the tribal custom, destroys four daughters and preserves two. The second retains her six sons. The third kills two daughters and keeps one, as also her three 'sons. We have then from the three families, nine sons and three daughters with which to continue the breed. But whilst the males belong to families in which the tendency to produce sons is great, the females are of those of a converse inclination. Thus the bias strengthens with each generation, until, as we find, families grow to have habitually more sous than daughters That this result would follow from the above form of infanticide seems almost certain; that is if we assume that a sex" producing tendency is inherited. But as the above numbers are so extremely scanty, I have searched for additional evidence, but cannot decide whether what I have fouud is trustworthy; nevertheless the facts are, perhaps, worth giving."
+
+He has before this given many facts and arguments in favour of the assumption that a sex-producing tendency is inherited. He then discusses the subject further, chiefly with reference to savage races which are fast dying out, and finally sums up in the following language: From the several foregoing cases we have some reason to believe that infanticide practised in the manner above explained, tends to make a male-producing race; but I am far from supposing that this practice in the case of man, or some analogous process with other species, has been the sole determining cause of an excess of males. There may be some unknown law leading to this result in decreasing races, which have already become somewhat infertile."
+
+From a man of Dr. Darwin's excessive caution such a statement as that quoted above means a great deal. It is possible, indeed it seems probable, that a habitual practice of infanticide continued for generations, would gradually weed out the families who had a hereditary tendency to produce girls and leave those in unimpaired strength whose hereditary tendency it was to produce boys; and would thus result in a normal excess of male births in the race or class. And such a result would be greatly facilitated by the strict rules which bind precisely those classes in the Panjab among which infanticide used to be most common, to marry into classes with the same customs as themselves. W e know for a fact that the classes among whom the proportion of females is smallest did practice infanticide as a habit for many generations; and it may be that the hereditary tendency thus produced is sufficient of itself to explain the present deficiency of females which we find among them, without supposing that the habit still survives. Similar considerations might also help to explain variations in the proportion of the sexes, even where infanticide had never been practised; for among castes or races like the vagrant classes who prostitute their women, or the people of the high hills where the cultivation depends upon female labour, those families would prosper most and perpetuate their kind most largely who had a hereditary tendency to produce most girls; while where daughters are a useless and burdensome expense the reverse would be the case.
+
+710. Opinions of officers on the prevalence of infanticide. I shall conclude my treatment of the subject by quoting the opinions of district officers. All the thirty-two Deputy Commissioners have noticed the subject. Of these, twenty-four give it as their deliberate opinion that infanticide is unknown. Many point out that a girl is a marketable commodity," a valuable piece of property which can be disposed of for a price," and that many classes depend upon their daughters to procure wives for their sons by exchange of betrothal. It is pointed out that the practice of sale and exchange prevails throughout the Province, except in the Jamna districts and perhaps among the highest classes, and that it is rapidly spreading among these last. As Mr. Wilson remarks, if infanticide were practised by the Hindus and Sikhs and it is only they who are as a rule suspected of it), the Musalmans who bear them no love would certainly lay stress upon the fact; yet such accusations are seldom heard. So Major Nisbet points out that children of either sex are welcomed eagerly, though boys are preferred. Mr. Frizelle puts the point very clearly and fully. He says, writing from Sh hpur: The disparity in the proportion of the sexes arising in later yeavs points only to the greater unhealthiness of the life sur" ronndings and occupations of women than of men. I t does not point to any studied bad treatment of female children. No doubt female children are little prized and more neglected than male, but hardly more so than married women or female adults who are "very" valuable; and there is nothing in the social condition or traditions of the people to cause them by wilful neglect to try to et rid of their female offspring. There is nothing in the bringing up or settling of daughters rendering them more expensive or trouble" some to provide for than sons. Just the contrary is the case. The daughter is made to work as hard as the son and is easily married, and her marriage costs nothing, while that of the son only is expensive. Her father spends nothing on her marriage except a little food. Her ornaments and even her clothes are provided by her husband and his family, at least such is the custom among all the agricultural and common classes of the district. Only among people of position is the marriage of a daughter 'attended with any considerable expense, and even then that of a son would involve a larger outlay. Hindus perhaps, at least tiie better classes, spend a little more on their daughters' marriages and do not as a rule get rid of them on such easy and greedy prms as Mahomedans, and yet the percentage of females is greater among them. The same state of things prevails however generally among Hindus. I t is to be remarked however that it is only by tho very poor or the very disreputable of any class that a pecu" niary consideration is over taken for giving a daughter in marriage But a sort of barter or exchange is very common, and the giving or promising of a girl is often used as the means of obtaining a wife for some male relation or connection of the bridegroom.
+
+See foot note to page 370. 3 Mr. Steedman, however, says that in Jhang, the next district to Shahpur, all Hindus, and the lower Mahomednn castes such us Arains, habitually take money for their daughters.
+
+373
+
+===== page 376 (prose, pdf-layer) =====
+AGE; SEX, AND CIVIL CONDITION.
+
+Chap VII. J
+
+Part III. The Proportions of the Sexes. The possession of a daughter iffnot only not a burden but a use and convenience, and still female children are looked upon with disfavour and treated with neglect, probably a relic of the times not so very old when sons were valued for their fighting qualities." I now turn to the eight district officers who are less positive as to the non-existence of infanticide. Captain Bartholomew of Jhang writes: Girls are not actually ill-treated; but their birth is often con" sidered a misfortune, and it is easy to understand how neglect without actual ill-usage increases the death-rate/' In Gurd spur infanticide is said to be practised if at all, only among the Bedi Khatris. Colonel Gurdon of Jilandhar thinks that there is only neglect, not murder; and even that only among high class Rajputs or Jats. T h e D e p u t y Commissioner of Hiss£r explains that although men are often unable to marry because girls are so expensive, yet girls are not taken so much care of as boys, especially among Rajputs who give large dowers and think it shameful to sell their daughters. Mr. Smyth is of opinion that there is now no infanticide in the Dehli district, butthat Hindus treat their girls carelessly while Musalmans do not; yet the Hindus and Hindu converts pay for their brides, while the foreign Mahomedans do not. Mr. Benton of Karndl writes, apparently more from the result of an examination of the figures than from personal knowledge: There is no doubt that infanticide, if not general, still exists among the agricultural population to a much larger extent than could have been imagined. There are strong motives for getting rid of a superabundant family of daughters. Although in most castes a price can be got for a bride, still where the price is highest the up-bringing of daughters must be a considerable loss looking at the matter as one of pure profit and loss; and to men of respectability who wish to marry their daughters in ac" cordanoe with the prevailing customs, a large family of daughters is universally declared to be a ruinous misfortune. I t is admitted on all hands that there is a difference between the treatment of male and female children, but it is not "admitted that this difference is of a character to cause the destruction of the latter. The total, effect however of a prevailing feeling more favourable to males than females may not be inconsiderable, even if it does not go the length of criminality." Colonel Jenkins writes from Kingra: There is a widely prevalent custom, particularly among the Bra"hmarjs and Rajputs, according t o which a man must always take a wife from a lower and give his daughter to a higher caste. There is the greatest difference between giving a girl and taking a girl. If a Ra*jptit is asked with what class he may intermarry he will usually mention some below his own, but if asked whether he would give his daughters to the same tribe in exchauge, would be horrified at the idea. The same rule prevails among the local Brihmans though to a less extent. The result of"this is that it becomes most difficult to obtain a suitable match for high-born girls, and there can be no doubt I think that the custom of infanticide is by no means extinct. I t is however practised in a much more scientific method than in former days. I t was not long ago that a case of this kind was brought before me in which there was evidence to show that the woman' had deliberately prepared to put an end to the child's life if it should turn out to be a girl, as it "actually did. She described how a female relative of her's had advised her t o starve the child, roll over it, fling it about, and if these methods had not the desired result, give it some opium. I n this case she happened to be discovered, but it is most probable that there are many such cases which elude detection. The system adopted for prevention of the crime can only operate as a partial check, as the families in which it is most usually committed are more or less influential." The following extract from Mr. Lyall's K n g r a R e p o r t defines the limits and extent of the custom to which Colonel Jenkins alludes: Except among first-class or Jaika*ri Rajptits and Nagarbotia Br hmans, (batta-satta or exchange betrothals are very coiu" mon, and something is nearly always given as a consideration for the bride. On the other hand, Ra*jputs of high family are heavily bribed to marry, owing to the feeling of pride which forbids a Rajput to manya daughter to any but a man of equal or rather "superior family to his own. The prevention of infanticide, both in our territories and Jammu (where they used to marry many of their daughters) now-a-days drives these Ra*jpiits to great straits. Not long ago a Manila's Rajput, who had three daughters, not finding any son-in-law of sufficient rank according to his notions, kept them all at home till they were quite old maids. He at last found an old bridegroom of ninety, who married two of the three at once for a consideration, but died on the return journey home, so that the two brides came back upon their father's hands. Shortly after the third daughter ran away with a post man or letter-carrier." Finally M r. Coldstream, Deputy Commissioner of Hushy£rpur, -who has examined the whole subject at much length and with great ability and completeness writes as follows: This difficulty of marrying daughters suitably has operated in past generations, probably for many hundreds of years, to foster the barbarous custom of infanticide. Forty years ago probably many hundreds of female children were annually buried in this district immediately after birth. When several female children were born in succession the destruction of the last horn was carried out with the following observance a piece of gur was placed in the mouth of the child, a skein of eottou was laid on her breast, and the following incantation recited two or three times: Eat gur, spin your thread, We don't want you, but a brother instead Theiufants were usually put into gharras or water-pots and buried in the ground. Sometimes a Brahman or ilahajan would be on the outlook, and rescue the child and bring it up as an adopted daughter. To such an act much religious merit was supposed t o attach. Several living memorials, women who had in infancy been so rescued, are alive, or were till lately, in this "district. I n the Police division of Hajfpur in 1867 the following statistics were collected. In 36 villages consisting of 1,013 houses of Rajputs of all denominations, there were found to have died 10 per cent, within the year. Among other tribes about 5 per cent, only had died. The Report which was then drawn up by the Inspector of Police, Mir Fazl Husen, states the parents have hundreds of ways at their command to put a female child to death, and can defy all the efforts of the Police to detect them The plan which the parents now adopt is to report sickness, and then death, which is sure to follow. Their Hakims refuse to give "'medicines because they know it will never be given, and that the application to them was nothing more nor less than a blind to be used if occasion should arise. They are heartlessly careless of their daughters' health: they expose them to all the inclemencies of the weather, and sometimes buy strong medicines to try to bring on sickness: the mother even sometimes causing her infant daughter to refuse her natural nourishment by rubbing the nipple over with bitter aloes and other specifics At the time.of preparation of this report Mr. Perkins, Deputy Commissioner, prepared a statement which showed in mimer" ous-villages an abnormal and significant disproportion in the number of girls in Hajput families. The boys alive were in number 1,74.8: the girls alive were only 944. As I have not received back the village schedules from the Census office, I am not in a po i" tion to make an exact comparison; but I may say that I am satisfied from enquiries frequently made that matters are now much better, and that female children are now neither ruthlessly destroyed in any appreciable numbers, nor are they so carelessly treated. At the same time, while I believe that the crime of female infanticide has to a large extent been banished from the land, I am not at all sure that the small proportion of women is not in part due to a certain popular depreciation of female life common in the country: the moral inheritance of past years, the trace of a barbarous sentiment which had for centuries been cherished throughout North India. I can imagine that this estimate of female life works almost unconsciously in the minds of the people, and that while most parents would hardly own it to themselves, it is very probable that among certain sections of the population daughters are less carefully nourished and protected through the helplessness of early infancy and the dangers of later childhood. The Naib Tabsildar of the sub-division of Arab where Rajputs most abound, who has been there six years and knows the people well, says that there is no female infanticide among the Rajputs. And in the Unah tahsil where there are most Rajput the class which was in older times most given to the barbarous practico), it is satisfactory to observe that the female population is above the average, vie,r 47 per cent. This result may be held to justify the action lately taken by Government in withdrawing the
+
+374
+
+===== page 377 (prose, pdf-layer) =====
+f Para. 711." L Chap. VII.
+
+&Gfc ""SEX* AND CIVIL CONDITION. tiYr".TfiCT-ir"irj'W*M-,-i--1w-jr.- -TTTi-:;-!
+
+feurt'Ifcr-tte
+
+i
+
+Proportions of the Sexes,
+
+*S H ttiot and. h& Rajpdts, consisting in close enquiry into the death *h every femaler in kp.t,and also into more private matters. Illustrating the -s&DJect of. t£e smalt proportional number of females, I will quote some remarks by a highly educated Native M o a Hindu. He writea as follows: 7 HfIn l3cideha8no1iquite"d,8 ppeared lam quite sure that in certain old families, those who by custom must spend much Mofiey on the marriage of daughters, and are poor, it Is still practised. They either suffocate thorn or give the juice of the dk puibt i Uatr pis- aniea) in the gurihi, the first nourishment given to a new-born child. Another cause of the disparity in the number of women is their ffot being brought up properly inohildhood A third cause is misery in woman's life. Woman's 'life in India is miserable from beginning to end, they are either secluded from life, shut up in their homes and suffer from want "'of exercise, pure air Ac, or they are overworked among the lower classes. The continuous sorrow and misery of their life brings premature end to it. Women die at a very early age in India. There are some other causes also tending to shorten the life of "I women, such as early marriage and child-bearing/ I t should be mentioned here however that the serious depreciation of daughters is on the whole confined to the upper classes of society, and to. certain sections of those classes where- either strict rules of hypergamy or isogamy prevail, or where large sums have according "to custom to be spent on the marriage of daughters. I should t be sorry indeed to bring a sweeping charge of such a grave nature against the whole body of upper class Hindus, nor would it be right or fair to do so. Among the lower orders large sums are frequently demanded and paid on a girl being given in marriage, and the daughters are thus considered as valuable pro*'pertyand well taken care of. Receiving a consideration for daughters is common among the lower classes both of Hindus and MUsalmans: instead of cash a betrothal in exchange is. often accepted. The low caste Mu8ahna*n of Jaswan Ddn very commonly "makes money by the marriage of his daughters. The tahsildar of Dasuyah notes that the lower grades of Bajpdts even have begnu to sell their daughters in marriage. J am glad here to be able to insert opinions of a number of intelligent men, who have acted as supervising officers in the "Census, and-whose "opinions, the results of intimate experience, I have taken as to the diminution of infanticide and the care taken bf-female children. Several say that female children are treated well by all classes, that they are looked after as a source of income; others that female infanticide is a matter gone from even the memory of the people, and that female children are looked after better even than sons. There are however some suggestive qualifying remarks. One officer says: Indirect infanticide is not over yet another, an intelligent Hindu B. A.:- Infanticide has vanished, but female children are not so much loved as boys because boys are "'the props of a family; girls are its weakness,-causing expense and returning no income As I have remarked above, there is, I think, some, indication given in the statistics of the existence of a certain popular depreciation ofiemale child life." 711. Conclusionsastotheprevalence of infanticide. This last sentence appears to me exactly to express the existing state of affairs. That infanticide is practised at all generally I do not believe; that it Is habitual with- any class Idoubt; and if with any, it is I think only with some exceedingly limited sections of the community, such as perhaps the Bedi families of Gurdispur, and even there takes the form of intentional-neglect rather than actual murder. But there is not the slightest doubt that the life of a girl i s less valued and worse cared forthan that of a boy; chiefly indeed among the hypergamous classes who cannot find husbands for them, the higher castes of the eastern Panjifb who will not sell their daughters, and the Hindus who spend much money on their marriage and account it shameful to leave them Unmarried; but also in a less degree and as a relic of the old fighting days, and perhaps from tfoe contagion of Hindu ideas, among all other classes of the Panjdb people without distinction of race, religion, or locality.
+
+375

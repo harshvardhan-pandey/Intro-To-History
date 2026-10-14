@@ -1,0 +1,6211 @@
+Census of the Punjab 1881, Preface: Preface (raw)
+
+
+===== page 1 (cover, pdf-layer) =====
+This document was downloaded by: Aniket Alam (International Institute of Information Technology, Hyderabad)
+http://www.southasiaarchive.com/Content/sarf.100010/202789/001
+On: 09 Sep 2017 at 02:16:27
+Publisher: Taylor & Francis
+Informa Ltd Registered in England and Wales
+Registered Number: 1072954
+Registered Office: 5 Howick Place, London SW1P 1WG, UK
+Full terms and conditions of use: http://www.southasiaarchive.com/Terms-and-Conditions
+Taylor & Francis make every effort to ensure the accuracy of all the information (the “Content”) contained in our
+publications. However, Taylor & Francis, our agents, and our licensors make no representations or warranties
+whatsoever as to the accuracy, completeness, or suitability for any purpose of the Content. Any opinions and views
+expressed in this publication are the opinions and views of the authors, and are not the views of or endorsed by Taylor
+& Francis. The accuracy of the Content should not be relied upon and should be independently verified with primary
+sources of information. Taylor & Francis shall not be liable for any losses, actions, claims, proceedings, demands,
+costs, expenses, damages, and other liabilities whatsoever or howsoever caused arising directly or indirectly in
+connection with, in relation to or arising out of the use of the Content.
+
+
+
+===== page 2 (prose, pdf-layer) =====
+REPORT
+ON THE
+
+CENSUS OF
+
+THE PANJAB
+
+TAKEN ON THE
+
+,7TH
+
+OF FEBRUARY 1881.
+
+BY
+
+D E N Z I L CHARLES J E L F IBBETSON,
+OF HER MAJESTY'S BENGAL CIVIL SERVICE.
+••
+
+VOLUME
+
+I.
+
+T E X T ; AND A P P E N D I C E S
+
+C
+
+AND
+
+(SUPPLEMENTARY TABLES AND INSTRUCTIONS.)
+
+D.
+•
+
+F I N A L T A B L E S IN VOLUMES II AND III.
+
+CALCUTTA:
+PRINTED BY THE SUPERINTENDENT OF GOVERNMENT PRINTING, INDIA.
+1883.
+
+-
+
+-
+
+
+
+===== page 3 (prose, pdf-layer) =====
+PREFACE.
+T N writing the accompanying report on the Panjab Census of 1881, I have steadily kept two
+•*• main objects before me. Firstly, I have attempted to produce a work which shall be useful to District officers as a handbook of reference on all the Subjects dealt with in the Census
+Schedules, and which shall stand with regard to such subjects in a position somewhat similar
+to that occupied by the modern Settlement Report in respect of revenue matters.
+Secondly,
+I have endeavoured to record in some detail the experience gained at this Census, for guidance on the occasion of future enumerations. My pursuance of each of these objects has
+helped to swell the size of the report.
+It would have been easy to write a short notice of some of the more obvious conclusions
+to be drawn from the Census totals of the Province as a whole ; and such a notice would
+doubtless have technically sufficed as a report to Government upon the operations which I
+had superintended. But it would have been of small use for future reference, and would
+have served no purpose beyond that of furnishing the text for a Government resolution. A
+Census report is not meant merely for the information of the Secretariat ; it is intended to be
+constantly referred to in every office of the Province. T h e mere results would ill serve this
+end in the absence of an interpreter. It is of but small advantage lo east voluminous tables
+of naked figures at the heads of District officers, without at the same time explaining what
+they represent, which can be done by no one- but him who compiled them, and drawing from
+them the more important conclusions to which they lead, which few will draw but he whose
+special business it is to do so '.
+In the ordinary routine of district work, information is constantly needed regarding
+some feature or other of the society which we govern. That information often exists In print ;
+but in India libraries are few and books scarce; while where the latter are available, they are
+often too detailed or too learned (or the practical purposes of the District ollieor. It has been
+my endeavour to furnish such a sketch of the salient features of native society in the I'anjab
+as will often supply the immediate ived, and at the same time to indicate where, if anywhere, further details may be found. A Census report is not light reading; and men take il up,
+not to read it through, but lo obtain from it information on some definite point. It is therefore more important that it should be complete than that it should be brief, and so long
+as its arrangement directs the student at once to the place where he will find what In: wauls,
+without compelling him to wade through irrelevant matter, the fuller (he information which
+he there finds on the subject, the more valuable will the report be to him. 1 have therefore
+omitted nothing relevant that seemed to me to be interesting or useful, simply because it occupied spac
+T h e difficulty of an Indian C e n s u r r ' n S s m a l n , > ' f r o m lK0 ™"rces ; the infinite diversity of the material to be dealt with, a n T o u ? ^ - ) ^ 1 1 ' 1 1 - ' p r a n c e of that mat erial. Thepresent Census was, as regards ' h e Par-^h and in resp.'; o f i l s minuteness and accuracy
+of detail, practically a first v tperiment ; and one of its mosT :i !. ;LI;,''; r ( ' s u l t s has been 10
+show us where our chief difficulties lie, and how and why we have on i'h,.-; rjcca."1 frequently
+failed to overcome them. If the present Census had been one for all time, ','','".';•'
+more would have been needed than such a brief account of the operations as would have ev
+.
+n,
+plained to the student of the results how those results had been obtained. If, on the otlu,.,hand, a Census were of annual recurrence, an " office," with its permanent staff and trad-' 1
+tions, would have taken the place of the record of the experience which I have atlemp
+1
+Much of the length of the report is dye to tin-, e x c e p t i o n a l l y large n u m b e r of t h e ndrninisfrafivc units f.,f w | , ; f | , ,|,,,
+figures had to b e discussed
+( S e e section 929, page 468. ,* T h e N a t i v e S t a l e s took g r e a t pains with t hi C e n s u . . ; a n d , a p a r t !' ' n
+trinsic value of the results, it would have been ungracious to c'iscuss their figures less fully than our own.
+
+^i:",>''
+
+
+
+===== page 4 (prose, pdf-layer) =====
+to frame. But the operations will be repeated after intervals of ten years. It has therefore
+been my endeavour to record the experience now" gained in such detail as may enable us to
+avoid past errors on a future occasion, to point out every defect that the test of actual practice
+disclosed in the scheme, and to put forth every suggestion that my experience led me to
+think could be of use to my successor in 1891.
+Till now nothing of the sort has been attempted in the Panjab. The meagre report on
+the Census of 1868 affords no record of the experience of the past or suggestions for guidance in the future; while though Settlement reports and similar publications contain a vast
+mass of invaluable information regarding the people, it is scattered and fragmentary, and
+needed to be collected, compared, and consolidated. A Census recurs only after considerable
+intervals, and it will not be necessary on each subsequent occasion to rewrite the whole of the
+present report. Much will be a d d e d ; more will be corrected ; the new figures will be examined and compared with the present ones; the old conclusions will be modified, and new
+ones drawn. But the main groundwork of the report will stand unaltered.
+I have not absolutely confined myself in the following pages to facts and figures which
+will be immediately useful for t h e actual purposes of administration. I have not hesitated
+to enter occasionally into general discussions on certain subjects, such as religion and caste,
+and to express my own views on the matter. I venture to think that these digressions are
+not the least interesting portions of the volume ; and in a report which must of necessity
+consist for the most part of a dry discussion of figures, any passage of general interest is
+welcome, if only as a relief. But my chief object in entering upon these discussions has been,
+to draw the attention of my readers to the extraordinary interest of the material which lies in
+such abundance ready to the hand of all Indian officials, and which would, if collected and
+recorded, be of such immense value to students of sociology. Our ignorance of the customs
+and beliefs of the people among whom we dwell is surely in some respects a reproach to us ; for
+not only does that ignorance deprive European science of material which it greatly needs,
+but it also involves a distinct loss of administrative power to ourselves. And if aught that
+I have written in this report should incline any from among my readers to a study of the
+social and religious phasnomena by which they are surrounded, I at any rate shall be
+amply repaid for my labour.
+Moreover, Indian official literature is gradually gaining for itself students from beyond
+the limits of India, and European scholars are turning to it for the facts of which they find
+themselves in need! In his Village Communities
+(pages 34-5) Sir Henry Maine writes of
+Indian Settlement reports: " They constitute a whole literature of very great extent and
+" variety, and of the utmost value and instructiveness. I am afraid I must add that the
+" English reader, whose attention is not called to it by official duty, not unusually finds it
+" very unattractive or even repulsive. But the reason I believe to be, that the e l e m e n t —
+" knowledge which is the key to it has for the most part neve- u
+" all." I see no reason why an Indian report should o(
+b l e ; and I have ventured, here and th°-would perhaps be superfluous if ? J '
+T h e more v "1 1o "
+impre==
+
+
+
+===== page 5 (prose, pdf-layer) =====
+. . E.-ACE.
+
+to some parts at least of the Panjab. Yet I do not think that the uncertain value which
+attaches to the information that I have recorded renders that information less worthy of record.
+In matters such as are discussed in this report, the next best thing to having them put
+rightly is to have them put wrongly, if only the wrongness be an intelligent wrongness ; for
+so we stimulate inquiry and provoke criticism; and it is only by patient and wide-spread inquiry and incessant and minute criticism, that we can hope to arrive on these subjects at
+accurate information and sound generalisations. Nothing would be so welcome to me as to
+find the officers of the Province setting to work to correct and supplement the information
+given in my report; for the more holes'they will pick and the more publicly they will pick
+them, the faster shall we extend and improve our knowledge of the matters discussed \
+I need not apologise for the many and palpable defects of the report, so far as they are
+due to the haste with which all official publications have to be prepared. Pages which have
+been written against time in the first instance, which have been sent to press often without
+even the most cursory revision, and which, when once in type, the writer has not felt at liberty
+to improve save by the most trifling corrections, must not be judged by any literary standard.
+But I must, in justice to myself, be allowed to make one explanation which will account for
+much hurried and slovenly work that is only too apparent in the following pages. On the 13th
+of January 1883, I received orders from the Panjab Government to the effect that the report
+must be finished without fail by the end of the following February. When these orders reached
+me, I had completed only Chapters I, II, and IV, and the first two Parts of Chapter III ; while
+Part II of Chapter VI which deals with Pathans and Biloches, and the greater portion of
+Chapters XI and XII and of the first two Parts of Chapter XIII, were written in the rough,
+though exceedingly incomplete. Thus I had six weeks allowed me within which to fill in
+the lacunce in these last sections, to discuss increase and decrease of population, language,
+caste with the exception of Pathdns and Biloches, age, sex, and civil condition, occupations,
+education, and infirmities, and to summarise the results of our Census experience. The portion
+of the report which was wholly written within these six weeks comprises some 260 pages of
+print. It is hardly to be wondered that my treatment of these subjects is hasty and imperfect.
+My own feeling on looking back, is one of surprise that I accomplished the task after any
+fashion whatever. But on the 26th of February the MS. of my report was completely ready
+for press, and has not been touched since then. The press has been kept fully supplied with
+copy from the end of October 1882; and the subsequent delay is wholly due to the .difficulty
+experienced in getting the report printed and published.
+I need hardly say how largely I am indebted to others for both facts and ideas. The
+greater part of the information contained in the report has been either taken from scattered
+publications and from district Settlement or Census Reports, or furnished me by correspondents.
+I owe much to Mr. Wilson's Code of Tribal Custom in Sirsa and to Mr. Barkley's notes on the
+Jalandhar district, both of which the writers placed in my hands in MS., and to Mr. Tupper's
+work on Panjab Customary Law ; while every chapter of the report attests my obligations to
+Mr. Alexr"Anderson"'for the prom"ptr~3md_complete manner in which he answered my numerous
+c
+inquiries about, the peculiar and interest'which he was in charge. In one respect
+I was singularly ill fitteujor the f
+"ne; for practically speaking my whole
+Indian service had been confined to a single district (Kaii.il). which does not even lie in the
+Panjab proper. Thus I have been throughout in the greatest danger of wrouj,-., -^tending to
+the Province as a whole, knowledge acquired in a small and very special portion of it. , l n
+hardly hope that I have altogether escaped this pitfall; but that I have not fallen into u irn, ,
+frequently, is wholly due to the invaluable assistance rendered me by Messrs. Alex. Anderson,
+Coldstream, Douie^ O'Brien, Steedman, Thomson, and Wilson. These gentlemen have carefully
+read the proofs of the report as they issued from the press ; and their criticisms have enabled
+me to correct many faults and -errors, and to add much that is valuable. I cannot express too
+1 I would suggest the pages of Panjib Notes and Queries, a small periodical just started under the Editorship of Captain
+o£ AmbSla, as a convenient medium for discussion.
+
+3
+
+Temrle
+
+
+
+===== page 6 (prose, pdf-layer) =====
+PREFACE.
+
+strongly my obligation to them for undertaking and carrying through in their hardly-earned
+leisure, so tedious and uninteresting a task. My warmest t h a n k s are also due to Messrs.
+Cunningham, Douie, and Merk for valuable help unsparingly given on all points relating to the
+frontier tribes ; to Major Plowden for his careful examination of the sections on the Pathans
+and their language ; to Mr. Christie for his copious and suggestive annotation of my discussion of the vagrant and criminal c l a s s e s ; to Mr. T u p p e r for much valuable help given in the
+earlier stages of the o p e r a t i o n s ; and to Dr. Dickson and the Rev. Mr. Wherry for the personal
+attention they most kindly bestowed on the C e n s u s printing, without which I should scarcely
+have succeeded in getting the work done. But these are only a few a m o n g the many who
+have helped me. I applied for assistance to many Officers of many Departments, and to none
+in vain ; and it is to the help thus received by me, t h a t whatever value my report may be found
+to possess is mainly due.
+My warmest acknowledgments are due to Mr. W . C. Plowden, Commissioner of Census,
+for his ever ready help and counsel, for the patient consideration with which he listened to my
+difficulties and suggestions, and for the kind anxiety which he evinced from first to last to do
+anything and everything that might make m a t t e r s easierfor me, so far as the unity of the Imperial scheme permitted.
+Finally, I would express my grateful sense of the courtesy and consideration which 1 experienced at the hands of district officers throughout the operations. My position as Superintendent of the Census was one of some d e l i c a c y ; for it obliged me to inspect, criticise, and
+report on the work of officers much senior to myself. T h a t my relations with those olVn i r were throughout of the most pleasant and cordial nature, is due to a good-feeling on their p a n
+for which I am indebted to them.
+DEXZIL
+SIMLA ;
+
+The joth August
+
+iSSj.
+
+IBBETSOX
+
+
+
+===== page 7 (prose, tesseract) =====
+TABLE OF CONTENTS.—Vou. I.
+—~.
+TEXT OF REPORT, SUPPLEMENTARY TABLES, AND INSTRUCTIONS.
+ee        a
+S                                                                                                                 |      Pages
+8                        Book I .| The Results of the Census. . . . |     1—418
+=                           » II .| The Operations of the Census. . .  .;/419—489
+5                                    .
+:                       Appendix C.;Supplementary Tables... 6 ww, |491-—519
+2                       ”     D.| Instructions for the Census.  .  . «6 521-545
+2                                                  Note.—Appendices A and B (Final Tables for British Territory and Native |
+g                                                              States) will be found in Volumes IJ and III respectively.
+§
+ES                                                                       ——
+E                                              - BOOK L—THE RESULTS OF THE CENSUS.
+2                       Chapter     1      .| Introductory .     .     :     .     :     :     .     .     :     |         I-15
+§                                                 Part     {.~-Brief Description of the Province.      :      :      |         I-79
+8                              .                   ”      If.—Short Account of the Census Operations     .     “|         8—15
+£                          ”       183      . | The Distribution of the People       .     :     .     .     .     “|        16—47
+=                                                     Part. _1.—Distribution over Towns and Villages.      .      .          16-27
+2                                  :                ”      i—      »      among Districts and States      :      !        28—~31
+2                                          :     oy     —- ,,      over Area.     .     .     :     .     il       32—39
+2                                                   n     IV      ”      among Houses and Families      :      |        40—47
+z                            "      I      _. | Fluctuations of Population      ‘      .      .      :      .      :      ‘|        48—9g
+2                                             Part 1.—Historical Retrospect .     .     :     .     .     |       48—~57
+€                                               ”      Il.—Migrations of the People — .     .     .     .     . |       58—86
+=                                                 ”     {II.—Increase and Decrease of Population.     .     .         87~99
+Ee                          ”      IV      .| The Religions of the People.     .     .     .     .     .     .        100—~—154
+2                                         Part    [.—Introductory and Comparative   .     .     .     .       100—110
+3                                               ”     Il.—The Hindus of the Panjdb.     .     .     .     ‘|       TTI125
+&                                                 ”     IlI.—The Buddhists _,,      woo.     .     .      .      .        126-129
+=                                                   ”      IV.—The Jains       ”      yoo      .      .      .      . |       130-133
+3                                               ”      V.—The Sikhs      ”      noo.     .     .     .     . |       134—141
+g                                            n    Vi—The Musalmans ,,     noo.     .     .     .     .       142—-150
+§                                                 »  _WIl.—The Christians ,,      yoo     :     .     .     .        151152
+8                                                 » VIIf—The Impure and Outcast Tribes .     .     .      .        153-154
+”       Vv      .| The Languages of the People .     :     .     .     :     .     .        15517
+Part     ],—Introductory and Comparative.      .      .      .        1§5~—160
+”     Il.—The several Languages of the Panjab.     .     |      161—167
+”    \1].—Comparative Sketch of Hindi, Panjabi, and Sindhi . |      168—171
+”      VI      . | The Races, Castes, and Tribes of the People     .     .     .     .       172—341
+Pact    I.—Caste in the Panjab.     .     .     .     .     . |      {72—1g0
+"     I].—The Biloch, Pathdn, and Allied Races.     :     ra]      1g1—218
+_ sx - JUL—The Jat, Réipst, and Allied Castes     .     .     ‘|      219—252
+7     ”     1V.—Minor Land-owning and Agricuttural Castes  :     .        253—278
+”     V.—Religious, Professional, Mercantile, and Misceitanc: |
+.                   ous Castes. ew BPO 304
+”    Vi.—Vagrant, Menial, and Artisan Castes.     .     ij      305—341
+»     Vi       .| Age, Sex, and Civil Condition .     .     .     .     .     :     “|      342-375
+Part     [.—The Ages of the People    :     :     :     .     am      342—354
+”      I{.—The Civil Condition of the People      .     :     a      355—366
+”     Il].~—-The Proportions of the Sexes     .      .      .      .!       367—375
+"     mM      .| The Occupations of the People .     .     .     ‘     :     .     vi      370—400
+Part     I1—General and Comparative.     .     :     .     :        375-301
+. yy: 4L—Detailed Notes on the several Groups of Occupations!       392— 400
+a     IX      . | Education in the Panjab .     .     .     .     :     .     .     !      40I—407
+"       x      . | Insanity, Blindness, Deaf-Dumbness, and Leprosy     .     .     .!      408—418
+:       ;                                                   }
+
+
+[original PDF text layer]
+T A B L E O F • ' C O N T E N T S - V O L . I.
+: TEXT OF REPORT, SUPPLEMENTARY TABLES, AND INSTRUCTIONS.
+-
+
+,
+
+Pages
+
+i—418
+Book I
+. The Results of the Census
+n
+419—489
+The
+Operations
+of
+the
+Census
+.
+.
+.
+.
+".'».
+.
+•
+491—519
+Appendix C. Supplementary Tables . . .
+521—545
+Instructions
+for
+the
+Census.
+.
+.
+.
+„
+D.
+Note.—Appendices A and B (Final Tables for. British Territory and Native
+States) will be found in Volumes II and III respectively.
+
+BOOK I.-THE RESULTS OF THE CENSUS.
+Chapter
+
+I
+Part
+I.—Brief Description of the Province .
+,
+„
+II.—Short Account of the Census Operations
+The Distribution of the People
+.
+.
+.
+.
+Part_.
+I.—Distribution over Towns and Villages ,
+,,
+II.—.
+„
+among Districts and States
+
+II
+
+.
+
+.
+
+.
+
+.
+
+.
+
+Part
+I.—Introductory and Comparative
+.
+.
+,}
+II.—The Hindus of the Panjib
+.
+.
+.
+III.—The Buddhists „
+„
+n.
+„
+IV,—The Jains
+,,
+.
+.
+.
+.
+„
+V.—The Sikhs .
+„
+„
+„
+VI,—The Musalmans ,,
+,
+,
+.
+.
+.
+„
+VII.— The Christians „
+„
+„ VIII.—The Impure and Outcast Tribes
+.
+.
+
+.
+.
+
+.
+.
+
+,,
+
+IV.—
+
+„
+
+,,
+,,
+
+II.—Migrations of the People
+.
+.
+III.—Increase and Decrease of Population
+
+'—15
+i _
+7
+8-15
+16—47
+16—27
+28—31
+32—39
+40—47
+4S—99
+48-57
+58-86
+87-99
+100—154
+100—no
+111—125
+126—129
+130— ! 33
+134—141
+142—150
+I5 1 —'52
+153—'54
+•55—'7 1 155—160
+161 —167
+168—171
+172—341
+172—190
+191—218
+219—252
+253—278
+
+among Houses and Families
+
+»i
+
+IV
+
+'
+
+'
+
+•
+
+.
+
+.
+.
+
+.
+
+.
+
+.
+
+v
+
+ii
+
+, „
+
+Part
+I.—Introductory and Comparative
+.
+.
+.
+.
+,,"
+II.—The several Languages of the Panjab
+„
+III.—Comparative Sketch of Hindi, Panjabi, and Sindhi .
+The Races, Castes, and Tribes of the People
+.
+.
+.
+.
+
+VI
+
+„
+11.—The Biloch, Pathan, and Allied Races .
+_ " \ . r - • JIL—TheJat. .RaiEui. aalAUied Castes
+'„
+IV.—Minor Land-owning and AgriailteraLQastes .
+„
+V.—Religious, Professional, Mercantile, and Mi~sceiten€it
+
+: „'•"
+
+,.
+
+VI.—Vagrant, Menial, and Artisan Castes
+
+VII .
+
+VIII
+
+Part
+I.—The Ages of the People
+.
+,,
+II.—The Civil Condition of the People
+.
+.
+.
+„
+III.—The Proportions of the Sexes
+.
+.
+.
+.
+.
+.
+-... The Occupations of the People . . .
+Part
+I.—General and Comparative
+.
+.
+.
+.
+.
+.;, •'- II.—Detailed Notes on the several Groups of Occupations
+
+'-.•--„ •;
+ix
+' - . ; , ; • : r - . X . . : :• . Insanity, Blindness, Deaf-Dumbness, and Leprosy
+..
+
+' : - . - • . •
+
+• , - ; , . , - • : . .
+
+..
+
+.
+
+' " " 370—304
+305—341
+342—375
+342—354
+355—366
+367—375
+376—400
+376 — 391
+392—400
+401—407
+408—418
+i
+
+
+
+===== page 8 (prose, tesseract) =====
+{
+TABLE OF CONTENTS—VOL. [.-=TEXT OF REPORT, &o.
+|                                                                             Pages
+|BOOK H.—THE OPERATIONS OF THE CENSUS.
+Chapter XI      | The Census of the Province     .     .     .     ’     .     .     .       42I—447
+i Part     [L—Preliminary Operations     .     .     .     .     .       421—435
+|    ”     I—The Enumeration of the People .     .     .     .      4360—440
+|     ”     III.—Special Measures     .     soe     .     .     .       441447
+»     XII      ., The Preparation of the Figures .     .     .     .     .     .     .       448 —470
+|   Part    I.—Abstracting the Figures    .     .    .     .    .      448—454
+|    ”     Il.—Tabulation of the Figures.     .     :     .     .       455—463
+|     ”     I1].—Compilation of the Figures .     .     .     .     .       464—470
+» = ADI      . | Minor Points and Suggestions.     .     .     .     .     .     .       4714389
+‘Part     I.—Subsidiary Matters.     .     .     .     .     .       471—=480
+i                                                ”      1I.—Census in Native States     :     :     .     .     .       481—482
+S                                                    ”     Ift.--Difficulties and Suggestions .      .      .      .      .       483—487
+N                                                  ”     IV.—The Last .     .     .     .     :     .     .     .       488—48g
+z                   .       Appendix C        .| Supplementary Tables.      .      .      .      .      .      .      .       49I—519
+5                                hn      D        . | Instructions for the Census      ‘      .      .      :      .      .      .        §21— 545
+3                        a See
+3
+8                                                               ,                                                                          .
+5
+ao
+3
+=
+8
+3
+2
+3
+s
+ral
+2
+2
+2
+3
+8
+2
+8
+§
+<
+£
+<
+z
+3                                                               Ee
+3
+3
+Z
+—)                                                        .
+
+
+[original PDF text layer]
+I
+•{ABLE OF CONTENTS—VOL. I.—TEXT OF REPORT, &C.
+
+Pages
+
+BOOK I I --THE OPERATIONS OF THE CENSUS.
+Chapter
+
+XI
+
+XII
+
+XIII
+
+Appendix C
+» D
+
+The Census of the Province
+.
+.
+.
+Part
+I ,—Preliminary Operations
+I I , —The Enumeration of the People
+III. —Special Measures
+The Preparation of the Figures ,
+Part
+I ,—Abstracting the Figures
+I I , —Tabulation of the Figures
+„
+HI. —Compilation of the Figures .
+Minor Points and Suggestions .
+Part
+I. —Subsidiary Matters
+11. —Census in Native States
+„
+in. —Difficulties and Suggestions .
+IV. —The Last
+.
+.
+.
+.
+Supplementary
+Tables
+.
+.
+.
+.
+,
+Instructions for the Census
+.
+.
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+4 2 1 - -447
+4 2 1 - -435
+43°- -440
+441- -447
+448--470
+448--454
+455--463
+464-- 4 7 °
+471--489
+471--480
+481--482
+483--487
+488-- 4 8 9
+491-- 5 ' 9
+531-- 5 4 5
+
+
+
+===== page 9 (prose+table, pdf-layer) =====
+TABLE O F CONTENTS.
+BOOK L-THE RESULTS OF THE CENSUS.
+CHAPTER I.-INTR0DUCT0RY.
+PART I.—BRIEF DESCRIPTION OF THE PROVINCE.
+
+Ethnography of Eastern Plains
+The Western Plains
+Natural divisions of Western Plains
+Ethnography of Western Plains
+The Salt-Range Tract
+'Ethnography of Salt-Range Tract .
+Summary of the above
+
+Historical and political importance of the Panjab
+Interest of the Panjab to the Ethnologist
+„
+„ „
+„
+>r i> Sociologist
+Boundaries and administrative divisions
+The Himalayan Tract
+„ Sub-montane „
+.
+.
+.
+„ Eastern Plains .
+.
+.
+.
+Physical Divisions of Eastern Plains
+
+PART II.—SHORT ACCOUNT OF THE CENSUS OPERATIONS.
+8
+4i The Comedy of " C e n s u s "
+42 The compilation of the figures .
+8
+8
+44 The Census in Native States
+.
+.
+.
+.
+8
+45 Accuracy of the results
+9
+4» The cost of the Census, direct and indirect
+10
+.
+.
+.
+.
+49 Answer to criticisms .
+
+Previous Enumerations of the people
+General outline of the scheme of operations
+Demarcation of Census Blocks
+Numbering of houses
+.
+.
+.
+.
+Selection of agency
+The preliminary record
+.
+.
+.
+.
+The Census itself
+.
+.
+.
+.
+. i
+The attitude of the people
+
+IO
+II
+
+Value of the results
+.
+.
+.
+.
+53 Outline of the general scheme of the Report
+
+52
+
+*3
+14
+14
+
+CHAPTER II.-THE DISTRIBUTION OF THE PEOPLE.
+PART I.—DISTRIBUTION OVER TOWNS AND VILLAGES.
+Introductory
+Meaning and value of the figures
+General Abstract
+.
+.
+.
+.
+.
+.
+Distinction between town and village
+Significance of the "village" unit
+Distribution over villages and towns grouped
+according to size
+.
+.
+.
+.
+.
+.
+Figures for England and the Panjab compared
+Average population per village
+Conditions which determine the size of villages .
+
+73 Figures for Indian Provinces compared
+74 Proportions of urban and rural population in
+
+16
+16
+17
+17
+19
+
+75 Figures for Indian Provinces compared
+70 Proportion of urban and rural population for
+
+19
+21
+
+77 Tendency of strangers- to collect in the towns
+7S Proportions of urban and rural population for
+
+each district
+
+24
+25
+
+each religion
+each sex
+
+- 21
+
+,
+
+22
+
+PART II.—DISTRIBUTION AMONG DISTRICTS AND STATES.
+Distribution of the population of the Province
+by districts and states .
+.
+.
+.
+.
+Distribution of the population of British Territory
+by districts
+,
+
+Indian charges
+Kingdoms
+
+compared
+
+with
+
+European
+
+PART III.—DISTRIBUTION OVER AREA.
+Density of the population
+„
+„ rural population
+Figures for Indian Provinces compared .
+Conditions which determine density of population
+
+District figures examined
+.
+Figures for Native States
+.
+.
+.
+.
+Distribution of population over culturable and
+cultivated areas
+.
+.
+.
+. . .
+Distribution of villages over area
+
+35
+36
+36
+33
+
+PART IV.-DlSTRIBUTION AMONG HOUSES AND FAMILIES,
+Significance of " house " statistics
+Figures discussed
+.
+.
+.
+.
+.
+Conditions which determine the distribution by
+houses
+.
+.
+.
+.
+.
+.
+102 Unoccupied houses
+104. The confocal family
+106 The proprietary group
+
+97
+99
+100
+
+108
+109
+
+no
+lit
+
+The cultivating association
+.
+The joint family, the house-community, and
+the village-community
+.
+Figures discussed
+The Tibetan family in Spiti
+.
+The family in Towns
+.
+.
+,
+.
+,
+Tendency towards severalty
+.
+
+4+
+45
+46
+46
+46
+
+
+
+[tesseract OCR of this page]
+————__-+—__-—
+CHAPTER L-—INTRODUCTORY.
+PART L—BRIEF DESCRIPTION OF THE PROVINCE.
+5                   Para.                                         Page. |] Para.                                        | Paye.
+3          |    | |
+8                            1 | Historical and political importance of the Panjab      I      14   Ethnography of Eastern Plains      see      3
+3                         2 | Interest of the Panjab to the Ethnologist .    .     I      18 | The Western Plains      .    .    .    .    .     4
+=                    3    >. wo» ow oo, Sociologist «   .    2    20 | Natural divisions of Western Plains    .   .    5
+&                             4 | Boundaries and administrative divisions .     .      2      21   Eabnography of Western Plains     .     .     .      5
+2                               6 | The Himalayan Tract     .     *     .     .     .       2       22 | The Salt-Range Tract     .     .     .     :     .       5
+a                        8| ,, Sub-montane ,,     .    .    .    .    .     3     24   ethnography of Salt-Range Tract .    .    .     6
+sg                      9| » Eastern Plains.    see    * o     3     26 | Summary of the above.    . oe    .    .     6
+5                           10 | Physical Divisions of Eastern Plains      .      3
+g                                                                                ——
+5                                      PART II.—SHORT ACCOUNT OF THE CENSUS OPERATIONS.
+ES
+aa                            27 {| Previous Enumerations of the people      rs      8      ar | The Comedy of “Census”      see aE
+3                           28 Genera! outline of the scheme of operations.      8      42 | The compilation of the figures .     .     .     .     it
+xe}                          2g | Demarcation of Census Blccks      .    .    .      8     44 | The Census in Native States.     :     .     |
+£                         30 | Numbering of houses.     see     8     45 | Accuracy of the results. 6 ww eft
+3                           32 | Selection of agency .     .     .     .     .     n      9      48 | The cost of the Census, direct and indirect     “| 13
+z                          36 |The preliminary record.    .    .    .    .     10     49 | Answer tocriticisms .     :    .     .     :    .     14
+5                               39 | The Census itself     .     .     .     .     ‘     .      10      52 | Value of the results        .     .     .     :      og
+=                            40 | The attitude of the people      .     .     .     .     Ir      53 | Outline of the general scheme of the Report. |    Ig
+S
+S
+2
+2                                  CHAPTER II.—THE DISTRIBUTION OF THE PEOPLE.
+=                                                                                 —_--—
+2                                       PART I.—DISTRIBUTION OVER TOWNS AND VILLAGES.
+5                             54 | Introductory .     errs     oe     16      73 | Figures for Indian Provinces compared.     wh 23
+=                         55 | Meaning and value of the figures.    7     16     74 | Proportions of urban and rural population in /
+E                           60 ) General Abstract.     .     -     .     .    .     17             each district.    .     .     :     .     :     .| 24
+rd                             6t | Distinction between town and village      .     .     17      75 | Figures fur Indian Provinces compared.     -| 25
+=                          65 | Significance of the ‘‘village” unit.     .     .     19     76 | Proportion of urban and rural population for
+4                     67 | Distribution over villages and towns grouped               each religion .    .   .   :    :    :    :    25
+<                         according to size.   .   .   .   +   .    19    77 | Tendency of strangers. to collect in the towns    26
+B                         68 | Figures for England and the Panjéb compared    at      78 | Proportions of urban and rural population for |
+z                               zo | Average population per village       .     .     .     2              each sex .     .     .     .     .     .     ’     +l 26
+z                             7t | Conditions which determine the size of villages .     22                                                               |
+§                                                                                                   ——
+S
+S                                    PART II.—DISTRIBUTION AMONG DISTRICTS AND STATES.
+79 | Distribution of the population of the Province            81 | Indian charges compared with European!
+|   by districts and states 2.  . 2.     .     28             Kingdoms 2.     .     .     :     :     -) 30
+80 | Distribution of the population of British Territory,                                                                                        |
+| bydistricts . . 2. .     zo     29
+PART III.—DISTRIBUTION OVER AREA,
+83 | Density of the population. .  .    oe    32     90 | District figures examined      .     ‘    :     :    a5
+85:    » oo ural Population   .    .    .    .    33     93 | Figures for Native States      :    .    :    -| 36
+86 | Figures for Indian Provinces compared .     «| 33      94 | Distribution of population over culturable and |
+87 | Conditions which determine density of popula-                     cultivated areas.     :     .     :     :     36
+tion      :     .     .     .     .     .     oo.     ww      96 | Distribution of villages over area.     :     .     38
+PART IV.—DISTRIBUTION AMONG HOUSES AND FAMILIES,
+97 \ Significance of “house” Statistics .  . «| 40 f} 108 | The cultivating association      see      “| ay
+99 | Figures discussed .  .     ~ 4 | 40     tog | The joint family, the house-community, and
+100 | Conditions which determine the distribution by                    the village-community .     oe oe     +i oa
+| “houses.     .     .    .     .     .     :     .    4t     tro } Figures discussed.     .     :     .     .     |    45
+102 | Unoccupied houses.     .     .     .     .     .     42     t1t | The Tibetan family in Spiti .     .     :     -} 46
+104 | The confocal family .    .    .    .    .    .    42    112 | The family in Towns     .    .    .    .    +) 46
+106 | The proprietary group     .     .     .     .     .     43     113 | Tendency towards severalty —-     :     :     ‘|    46
+
+
+===== page 10 (prose, tesseract) =====
+TABLE OF CONTENTS,
+a
+Para,                                     | Page. { Pisa, |                                     i Page.
+CHAPTER IHIL—FLUCTUATIONS OF POPULATION.
+PART L—HISTORICAL RETROSPECT.
+Tig  General tate of increase of population .     .     43     125 | Sikh rule in the Central Districts.     .     «| §2
+115 | The Panjab during the 18th century ss    .    49     326 | SAwan Mal’s administration —.     .     .     «| 52
+ms] ,,     » from 1800 A.D. to annexation     .    49     127 | The Panjab under Engtish rule     :     :     :     53
+119 | State of the Dethi Territory at annexation     .     50     128 | Principal events since annexation.     :     -| 54
+120 | Sikh rule in the Cis-Satluj States.     .     .     50     12g | Progress of the Province since annexation      : |    54
+izr | The condition of the Hill Tracts     .     .     .     50     130 | Annual chronicle     .     :     :     :     .     :     55
+122 | Sikh rule on the frontier        .     .     .     .     5!     331 | Contrast between the two Inter-Census periods; 56
+124 | The state of the Cis-Indus and Salt-range Tracts] 52                                                                         ;
+5                                                                                           —_——__—
+=                                                     PART II.—MIGRATIONS OF THE PEOPLE.
+=                                    133 | The Tablesand figures . .     oe     58     157 | Migration to and from the various States of the |
+5                                  134 | The several types of migration .    .    é    .    58                                  Eastern Plains .    oon
+8                                    136 | Reciprocal migration    .    oe     :     59     159       ”»      »»     » Hill States.     .     2! 93
+2                          138 | Extra-Provincial migration —.   .   .   .   59   160     »    oe   » British Districts.   :    74
+&                          139 | Immigration from outside India   - 8   62   161 | Conditions which determine the proportion of
+g                                    142 |    Lo,      »  Afghanistan   cot     . 4     63            indigenous population .     :     :     :     .     74
+5                              145 | Emigration into the Bombay Presidency     .    64    164 | Effect of density of population upon migration} 77
+>                                   147 | Migration to and from Rajpritsna   soe    .    65    166 | Gain and Loss by migration.     .     .     .     73
+z                                    149 |      »     » 9» 9 the NW. Provinces.     66     167 | Concentration of Population in the  larger
+e                                 151 , Immigration from Kashmir    oe    .    .    638           Towns .    -    .    :    .    .    :    .     78
+3                                    153 | Figures for intra-Provincial details . . = .| 69 ff 170 | Tendency of the Rural! Population towards Dis-
+=                                  155 | Migration between British Territory and Native                 persion. . we,     so. 99
+5                                          States. 0. ew eee ee 0 87 | General Sketch of the Movements of the Panjab
+2                                 156 | Migration to and from Bahawalpur. 6,     7°           Population    8    .    see    .     19
+:                                                                                           a
+a
+c                                                                 PART III.—INCREASE AND DECREASE OF POPULATION.
+&                                              7
+S                                  176 | Tables end Figures .    .    .     er    87     186 | Increase since 1855.     .     .     .     .     +} 92
+E                                    178 | Increase due to greater accuracy of enume-            18S      ”       » 1868, Western Districts .     .     o4
+2                                        | ration    .     .     .     .     :     .     .     .     87     189      ”       » Eastern      ”       .     .     98
+S                                    179 | The proportion of the sexes a test of accuracy .     83     191 | Increase and decrease in the population of
+2                                    181 | Discrimination of that portion of the increase                   towns.     oo.     .     :     :     .     :     2)
+2                                         due to migration. .     oe     oo.    :     89     tg2 | Future increase and decrease of population     07
+2                                 183 | Examination of the figures     » oe ef go
+=                          185 | Effect of density of population upon increase
+g                                          anddecrease . » . «© «© «+ «| 92
+2
+<
+5                                                                                       ee
+=
+—
+s                                                             CHAPTER IV.--THE RELIGIONS OF THE PEOPLE.
+g                                                                                          —_—_—
+<                                                 PART I.—INTRODUCTORY AND COMPARATIVE.
+z                                    193 | Introductory and Figures, —.     :     + «f 100 ff 202 | The effect of Islam upon the character of its {ol-
+g                              144 | Bibliography.    .    :    .    .    .    «| 100          lowers.    se    .    .    .    .    2 198
+2                          105 ; Indeterminate nature of Panjab religions    +] 100   203 | Distribution of the several religions by Pro-
+s                                     196 | The Census definition of Hindu     .     :     «| tor            vinces.     .     .     .     :     :     .     ey
+3                                   198 | External characteristics of the several religions    102     204 | Relative distribution of the several religions by
+19y | The effect of Hinduism upon the character of              districts.    .    :    .    .    .    .    2) aed
+| its followers |.    .    .    .    .    .    +} 103    205 | Distribution between towns and villages .    eee)
+200 j The effect of Buddhism upon the character of          206 | Local distribution of Hindus and Musalmans     108
+its followers.    .     .    .    .    .     +} 103    207 | Distribution of each religion by caste     :     2 1?
+201 | The effect of Sikhism upon the character of its          208 | Relative progress of the several religions .    of 168
+| followers .     .     . 6     .     .    .     «| 103
+PART II.—THE HINDUS OF THE PANJAB.
+210 | The elasticity of Hinduism     .     :     .     «| oun     233 } Tree and animal worship       .          .     .oonts
+211 | Brahminism, the distinguishing feature of Hin-           234 | Agricultural superstitions      :     :     :     eh 1S
+{ duism   .    .    .    .    .    .    .    :   it    235 | Fasts and Festivals.    .    .    .    .    .   yo
+214 | Modern Hinduism defined     .    .    .    «{ 112    236 | Hindu Priests and Levites     :    :    :    Ts)
+215 | The Pantheon of the Hindu peasant .    .    +f 113    237 | Hinduism in the hills      :    .    .     :     Ne
+216 The godlings of the villages     .     .     .     o| 113     239      ”      on the frontier.     :     .     .     wots
+220 | The worship of the sainted dead     .     .     «| 15 f} 242 | Hindu sects     .     .     .     - oe     :     efootes
+226        ”      ”    malevolent dead .    .    .   116    246 | Concluding Remarks     .    .    .    .    .    rey
+228 | Divination, Possession, Exorcism, and Charms    117    247 | Distribution of Hindus by locality .     :     .    leg
+230 ; Minor superstitions .    .    .    .    .    are ets)    248        »           »    according to caste     :    125
+PART I1].—THE BUDDHISTS OF THE PANJAB.
+249 { Rise of Buddhism.    .    .    .    .    «| 126    252 | The Vamaic system.    :    :    :    .    + 027
+250 | Buddhism, as it is in the Panjab    .    :    +} 126    253 | The Hindu-Buddhists of LAhul      .     :      . ies
+I.
+iv
+
+
+[original PDF text layer]
+TABLE
+
+OF CONTENTS.
+
+1 Page. II P;.fa. 1
+
+Para,
+
+Pag*.
+
+CHAPTER III.-FLl CTUATKNIS OF POPULATION.
+PART I.— HISTORICAL RETROSPECT.
+U4
+"5
+118
+119
+120
+121
+122
+124
+
+G e n e r a l r a t e of i n c r e a s e of p o p u l a t i o n
+T h e P a n j a b d u r i n g t h e 18th c e n t u r y
+„
+„
+from 1800 A . D . to a n n e x a t i o n
+S t a t e of t h e D e l h i T e r r i t o r y at a n n e x a t i o n
+S i k h rule in t h e Cis-Satluj S t a t e s
+T h e c o n d i t i o n of t h e H i l l T r a c t s
+S i k h rule on t h e frontier
+. . . . .
+T h e s t a t e of t h e C i s - I n d u s a n d S a l t - r a n g e T r a c t s
+
+43
+
+49
+49
+50
+50
+50
+5i
+52
+
+125
+126
+127
+128
+129
+130
+•31
+
+S i k h rule in t h e C e n t r a l D i s t r i c t s
+Sawan Mai's administration
+.
+.
+.
+T h e P a n j a b u n d e r E n g l i s h rule
+P r i n c i p a l e v e n t s since a n n e x a t i o n
+P r o g r e s s of the P r o v i n c e since a n n e x a t i o n
+
+52
+52
+53
+54
+54
+55
+56
+
+.
+
+C o n t r a s t b e t w e e n t h e two I n t e r - C e n s u s periods
+
+PART II.—MIGRATIONS OF THE PEOPLE.
+'33
+134
+136
+138
+139
+142
+
+T h e several t y p e s of m i g r a t i o n
+
+.
+
+149
+I I
+5
+153
+155
+
+Extra-Provincial migration
+.
+.
+.
+.
+I m m i g r a t i o n from o u t s i d e I n d i a
+„
+„ Afghanistan
+.
+.
+*
+Emigration into the Bombay Presidency
+M i g r a t i o n to a n d from R a j p u t a n a
+„
+„ „
+„
+the N . - W . Provinces
+I m m i g r a t i o n from K a s h m i r
+.
+.
+.
+.
+F i g u r e s for i n t r a - P r o v i n c i a l details
+.
+M i g r a t i o n between British T e r r i t o r y a n d N a t i v e
+
+136
+
+M i g r a t i o n to a n d from B a h a w a i p u r .
+
+us
+147
+
+53
+58
+59
+59
+62
+63
+64
+65
+66
+68
+69
+70
+70
+
+'59
+160
+161
+
+M i g r a t i o n to a n d from t h e various S t a t e s of t h e
+Eastern Plains .
+„ „
+„ Hill S t a t e s
+.
+„
+„ „
+„ British D i s t r i c t s
+.
+C o n d i t i o n s which d e t e r m i n e t h e p r o p o r t i o n of
+
+164
+166
+167
+
+Effect of d e n s i t y of population upon m i g r a t i o n
+G a i n a n d Loss by m i g r a t i o n
+.
+.
+.
+.
+C o n c e n t r a t i o n of P o p u l a t i o n in the l a r g e r
+
+170
+
+T e n d e n c y of the R u r a l P o p u l a t i o n t o w a r d s D i s persion
+.
+.
+.
+.
+.
+.
+.
+.
+G e n e r a l S k e t c h of the M o v e m e n t s of the P a n j a b
+
+157
+
+•71
+
+7'
+73
+74
+74
+77
+73
+73
+79
+79
+
+PART III.—INCREASE AND DECRE ASE OF POPULATION.
+176
+178
+179
+1S1
+•83
+iSs
+
+87
+Increase due to greater accuracy
+
+of
+
+enume-
+
+T h e p r o p o r t i o n of t h e sexes a test of a c c u r a c y .
+D i s c r i m i n a t i o n of t h a t p o r t i o n of the i n c r e a s e
+E x a m i n a t i o n of the
+figures
+.
+.
+.
+.
+Effect of d e n s i t y of p o p u l a t i o n u p o n i n c r e a s e
+
+87
+88
+89
+90
+
+186
+iSS
+189
+191
+
+„ 1S6S, W e s t e r n D i s t r i c t s
+.
+„
+„
+.,
+Eastern
+,,
+I n c r e a s e a n d d e c r e a s e in the p o p u l a t i o n
+
+192
+
+F u t u r e increase a n d d e c r e a s e of p o p u l a t i o n
+
+92
+94
+95
+
+of
+
+96
+97
+
+92
+
+CHAPTER IV.-THE RELIGION S OF THE PEOPLE.
+PART I.—INTROI)UCTORY AN } COMPARATIVE.
+193 1 I n t r o d u c t o r y a n d F i g u r e s
+195 j I n d e t e r m i n a t e n a t u r e of P a n j a b r e l i g i o n s
+196 T h e C e n s u s definition of H i n d u
+19S E x t e r n a l c h a r a c t e r i s t i c s of the s e v e r a l religions
+' 9 9 T h e effect of H i n d u i s m u p o n t h e c h a r a c t e r of
+200
+
+T h e effect of B u d d h i s m u p o n t h e c h a r a c t e r of
+
+201
+
+T h e effect of S i k h i s m u p o n t h e c h a r a c t e r of its
+
+too
+100
+100
+101
+102
+
+202
+
+T h e effect of I s l a m u p o n the c h a r a c t e r of its fol-
+
+203
+
+Distribution
+
+204
+
+R e l a t i v e d i s t r i b u t i o n of the several religions
+
+103
+
+205
+206
+207
+208
+
+D i s t r i b u t i o n b e t w e e n t o w n s a n d villages .
+Local d i s t r i b u t i o n of H i n d u s a n d M u s a l m d n s
+D i s t r i b u t i o n of each religion by c a s t e
+.
+R e l a t i v e p r o g r e s s of the several religions .
+
+IO3
+
+I0. n ,
+
+of t h e several
+
+religions by P r o i"4
+by
+i"4
+. ! mo
+u>A
+.
+. ; M7
+. { K'S
+
+IO3
+
+i
+
+PART II.—THE HINDUS OF THE PANJAB.
+210
+211
+214
+215
+2l6
+220
+226
+22S
+23O
+
+T h e elasticity of H i n d u i s m
+.
+.
+. _ .
+B r a h m i n i s m , t h e d i s t i n g u i s h i n g f e a t u r e of H i n M o d e r n H i n d u i s m defined
+.
+.
+.
+.
+T h e P a n t h e o n of the H i n d u p e a s a n t .
+T h e g o d l i n g s of t h e villages
+.
+.
+.
+.
+T h e worship of t h e s a i n t e d d e a d
+„
+„
+malevolent d e a d .
+Divination, Possession, Exorcism, a n d C h a r m s
+
+in
+in
+112
+113
+113
+"5
+116
+117
+118 |
+
+233
+234
+235
+236
+237
+239
+241
+246
+24-7
+248
+
+Tree a n d animal worship
+Agricultural superstitions
+
+.
+
+.
+
+.
+
+H i n d u P r i e s t s a n d Levites
+
+H i n d u sects
+
+.
+
+.
+
+.'
+
+11S
+
+.
+
+I [Q
+I i(>
+1:0
+
+. 1
+
+.
+
+.
+
+.
+
+,
+
+I 22
+
+1^4
+1J4
+. '•• '-'5
+
+D i s t r i b u t i o n of H i n d u s b y locality .
+„
+„
+a c c o r d i n g to c a s t e
+
+PART III.—THE BUDDHISTS 0 F THE PANJAB.
+250
+
+B u d d h i s m , a s it is in t h e P a n j a b
+
+IT
+
+.
+
+.
+
+.
+
+126
+
+253
+
+T h e H i n d u - B u d d h i s t s of L a b u l
+
+.
+
+.
+
+.;
+
+127
+12S
+
+
+
+===== page 11 (prose+table, pdf-layer) =====
+TABLE OF CONTENTS.
+Page.
+
+PART IV.—THE JAINS OF THE PANJAB.
+*SS
+256
+257
+
+The affinities of the Jain religio:
+The tenets of the Jains
+„ sects
+„
+
+360
+361
+262
+264
+265
+
+Rise of Sikhism—Baba NfCnak
+Development of Sikhism .
+Political Sikhism—Guru Govind
+Sikhs and Singhs
+Sikhism, as it now is .
+
+13° 1
+
+'3°
+
+258
+259
+
+Distribution of Ja ; .3 by locality
+„
+„
+according to caste
+
+132
+133
+
+'3'
+
+PART V.—THE SIKHS OF THE PANJAB.
+'34
+134
+135
+135
+13"
+
+266
+269
+2/0
+27I
+
+Sikh sects
+Distribution of Sikhs by locality
+„
+„
+„ according to caste
+Progress of Sikhism since last Census
+
+•37
+138
+•38
+
+PART VI.—THE MUSALMANS OF THE PANJAB.
+274 Early advance of Islam in the Panjab
+276 Mahomedanism in the Eastern Districts
+„
+on the frontier .
+277
+280 Mahomedan rules of inheritance
+Mahomedan sects
+. . . .
+Sunnis and Shiahs
+. . . .
+
+142
+142
+143
+144
+144
+
+284
+286
+288
+289
+290
+
+Distribution of sects on the frontier .
+The Wahhdbi sect
+„ Farazi
+„
+.
+.
+•
+Distribution of Musalm&ns by locality
+„
+„
+„
+according to caste
+
+146
+147
+148
+143
+149
+
+PART VII.—THE CHRISTIANS OF THE PANJAB.
+291 I Misleading nature of the figures
+
+.
+
+.
+
+. I 151 II 292 | Further statistics
+
+'S'
+
+PART V I I I . - T H E IMPURE AND OUTCAST TRIBES.
+153 || 295 1 The religion of the Scavengers .
+153 J| 296
+„
+„
+of „ Sansi Gypsies
+
+293 I The religion of the outcasts
+Leather-workers
+294
+
+151
+
+CHAPTER V.-THE LANGUAGES OF THE PEOPLE.
+PART I.—INTRODUCTORY AND COMPARATIVE.
+Distribution of the Panjab languages
+Future
+„ „
+„
+>,
+
+297 I Introductory
+298 Bibliography
+299 J The languages of the Panjab
+
+I5»
+160
+
+PART IL—THE SEVERAL LANGUAGES OF THE PANJAB.
+161
+161
+161
+161
+162
+162
+162
+162
+163
+163
+
+3°7 The Hindustani (Hindi) language
+307a „ Purbia dialect of Hindi
+„ Urdu Form of Hindi .
+308
+„ Hindi of the Eastern Panjab
+3°9
+„ Bagri language
+„ Panjabi
+„
+310
+„ S'mdhi
+„
+3"
+„ Jatki of the Lower Indus Valley1
+3"
+313 „ languages of the Panjab Hills
+„ Kashmiri language
+3'4
+3'5
+
+316
+317
+318
+3'9
+321
+322
+324
+325
+
+The Dngri language
+,
+.
+.
+.
+„ PanYtri language of the Eastern Hills
+„ language of the Hill Giijars
+„ languages of the higher Himalayas of the
+Panjab
+„ Bilochi language
+„ Pashto
+„
+.
+.
+.
+.
+.
+Miscellaneous dialects of the Panjab
+The written characters of the Panjab
+
+164
+164
+164
+105
+166
+167
+•67
+
+PART III.-COMPARATIVE SKETCH OF HINDI, PANJABI, AND SINDHI.
+326 I The languages of the Western Gaudian Group .
+327 I The composition of the three languages
+„ structural development „
+„
+„
+328
+„ written characters
+„
+„
+„
+329
+
+168 I
+168
+168
+
+331
+
+33 2
+
+The pronunciation of the three languages
+,, literature
+„ ,,
+,,
+„
+„ dialects
+„ „
+„
+„
+
+166
+170
+170
+
+CHAPTER VI.-THE RACES, CASTES, AND TRIBES OF THE PEOPLE.
+PART I.-CASTE IN THE PANJAB.
+333
+
+337
+338
+
+T h e p o p u l a r conception of c a s t e
+T h e h e r e d i t a r y n a t u r e of occupations
+O c c u p a t i o n , t h e p r i m a r y b a s i s of c a s t e
+T h e political a n d artificial „
+„
+I n s t a n c e s of the m u t a b i l i t y of c a s t e
+
+.
+
+172
+172
+173
+174
+174
+
+340
+342
+343
+
+T h e n a t u r e a n d evolution of the institution of
+caste
+T h e tribal t y p e of caste
+„ effect of occupation upon the tribal form
+
+176
+176
+177
+
+
+
+[tesseract OCR of this page]
+TABLE OF CONTENTS,
+Para, |                                   | Page. | Para. |                                   | Page,
+PART IV.—THE JAINS OF THE PANJAB.
+255 | The affinities of the Jain religion    .     .     «| 130    258 | Distribution of Ja’ .s by locality     .     .     o) 332
+250 | The tenets of the Jains.     .     .     .     +, 130     259         »         »     according to caste .     o} 133
+257) oy sects      ”         .    .    .    .    +) ign
+|                                |
+PART V.—THE SIKES OF THE PANJAB.
+260 ' Rise of Sikhism—Badba Nénak      + «6 of 134 ff 266 Sikh sects .    .    .    oe.    .    .    ej 137
+261 | Development of Sikhism.    :    .    .    +{ 134    269 | Distribution of Sikhs by locality    .     .    . |   133
+262 | Political Sikhism—Guru Govind    .    .    o| 135    270 |     ”       ”    y according to caste .    +i 138
+264 | Sikhs and Singhs.     .     .     :     .     of 135     271 , Progress of Sikhism since last Census    .     «| 39
+265 | Sikhism, as it now is.     .     .     .     .     «| 136         {
+5                                         PART VIL—THE MUSALMANS OF THE PANJAB.
+2                       274 | Early advance of Isldm in the Panjdb    .    +1 442    284 | Distribution of sects on the frontier .     .    «{ 146
+8                     276 | Mahomedanism in the Eastern Districts ,    of 142    286 |The Wahhdbi sect.    .    .    .    .    +] a7
+=                         277         »          on the frontier .     .     .     +) 143     238) ,, Farazi     ”     :     ’     .     .     .     1 138
+é                        280 | Mahomedan rules of inheritance     .     .    «| Td     289 | Distribution of Musalmans by locality =.     .' 148
+<4                          281 | Mahomedan sects     .     .     .     .     .     «| 144     290         »       ”        »      accordingtocaste | 149
+2                          283 |SunnisandShiahs . 6 6 ee GO          |                                                      |
+3                                                                        _
+&                                       PART VIIL—THE CHRISTIANS OF THE PANJAB.
+5}
+8                       291 ; Misleading nature of the figures    .    .     «t gt Ul 292 | Further statistics     .    .    .    .    .    ot 4§t
+3                                                                        ———
+x
+=                                      PART VIII.—THE IMPURE AND OUTCAST TRIBES.
+3                         293 The religion of the outcasts 5 ewe j 133     295 | The religion of the Scavengers. «eSB
+§                      2041 » »  o » Leather-workers . 6 +, 153 |   296 | »  »     of , SadnsiGypsies . 6 «AGE
+§                                                                     —
+3
+S                                                                           why
+=                                 CHAPTER V.~-THE LANGUAGES OF THE PEOPLE.
+4                                                                        a
+3
+5                                         PART IL—INTRODUCTORY AND COMPARATIVE.
+E                      297 | Introductory .    .    .    .    .    .    «| 153 |] 301 | Distribution of the Panjab languages    .     2, 155
+s                    298 'Bibliography =. 5. es    |  150 |] 306 ; Future      woo       ”        oy  eo,
+£                        299 | The languages of the Panjab. .     :     «| 156         i                                                 |
+£
+§                                   PART I]..-THE SEVERAL LANGUAGES OF “HE PANJAB.
+<
+S                      307 | The Hindustdn: (Hindi) language.    .    «| 161    316 i The Dogri language .    .    .    ‘    .    sf 164
+z                     307a| ,, Purbia dialect of Hinds,    :    .    «| 361    317 |  » Pahari language of the Eastern Hills     . |  164
+<                     308 | ,, Urdu Form of Hind .    ’    .    :    ot 165    3181 ,, language of the Hill Gajars    .    .    64
+z                      309 | », Hindi of the Eastern Panjab.    .    -' 161    39. » tanguayes of the higher Himalayas of the |
+3               310] ,, Bagri language    wee wt 162          Pariab .   .   foo   :   .      10§
+g                      3ir    » Panjabi ,,    .    .    .    .    .    ot 162    321 |  » Bilochs language    .    .    .     .     :    53
+2                      312! 4 Sindhi og ee ee wt 162 Pe 322+ Pashto,        Cee 18H
+z                       313' on  paki of the Lower Indus Valley     .    ++ 162    324 , Misccllancous dialects of the Panjab     .     . 167
+a                       314 4, languages of the Panjab Hills.     .     | 163    325 | The written characters of the Panjab    .      , 167
+315: » Kashmir language .    .    .    .    +i 163       !                                        !
+PART III.—COMPARATIVE SKETCH OF HINDI, PANJABI, AND SINDHI.
+326 , The languages of the Western Gaudian Group .; 168     330 | The pronunciation of the three languages      » 166
+327 ; The composition of the three languages      “|  168    331    » literature    yoo      »          » £70
+328° ,, structuraldevelopment,, 4,»        +] 168    332 | 4 dialects      od      ”          TP
+329. 4, written characters    Ty)       . |  169                                             /
+CHAPTER VL—THE RACES, CASTES, AND TRIBES OF THE PEOPLE.
+PART I.—CASTE IN THE PANJAB.
+333 |The popular conception of caste    .    .    .    172    340 | The nature and evolution of the institution of
+334 | The hereditary nature of occupations —.    -| 172        '      caste     .    :     .     .    :    :    - 076
+335 | Occupation, the primary basis of caste.     «| 173     342 | The tribal type of caste.     .     .     .      196
+337 | The political and artificial ,,   »      .    | oi74   343.0» :«effect of occupation upon the tribal form
+338 ! Instances of the mutability of caste      :     -| 174         |       of caste.    .     .     .     :     .     - 197
+S        a a a
+2                                                                                          v
+
+
+===== page 12 (prose, tesseract) =====
+TABLE OF CONTENTS.
+Para, |                                  Page.  Para,                                 | Page.
+344 | the trades-guild type of caste      .    .    +}. 127 I] 358 | Social intercourse between castes .    .    .  184
+345 |» different types included in the caste-tables |’ 178 |] 359 | General distribution of agricultural castes    «| 185
+346 | Effect of conversion upon caste     .     .     +| 178    301      »         »      » professional ,,       +] 185
+-    348   » » Islam in strengthening the bonds of        362    »      »    » menial     »     «| 183
+|         caste     .    .     .    .    «| 179    363 | Arrangement and contents of the caste-chapter | 1$7
+349 | Tribal divisions among the land-owning castes | 180   304 | Scheme adopted for the record of castes and }
+351    »      »      ”    » priestly and mercan-               tribes   .    .    .    .    .    .    .    .| 183
+_Ulecastes . «| 181     365 | Errors in the record of castes and tribes .     -} 188
+352) 0»     »     »    » artisan and menial        306 | Inherent difficulties of a record of caste .   «| 188
+{            .                castes .    .    «| 181    367 | Reasons why the scheme did not work — .     +) 189
+353 | The Brahminical gotras . =. =. =. ~—«|_- 182 |} 368 | Nature and degree of error in the fina! figures.) 189
+354 | Tribal divisions of women      + + 6 4} 182 369 | Error in the figures for tribes and sub-divisions . |   1g0
+355 | The tribal organisation of the people.     +} £83    370  Proposals for next Census     .     :     :     +) 1g0
+357 | Martiage and inter-marriage between tribes .| 183   371 | Bibliography .    .    .    :    .    .    «| 1g0
+I
+=                                          PART I.—THE BILOCH, PATHAN, AND ALLIED RACES,
+=                           372 | Introductory and General     .    .    .    «| tor    393 | Tribal organisation of the Pathans .    .    .! 201
+5                            374 | Tabulation of tribal statistics .    .    .     +| 192    394 | Constitution of the Path4n nation .    .     .) 268
+S                           373 | Meaning of Biloch—Bibliography .    .    +} 192    395 | Early History of the Afghans      .    :    2) 202
+a                            376 | Description of the Biloch      .    .    .    «| 193    397 | Tribal affinities and statistics        :    .    . |  203
+8                          378 Early History  os        :    ee    -| 193 |] 308 | ‘fhe Pathan tribes of Dera Ism4fl Khan .    2} 203
+g                             379 | Advance of the Biloches into the Panjab.     +] 194    402 | ,, Pawindah, Border, and other tribes .     +, 208
+c                            389 | Tribal organisation of the Biloches .    .    «| 195    403    » Pathan tribes of Bannu        .    .    +) 209
+2                       381 |   » Statistics    .    .    .    .    .    +} 195    406 | ,,    ”     ”     Kohat       .    .    .] 210
+g                              382 | The organised Biloch tribes of the Derajat    +} 195    408    ”     ”       »      Peshawar     .     .     . |  Z12
+z                           384) ,, broken Biloch tribes of Dera Ghazi      -{| iS fP aur], oy,      »      Peshawar border.    rset
+3                     385 | ,, Biloch tribesof Dera lsmafl .   .   «| 198 ff} 4tz2] ,,   »     i    Hazara     .   .   1h 2n5
+=                   3801 4,       » 99 Muzaffargarh .   .   -| 198   413 | Non-frontier Pathans      .   :   :   ‘|  216
+~                           387 | 5          » —» the Lower Indus and Sathy}   198 fF 414 | The Tandoli (Caste No. 54)        .    .    . | 216
+2                         388 | |,          » Ravi, Upper Jahlam, an           415 | ,, Dilazak and Tajik (Caste No. 143) .    | 216
+3                              |                      Chanaib    :    .    -| too ff 410] ,, Hazdra (Caste No, 183)       :    :    +) 217
+s                          389 i Course of migration of the Biloch tribes .    «| 199    417].  yan         .    .    .    .    .    +) 217
+fd                          390 | Figures and Bibliography for Pathans    +} 190} 413) 4, Swart          .    .    .    .    .    | 27
+5                     3gt | Description of the Pathans   .   .   .   «} 200   419 | ,, Shilmani     .   .   .   .   .   -) 213
+3                         392 | Origin      ”      ”       .    .    .    -| 200                                               1
+£
+s                                                                   —_
+=
+oo
+2                                            PART III.—THE JAT, RAJPUT, AND ALLIED CASTES.
+2
+2                             420 | General and Introductory     .     .     + ef 219 f] 443 | Tribal statistics for Rajpéts —-     :     .     «| 237
+=                         420 | The origin of the i     .    .    -    .    -| 220] 444] The RAjpats of the Eastern Plains.    -[ 23s
+g                    422 | Are the Jats and Rajputs distinct? .   .   «| 220) 445 | 4, Rajptt tribes of the ,,     »    :   2) 238
+3                               424 | The position of the Jat inthe Panjab     .     «| 221     447. | 4, Rajpats of the Western Plains      :     +) 24d
+€                           425 The nature and meaning of the figures.    «| 222    448 | ,, Rayputtribes of the ,,      noe    :    . |  ZAL
+2                     426 | Distribution of the Jats     .   .   .   . | 222   449 | 5    ”    yoo Saath     .   .   ere!
+=                 427 \The Jats of the Western Plains .   .   «| 223  450 | ,,   »   » oy Chanab  .   :   .! 243
+E                 429, Jattribesofthe ,,     po.   .   «| 225 ase],   »   » o_o Jahlam   .   .   +| 243
+<                   431)»  ats of the Western Sub-montane.   «| 227   452 | ,, Rajputs of the Western Hills.   :   +) 245
+3                   432) 5, Jattribes ofthe ,,    ”   moe   «| 227   453 | ,, Rajputtribes of the Murreeand Hazadra Hills) 245
+&                        434! 4, Jats of the Sikh tract .    .    .    «| 229   454],   ”    » 9 » Salterange .    .    +) 247
+na                     435 | » Jat tribes of the ,,   woe   .   .   «| 230   455] ,,   a    » or 9. Jammu border.   » 247
+4                437° » Jats of the Eastern Sub-montane.   +} 232 ff 456] ,, Rajputs of the Eastern Hills.   :   «| 248
+3                      438 |  » jattribes of. the ,,      mo   «| 232   457   »» Rajput Tribes of the ,,    bo    .   +) 232
+g                          439 | » Jats of the South-Eastern Districts.    +} 233    458 | The Thakar, Rathi, and Rawat (Caste Nos. 60,
+5                           440 | 4, Jat tribes of       ”         ”    .    -| 234              39, and $2}    .    .    .    .    .    +, 25
+3                      441: The Rijputs of the Panjab.   .   .   +} 236 4592) ,, Dhand and Kahut (Caste Nos, 74 and |
+©                       442 | >, Rajpdttribes of the Panjab...) 237            103)    eS
+PART IV.—MINOR LAND-OWNING AND AGRICULTURAL CASTES.
+460 | Introductory and General     :    .    :    -| 253 || 489 | The Ghirath, Bahti, and Chang (Caste No. 29)| 270
+461 | Minor dominanttribes .  . =. =. «| 253 fl. 400 | 4, Reya (Caste No. 147), 9. se 270
+462 | The Karral (Caste No, ror).   .   .   «| 253   491 | ,, Lodha and Kachhi (Caste Nos. 105 and
+463| » Gakkhar(,, , 68) ©. 2.  . «| 255             142)     nD
+465) » Awan (4, 4 12).    .    .    «| 255    492 | ,, Kamboh (Caste No. 33).    .    :    ©) 271
+407 |  » Khattar (,, 4, 162) .    .    .    +} 256    493] », Ahir    (os 45 27)    .    °    2) oft
+468! ,,  Khokhar( ,, 4, 58).   .    .    «| 257    494) , Mabtam( , 4, 51).    .    :    «| 272
+470 |  » Kharral (4 97) - 4 6 «| 258]] 4906] 4, Sarrdra ( ,, 4, 118) 2 6.    «| 272
+- 472! ,, Kathia, Kenage, and Héns_.    .    -| 259]) 407 | ,, Ghosi ( , 4, 125) -    .    .    of) 272
+473 |  » Davdpotra (Caste No. 79) .    .    .    «| 259    498} ,, Gaddi ( , , 81).    .    .    +] 273
+474,» Dogar (Caste No. 46)    .    .    .    «| 259 ]} 499 | Foreign Races .    :    :    :    :    .    +) 273
+476 |  » Ror ( 4 oy  55)     .    .    .    +) 260-4] 500 | The Arab (Caste No, 140)     :    .    .    «| 274
+477; » Taga ( » 4, 86)     ar    .    «| 260    sor | ,, Shekh( 17)    .    .    .    “|  273
+478 | » Meo (4 4 34}   .   .   .   «1 26   502 | ,, Tribes and castes included under Shekh «1275
+479 | », Khanzddah (Caste No, 123)   .   .    «| 262    §03 | ,, Hansand Khagga   .    .    .    .    +] 276
+480! ,, Gijar    ( »   » 8).   .   .   «| 262   504], Nekokdra and Jhandir .   .   .   +i 276
+482 |  » Gijar Tribes.    :    oe    .    «| 265    505 | ,, Sardi, Midna, and others.    .    .    -) 276
+483 | Minor agricultural and pastoral tribes.    «| 265    506 | ,, Turk (Caste No. 126).    .    .    .    +) 276
+484 | The M4li and Saini (Caste Nos. 45 and 31) «| -267 ff. S07. | 4, Mughal (Caste No. 37).     .     .     .) 277
+485! ,, Ardin, Baghban, and Mali4r (Caste Nos.           508 | ,, _Kasars of Jahlany    .    .    .    .    +! 277
+\      7 and 65)    :    .    .    .    .    «| 267    509 | ,, Ghulam (Caste No. 130).    .    .    «| 277
+487 | » Kanet (Caste No. 20)    .   .   .   «| 268   5092) ,, Qizilbash (,, ,, 181).   .   :   .) 298
+vi
+
+
+[original PDF text layer]
+TABLE
+
+Page.
+
+Para.
+
+T h e t r a d e s - g u i l d t y p e of c a s t e
+.
+„ different t y p e s i n c l u d e d in t h e caste-Uibles
+Effect of conversion u p o n c a s t e
+.
+„ „ I s l a m in s t r e n g t h e n i n g t h e b o n as of
+caste
+.
+. .
+.
+•
+T r i b a l divisions a m o n g t h e l a n d - o w n i n g c a s t e s
+„
+„
+„
+„ priestly a n d m e r c a n tile c a s t e s
+.
+„
+„
+„
+„ artisan a n d menial
+castes .
+.
+
+177
+178
+i78
+
+358
+359
+36:
+362
+363
+3S4
+
+T r i b a l divisions of w o m e n
+T h e t r i b a l o r g a n i s a t i o n of t h e p e o p l e
+M a r r i a g e a n d i n t e r - m a r r i a g e b e t w e e n tribe 5
+
+182
+183
+183
+
+Parti.
+
+344
+345
+3+6
+348349
+35'
+352
+353
+354
+355
+357
+
+OF SONTENTS.
+
+.
+.
+
+179
+180
+181
+181
+
+365
+366
+367
+368
+369
+37°
+37'
+
+Pas=.
+Social intercourse b e t w e e n c a s t e s
+G e n e r a l distribution of a g r i c u l t u r a l c a s t e s
+•
+„
+„
+„ professional
+„
+•
+„
+„
+„ menial
+„
+.
+A r r a n g e m e n t a n d c o n t e n t s of t h e c a s t e - c h a p t e r
+S c h e m e a d o p t e d for the r e c o r d of c a s t e s a n d
+.
+E r r o r s in t h e r e c o r d of castes a n d tribes
+.
+I n h e r e n t difficulties of a r e c o r d of c a s t e
+.
+R e a s o n s why the s c h e m e did not work
+N a t u r e a n d d e g r e e of error in the final figu r e s .
+E r r o r i n t h e figures for t r i b e s a n d s u b - d i v i s i o n s .
+P r o p o s a l s for n e x t C e n s u s
+
+184
+185
+185
+187
+187
+
+188
+188
+188
+189
+780
+iqo
+190
+• 1 190
+
+PART'II.—THE BILOCH, PATHAN, AND ALLIED RACES.
+372
+374
+375
+376
+378
+379
+380
+381
+382
+3S4
+385
+386
+387
+38S
+389
+39°
+39[
+392
+
+Introductory a n d General
+T a b u l a t i o n of t r i b a l statistics .
+M e a n i n g of B i l o c h — B i b l i o g r a p h y
+.
+D e s c r i p t i o n of t h e Biloch
+.
+.
+.
+Early History „
+„
+.
+.
+A d v a n c e of t h e Biloches into t h e P a n j a b .
+Tribal o r g a n i s a t i o n of t h e Biloches .
+
+.
+.
+
+I9I
+X92
+I92
+
+•
+•
+•
+
+T h e o r g a n i s e d Biloch t r i b e s of t h e D e r a j a
+•
+.
+„ b r o k e n Biloch t r i b e s of D e r a G h a z i
+„ Biloch t r i b e s of D e r a I s m a i l
+.
+'.
+.
+„
+„
+„ Muzaffargarh .
+„
+„
+„ the Lower I n d u s a n d S atlu j
+„
+„
+„ Ravi, Upper Jahlam, a n d
+Chanab
+•
+C o u r s e of m i g r a t i o n of t h e Biloch t r i b e s .
+•
+F i g u r e s a n d B i b l i o g r a p h y for P a t h a n s
+•
+D e s c r i p t i o n of t h e P a t h a n s
+
+Origin
+
+„
+
+„
+
+•
+
+193
+193
+194
+'95
+195
+198
+I98
+Ig8
+198
+!99
+J99
+199
+200
+200
+
+T r i b a l o r g a n i s a t i o n of t h e P a t h a n s .
+C o n s t i t u t i o n of t h e P a t h a n n a t i o n
+E a r l y H i s t o r y of the A f g h a n s
+T r i b a l affinities a n d statistics
+T h e P a t h a n t r i b e s of D e r a Ismail K h a n
+402
+„ P a w i n d a h , B o r d e r , a n d other tribes
+„ P a t h a n tribes of B a n n u
+403
+406
+„
+„
+Kohat
+408
+„
+„
+Peshawar
+t,
+411
+„
+„
+„
+Peshawar border
+412
+„
+„
+„
+Hazara
+Non-frontier P a t h a n s
+4'3
+4 H T h e T a n a o l i ( C a s t e N o . 54)
+„ D i l a z a k a n d T a j i k ( C a s t e N o . 145)
+415
+„ H a z a r a ( C a s t e N o . 1S3)
+416
+,, J a d u n
+.
+.
+.
+.
+417
+„ Swati
+.
+.
+.
+.
+41S
+„ Shilmani
+.
+.
+.
+.
+419
+
+393
+394
+395
+397
+398
+
+201
+201
+202
+203
+203
+
+.
+
+20S
+209
+210
+212
+214
+215
+
+.
+.
+.
+
+216
+216
+216
+217
+217
+
+•
+.
+
+217
+213
+
+T r i b a l statistics for R a j p u t s
+•
+T h e R a j p u t s of t h e E a s t e r n P l a i n s
+•
+.
+„ R a j p u t tribes of t h e „
+„
+.
+,, R a j p u t s of t h e W e s t e r n P l a i n s
+„ R a j p u t tribes of t h e „
+„
+„
+„ „ Satluj
+•
+„
+„
+„
+„ ,, C h a n a b
+.
+•
+>>
+1,
+»
+» >. J a h l a m
+„ R a j p u t s of t h e W e s t e r n Hills .
+•
+„ R a j p u t t r i b e s o f the M u r r e e a n d H a z a r a Hills
+„
+,,
+„
+„ „ Salt-range .
+•
+„
+,,
+„
+,, „ J a m m u b o r d e r
+•
+,, R a j p u t s of t h e E a s t e r n H i l l s .
+.
+.
+„ R a j p u t T r i b e s of t h e „
+„ .
+•
+T h e T h a k a r , R a t h i , a n d R a w a t ( C a s t e Nc s. 60,
+•
+„ D h u n d and Kahiit (Caste Nos. 7 | and
+459"
+•
+l°3)
+
+237
+233
+238
+
+PART III.—THI JAT, RAJP UT, AND ALLIED CASTES.
+420
+421
+422
+424
+
+425
+426
+427
+429
+431
+432
+434
+435
+437
+438
+439
+440
+441
+442
+
+General and Introductory
+T h e origin of t h e J a t
+.
+.
+.
+.
+A r e t h e J a t s a n d R a j p u t s distinct ? .
+T h e position of t h e J a t in t h e P a n j a b
+T h e n a t u r e a n d m e a n i n g of t h e figures .
+D i s t r i b u t i o n of t h e J a t s
+T h e a t s of t h e W e s t e r n P l a i n s .
+at t r i b e s of t h e
+„
+„
+If a t s of t h e W e s t e r n S u b - m o n t a n e .
+SI at t r i b e s of t h e „
+„
+,>
+.
+%t a t s of t h e S i k h t r a c t .
+.
+,
+iy a t tribes o f t h e „
+„
+•
+a t s of t h e E a s t e r n S u b - m o n t a n e .
+t)
+„
+„ 1 at tribes p i . the „
+„ a t s o f "the S o u t h - E a s t e r n D i s t r i c t s
+„
+„
+„ a t t r i b e s of
+T h e Rajputs of t h e P a n j a b
+„ R a j p u t t r i b e s of t h e P a n j a b
+.
+
+219
+220
+220
+221
+222
+222
+223
+225
+227
+
+.
+
+227
+229
+
+•
+•
+.
+.
+•
+•
+•
+
+230
+232
+232
+233
+234
+236
+237
+
+443
+444
+445
+447
+448
+449
+45t>
+45'
+452
+453
+454
+455
+456
+457
+458
+
+241
+241
+
+243
+243
+244
+245
+245
+247
+247
+2+8
+250
+251
+252
+
+PART IV.—MINOR I AND-OWNIt* 6 AND AGRICULTURAL CASTES.
+•
+460 I n t r o d u c t o r y a n d G e n e r a l
+•
+46I M i n o r d o m i n a n t t r i b e s
+462 T h e K a r r a l ( C a s t e N o . 101) .
+•
+„
+G
+a
+k
+k
+h
+a
+r
+(
+„
+„
+68)
+.
+•
+463
+„ Awan
+( „
+„
+12)
+•
+465
+467
+„ Khattar ( „
+„
+162) ,
+.
+.
+„ Khokhar( „
+„
+58)
+.
+468
+•
+470 . „ K h a r r a l ( „
+„
+77)
+.
+•
+„ Kathia, Khagga, a n d Hans
+•
+• 472
+„ D a u d p o t r a ( C a s t e N o . 79) .
+•
+- 473
+„ D o g a r ( C a s t e N o . 46)
+•
+474
+476
+„ Ror
+( „
+„ 55)
+„
+T
+a
+g
+a
+(
+„
+„
+86)
+.
+.
+477
+„ Meo ( „
+„ 34)
+478
+„ K h a n z a d a h ( C a s t e N o , 123)
+479
+.
+„ Gujar .
+( „
+„ 8) .
+480
+„ Gujar Tribes
+482
+M
+i
+n
+o
+r
+a
+g
+r
+i
+c
+u
+l
+t
+u
+r
+a
+l
+a
+n
+d
+p
+a
+s
+t
+o
+r
+a
+l
+tribes
+.
+.
+4»3
+.
+484 T h e M a l i a n d S a i n i ( C a s t e N o s . 45 a n d 3 1)
+„ Arafn, B a g h b a n , a n d ' M a l i a r ( C a s t e N o s .
+485
+7 a n d 65)
+.
+.
+.
+„ K a n e t ( C a s t e N o . 20)
+.
+48;
+
+vi
+
+253
+253
+253
+255
+255
+256
+257
+258
+259
+259
+259
+260260
+261
+262
+
+262
+265
+
+265
+267
+267
+2S8
+
+4S9
+490
+491
+
+T h e G h i r a t h , B a h t i , a n d C h a n g ( C a s t e N 0. 29)
+„ R e y a ( C a s t e N o . 147).
+.
+„ L o d h a a n d K a c h h i ( C a s t e N o s . 10 5 a n d
+.
+142)
+492
+„ K a m b o h ( C a s t e N o . 33)
+„ Ahir
+( „
+„
+27)
+.
+.
+.
+493
+,. M a h t a m ( „
+„
+51)
+.
+,
+.
+494
+„ Sarrara ( „
+„ 11S)
+49<5
+.
+„ Ghosi
+( „
+„ 125)
+.
+497
+„ Gaddi
+( „
+„
+81)
+.
+498
+F
+o
+r
+e
+i
+g
+n
+R
+a
+c
+e
+s
+.
+.
+.
+.
+.
+499
+•
+500
+T h e A r a b ( C a s t e N o . 140)
+•
+„ Shekh ( „
+„
+17)
+501
+•
+502
+„ T r i b e s a n d c a s t e s i n c l u d e d u n d e r SI e k h .
+,, H a n s a n d K h a g g a
+.
+.
+5<>3
+„ Nekok.-ira a n d j h a n d f r
+.
+.
+.
+504
+„ Sarai, Miana, a n d others
+.
+505
+506
+„ T u r k ( C a s t e N o . 126).
+.
+.
+„ M u g h a l ( C a s t e N o . 37)
+507
+„ K a s a r s of J a h l a m
+5"S
+„ G h u l a m (Caste N o . 130) .
+5"9
+„ 1 Si) .
+.
+.
+5°9 3 „ Oizilbash ( „
+
+270
+270
+271
+271
+
+271
+272
+272
+
+272
+273
+
+2/3
+274
+275
+275
+270
+276
+276
+276
+277
+277
+277
+
+278
+
+
+
+===== page 13 (table, tesseract) =====
+TABLE OF CONTENTS,
+7            .                                   ——
+Para, |                                    | Page, f Para, |                                    | Page.
+PART V.—RELIGIOUS, PROFESSIONAL, MERCANTILE, AND MISCELLANEOUS CASTES.
+510 | General and Introductory .     .     ’     .     «| 279    539 | The Khatri (Caste No. 16)     .     .     .     oe) 295
+S11 | Priestly castes .     .    .     .     .     :     »| 279    540 | ,, Divisions of the Khatri Caste.     .     + 295
+§12 | The Brahman (Caste No. 3) -    .     .     «| 279    54t | y, Khakha (Caste No. 179).    .    .     . |   297
+513 | ,, divisions of the Brahmans .   .   .   «| 281   542! ,, Bhatia (.,, 4 69) .   .   .   «! 2909
+514] 5, Pujari and Bhojki (Caste No. 120) .    «| 283    543 |  » Arora ( 4 55 TO).    .    .    +: 297
+515 | 4, Satyad (Caste No. 24)    .    :    .     «| 283    $44; 5, origin and divisions of the Aroras ,    .| 297
+516] ,, divisions of the Saiyads .   .   .   «| 284   545 i  » Khojah and Pardcha (Caste Nos. 44 and
+517 | 4 Ulaina (Caste No. 70)    .    .    .    | 284       Hy      104).    .    .    .    .    .    .    «| 298
+518 | ,, Chishti( ,, 4, 116)    .    .    .    «| 284    546 | The Carricrs, cattle-merchants, pedlars, &c,    wl 299
+519| 5 Bodla ( , 4 172) _. . «© «| 284 ff 547] o Banjdra (Caste Nog). .  .  .! 209
+520 | ,, Ascetic and Mendicant Orders .   .   «| 285   548   » Labana ( , 4 52) «    .   .    . 299
+521} ,, Hindu Orders of Ascetics .   .   .   «| 286   $49 | 4, Rahbari ( ,, 4, 322) .   :   .   +, got
+522 | 4, Sikh    »    »    ”     .    .    .    «| 286    550 | 4 Untwal ( 5, sy 144) «    .    .    +. 3Or
+523. | » Musalmdn    »    ”     .    .    .    . | 287    551    x» Maniar ( 4, 5» 47) «    .    .    .  30t
+5                 §24 | The Minor Professional Castes .   .   .   «| 287   552 |  » Bhadtra ( , 5 I74) «   .   .   +! 301
+©             525 | » Nai (Caste No.21) .  .   .   .   of} 288   553 i» Kangar ( 4 4 180) .   .   .   +} 301
+5                    §26| , Bhat(,, , 62) 2. 6. «©    «| 289} 554! 4, Kunjra (4 4 ty).    oe    ‘|  30%
+iol                 527 | », Dum and Mirdsi (Caste No. 25)   .   +} 289   535 jf» Tamboii ( ,, 4, 165) -   .   .   .' 301
+<                       528 | 4, Jogi, Rawal, and Nath (Caste Nos, 40 and           §50 : The Miscellaneous castes.    .     .    .     +; 3or
+=                             So) .    .    ’    :    :    .    .    + | 290    557   » Kashmiri and Dogra (Caste Nos. 26 and}
+gy                    529 | ., Bahripia (Caste No. 128). . « «| 290              182) .    :    :    :    :    .    :    . |  302
+®                     530 | 4, Bhand (Caste No. 141)    .    .    .    «| 291    538 | ,, Dogra (Caste No. 182)        .    .    2) 303
+2                 531 : The Merchants and Shop-keepers .   .   +! 21   559 | 4», Gurkha, Parsi, and Bangali (Caste Nos,
+e                    432 |  » Banya (Caste No. 14)    .    ‘    .    «{ 291              148, 184, and 168).    .    .    .    +] 303
+6                      533! 4 divisions of the Banya caste    .    +    «| 293    g60 | ,, Kayath (Caste No. go)    +    .    .    +f 393
+g                 534!» Dhinsar (Caste No. 173) -    .   .   «| 293   56] ,, Bishnoi (,, 4, 106) .   :   .   oh 303
+3                    535 i» Bohra (4 4 124) - 6    «| 294 || 562! ,, Chabzang(,, 4, 138)      :    .    wi 303
+g                536 | » Pahari Mahajan (Caste No. 112). «) 204 |) 503 |» Kanchan (,, 4,  90)  rn   .|  393
+=                       337 |  » Stid (Caste No. 38)   » + « + «| 204 |) §63a; Miscellaneous castes of Tab'e VIIIB. =. 6. 303
+a                    538! 5, Bhabra(,, » 83) +. + +s} 204                                         ;
+3                                    PART VI.--THE VAGRANT, MENIAL, AND ARTISAN CASTES.
+5                      564 | Divisions ofthe Subject .  . + + | 305 {| G14 | The Gadaria (Caste No.73) «6 sf 323
+<                  565 | Origin and evolution of the lower menials    «| 305   615: ,, Kanera ( ,,   w 170) 4    .   - | 323
+E                        366 | Origin of the water-carrying classes . «+ | 305 || 616° The Watermen, Boatinen, and Cooks 6. | 324
+$s                        567 | Effect of religionupon occupation . . «| 300 I] 617g, Jhinwar (Caste No. 13).     » | 325
+=                       568 | Growth of sections among the menial castes «| 306 |} 613. ,, divisions of Jhiawar, Mackhi, and Mallah. |  325
+°                       569 The higher and hill menials    .    .    +s] 307    61g. 4, Machhi and Men (Caste No. 28)    .    o 1 325
+5                   §70 : The ceconomical divisions of the memial         620 | ,, Bhatydra and Bharbkiaja (Caste Nos. 92,
+Fo                 :    classes. ww ee FCP          andto$). 0. ee 825
+£                     571: The internal organization of the menial          621! ,, Maidh and Mohdna (Caste No. 42). «326
+=                         !      clases.) . wee ef 307 IP 622! , Dhinwar ofthe Jamna . 5326
+g                        572 i The Wandering and Criminal tribes      + «| 307 ff 623 | The Workers in wocd, iron, stone, and clay ., 326
+g                       573.1 » Od and Beldar (Caste Nos, 85 and 129) «| 308    624 |  » Lobar     {Caste No. 22) .    .     .    ‘I  327
+3                   §74 : » Changar (Caste No. 64).    .    .    +! 308    625 | ,, Sigligar     » os LS7)    .    .    -| 328
+=                    575 ' x Bawaria ( ,,    » 7)    .    .    +{| 310    626 | 4, Daogri    (oy 153) +    .    .    | 323
+€                     576 i; ,, Aheri and Thori (Caste Nos. gt and 100) .| 310    627 | 4, Tarkhin ( , 4 tt).    .    .    «tl 323
+Zz               577} » Sansi       (» » 72) «© «| 311 ff 628) 4, Kamdngar( ,, 4 132). 2.  .  .) 323
+=                    578 | », Pakhfwdra     ( »    x 117)    .    +} gts    629 |  » “Puavi     (4 9 Tag)    .    :    -. 329
+=                    579 | » Jhabel         (4 107) + | BEE HY G30), RAj       Con oo 93) 6 6 6 wt 329
+<                    580 |  Kehal or Mor ( ,,    » tt)    .    «| git    631; ,, Khumra (4, 4, 171) -    .    .    . 329
+=                     58t | » Gagra (Caste No, 133)    .    .    .    +f 313    632, ,, Kumhat ( 4 4 13).    .    .    rr)
+=                     382] 5 Mina (4,    » 106) 6    .    .    +} 313    633 | The Workers in other metais anc ~inerals     Sassy
+3                    583 | , Harni (4 4, 159) «    .    .    +] 383    634 | ,, Sundr (Ce. No. 30).                 ,
+g                    584] 4 Bilochi( , 4 18) . - «© +f 313 JP 635° 4 Nydria (yy 131)            :
+A                    385| » Bangdi  . |. fw wee] td IP 6360, «Dao Cy ee       330
+8                 586] ,, other Criminal tribes .   .   .   .   «| 3l4   637) ,, Thathera( ,, 4, 105).   .   .   330
+587 , The Gipsy tribes    :    :    oo    .    «| 3t4 ff 638) 4, Agari ( , 4 109).    oe    -| 330
+588 |  » Nat and Bazigar (Caste Nos. 98 and 89) .| 315    639 |  » Nuagar and Shorigar (Caste Nos. 76 |
+589) 5 Perna     (Caste No. 164)     .    .    -| 316        |      and 154) .    :    :    :    .    .    +| 330
+590 | 4 Kanjar ( ,, 4, 335)    se ef 316 IP 6401, Chuvigar (Caste No,139) . 6 et 33
+sgt | y Hest      (sy    » 167)     .    .     «| 316    641 The Washermen, dyers, and tailors.    .    +! 331
+592 | oo Garri      (4    » 177)     .    .    «| 317    642. 4, Dhobi and Chhimba(Caste Nos. 32 and 33) 333
+593 | »  Qalandari Cy    » 12)    .    ‘    -| 3'7    643+ 5, Likiriand Rangrez (4 4 67 110) 333
+594 | » Baddin ( , 4 150)     .    .    «| 317 WP 644 54, Charhoa (Caste No. 54).    .    .    +! 333
+595 |_» Gandhila (, 4, 158)    © 6 «el Bb7 We Gas] 4, Darzi ( 4 4 Of) 2 7,    .' 333
+596 |The Scavenger Castes    .    .     .    .     «| 31?     646 | The Miscellaneous artisans     .     .     .    «, 3233
+597 | » Chdhra (Caste No. 4)    .   .   .   «{ 318   647 | 4, Penija, Tei, and Qassab (Castes Nos. 83, |
+598 { » Sikh Chahra—Mazbi and Rangreta. .} 319        !      23.and 38) 0. ee |  333
+599 i  » Musalman Chihra—Musalli, Kutana, &c,    319    648}, Kali! (Caste No. 56) .    .    .    .    wl 335
+600 + ,, divisions of the Chuhras .    .    .    oh 319    6\9 | The Menials of the Hills .    .     .    .    «| 335
+6o1 | ,, Dhanak (Caste No. 43).    :     .    +} 359    652! 4 Barwdlaand Batwal (Caste Nos. 4g and 78)! 333
+602 | ,, Khatik ( ,,    » 87) - 6 « of 320ff 6537) 4, Meg  (Casie No. 57)    .    .    -|  333
+603 | The Leather-workers and Weavers .   .    +] 320   654 | 4 Dimna( , 4 at)   .    .   .    2) 338
+604] 4, Chamar (Caste No. 5)   so   - «| 320 ]) 655] 4, Bardéra (4, 137)   re Rs:
+605 | ,, miscellaneous entries classed as Chamér .| 320   650! 4, Sarera ( 97)   .   .   .   «| 339
+606 | ,, Sikh Chamar or RAmdasia    .   .   |  322   657; » Koli and Dagi (Chandl, Hali, and Sepi)
+607 | 4 Musalmaén Chamér or Mochi (Caste No. 19) | 322          |          (Caste Nos. 66 and 50).     .     .     +i 339
+608} ,, divisions of Chamars and Mochis.    «| 322    659 | 4, Rehar (Caste No. 176).    .    .    -| 340
+6og | 4, Chamrang (Caste No, 113)    .   .   «| 322   660) , Dossi( » on» 178).   .   .   «| 340
+610| ,, Dabgar ( ,,    ”  169)    A    .    «1 323    661 | 4, Hadi ( 4 » 185).    .    .    «340
+61    » Koli of the Plains (Caste No. 66)     .    -| 323    662] 4 Ghai ( 4 oy 51).    .    .    +t 340
+612} ,, Julahaand Paoli ( ,,    » 9)    .    «| 323    663 | The Purbia Menials      .    .    .    .    -| 340
+613 | 5, divisions of Julahas  .     .     .     .     «! 323
+Vu
+
+
+[original PDF text layer]
+TABLE OF CONTENTS.
+
+Para. 1
+
+-
+
+*»•1
+
+'
+
+Para.
+
+Page.
+
+PART V.-RELIGIOUS, PROFESSIONAL, MERCANTILE, AND MISCELLANEOUS CASTES.
+Si°
+5"
+5"
+513
+5M
+5>5
+5'S
+517
+518
+519
+520
+521
+522
+523
+524
+525
+526
+527
+528
+529
+53°
+531
+432
+533
+534
+535
+536
+537
+538
+
+General a n d Introductory .
+.
+.
+.
+.
+Priestly castes . . .
+.
+.
+.
+T h e B r a h m a n ( C a s t e N o . 3)
+„ divisions of t h e B r a h m a n s .
+.
+.
+.
+„ P u j a r i a n d Bhojki ( C a s t e N o . I20) .
+„ S a i y a d ( C a s t e N o . 24)
+.
+.
+.
+„ divisions of t h e S a i y a d s
+.
+.
+.
+.
+„ U l a m a ( C a s t e N o . 70)
+.
+.
+.
+„ Chishti ( „
+„ 116)
+.
+.
+.
+.
+„ B o d l a ( j , ,, 172)
+.
+.
+„ Ascetic a n d M e n d i c a n t O r d e r s .
+„ H i n d u O r d e r s of Ascetics .
+.
+.
+.
+,. Sikh
+„
+.
+.
+.
+.
+„ Musalmdn
+„
+„
+.
+.
+.
+.
+The Minor Professional Castes .
+.
+.
+.
+„ Nai (Caste No. 21)
+„ Bhat ( „
+„ 62)
+„ Dum and Mfrasi (Caste No. 25)
+» Jogi, Rawal, and Nath (Caste Nos, 40 and
+80)
+,, B a h r u p i a ( C a s t e N o . 128) .
+„ B h a n d ( C a s t e N o . 141)
+T h e Merchants a n d Shop-keepers
+.
+„ B a n y a ( C a s t e N o . 14)
+.
+.
+.
+„ divisions of t h e B a n y a c a s t e
+„ D h u n s a r ( C a s t e N o . 173) .
+.
+.
+.
+„ Bohra
+( „
+„ 124) .
+„ Pahdri Mahajan (Caste No, 112)
+„ Sud (Caste No. 75)
+„ B h a b r a ( „ „ 88)
+
+279
+279
+279
+281
+283
+283
+284
+284
+284
+2S4
+285
+286
+286
+287
+287
+288
+289
+289
+290
+290
+291
+291
+291
+293
+293
+294
+294
+294
+294
+
+539
+540
+S4i
+542
+543
+544
+545
+
+The Khatri (Caste No. 16)
+.
+.
+.
+.
+„ Divisions of the Khatri Caste
+„ Khakha (Caste No. 179)
+.
+.
+.
+.
+„ Bhatia ( „
+„
+69)
+.
+„ Arora
+( „
+„
+10)
+.
+„ origin and divisions of the Aroras
+„ Khojah and Paracha (Caste Nos. 44 and
+
+295
+295
+297
+297
+297
+297
+
+346
+547
+548
+549
+550
+551
+552
+553
+554
+555
+556
+557
+
+The Carriers, cattle-merchants, pedlars, &c.
+„ Banjara (Caste No. 94) .
+„ Labana ( „
+„
+52) .
+„ Rahbari ( „
+„ 122)
+.
+.
+.
+„ Untwal
+( „
+„ 144) ' .
+„ Maniar ( „
+„
+47) .
+„ Bhatra
+( „
+„ 174) .
+„ Kangar ( „
+„ 180) .
+„ Kunjra
+( „
+„ 114) .
+„ Tamboli ( „
+„ 165)
+.
+.
+.
+
+298
+299
+299
+299
+301
+301
+301
+301
+301
+301
+301
+301
+
+558
+559
+560
+5«i
+562
+563
+563"
+
+„
+
+.
+
+.
+
+Kashmiri and Dogra (Caste Nos. 26 and
+
+„
+„
+
+Dogra (Caste No. 182)
+Gurkha, Parsi, and Bangali (Caste Nos.
+148, 184, and 168)
+„ Kayath (Caste No. 90)
+.
+.
+.
+.
+„ Bishnoi
+( „
+„ 106)
+.
+.
+.
+.
+„ Chahzang ( „
+,, 138)
+„ Kanchan ( „
+„
+96)
+.
+.
+.
+.
+M iscellaneous castes of Table V111B.
+
+302
+3°3
+3°3
+303
+3°3
+3°3
+3»3
+3°3
+
+PART VI.—THE VAGRA NT, ME NIAL, AND ARTISAN CASTES.
+Divisions of the S u b j e c t
+O r i g i n a n d evolution of t h e lower m e n i a l s
+O r i g i n of t h e w a t e r - c a r r y i n g classes .
+Effect of religion u p o n o c c u p a t i o n
+.
+.
+.
+G r o w t h of sections a m o n g the m e n i a l c a s t e s
+T h e h i g h e r a n d hill m e n i a l s
+.
+.
+.
+.
+T h e ceconomical divisions of
+the
+menial
+classes
+.
+.
+.
+.
+.
+.
+.
+1
+T
+h
+e
+i
+n
+t
+e
+r
+n
+a
+l
+o
+r
+g
+a
+n
+i
+z
+a
+t
+i
+o
+n
+of
+t
+h
+e
+menial
+57
+classes
+572 T h e W a n d e r i n g a n d C r i m i n a l t r i b e s
+„ O d a n d B e l d a r ( C a s t e N o s . 85 a n d 129) .
+573
+„ C h a n g a r ( C a s t e N o . 64)
+.
+.
+.
+.
+574
+„ Bawaria ( „
+„ 71) .
+575
+„ A h e r i a n d T h o r i ( C a s t e N o s . 91 a n d 100) .
+576
+„ Sansi
+( „
+„
+72)
+577
+„ Pakhiwara
+( „
+„ 117)
+578
+„ Jhabel
+( „
+„ 107)
+579
+„ K e h a l or M o r ( „
+„ 161)
+580
+„ G a g r a ( C a s t e N o . 133)
+.
+.
+.
+.
+581
+„ Mfna ( „
+„ 166)
+.
+.
+.
+.
+582
+„ Harni ( „
+„ 159)
+.
+.
+.
+.
+583
+„ Bilochtf
+„
+18)
+584
+„ Bangali
+.
+5S5
+„ other Criminal tribes .
+.
+.
+.
+.
+5S6
+.
+.
+.
+.
+.
+.
+587 T h e G i p s y tribes
+„ N a t a n d B a z i g a r ( C a s t e N o s . 98 a n d 89) .
+588
+„ Perna
+( C a s t e N o . 164)
+589
+„ Kanjar
+( „
+„ 135)
+590
+„ Hesi
+( „
+„ 167)
+59'
+„ Garri
+( „
+„ 177)
+59!
+„ Qalandari ( „
+„ 121)
+593
+„ Baddun
+( „
+„ 150)
+594
+„ Gandhila ( „
+„ 158)
+595
+.
+.
+.
+.
+.
+596 T h e Scavenger Castes
+„
+C
+h
+i
+i
+h
+r
+a
+(
+C
+a
+s
+t
+e
+N
+o
+.
+4)
+.
+.
+.
+.
+597
+,, S i k h C h i i h r a — M a z b i a n d R a n g r e t a ..
+598
+,
+„
+M
+u
+s
+a
+l
+m
+i
+i
+n
+C
+h
+i
+i
+h
+r
+a
+—
+M
+u
+s
+a
+l
+l
+i
+,
+K
+u
+t
+a
+n
+a
+,
+&
+c
+.
+599
+.
+.
+.
+.
+6 0 0 < „ divisions of t h e C h u h r a s
+„ D h a n a k ( C a s t e N o . 43)
+601
+602
+„ Khatik ( „
+„ 87)
+.
+603 T h e Leather-workers a n d W e a v e r s .
+„ C h a m a r ( C a s t e N o . 5)
+604
+„ miscellaneous entries classed a s C h a m a r
+605
+„ S i k h C h a m a r or R a m d a s i a
+606
+,, M u s a l m d n C h a m a r or Mochi ( C a s t e N o . 19^
+607
+„ divisions of C h a m a r s a n d M o c h i s
+608
+„ C h a m r a n g ( C a s t e N o . 113)
+609
+„ Dabgar
+( „
+„ 169)
+?.
+610
+„ Koli of t h e P l a i n s ( C a s t e N o . 66)
+611
+„ j u l a h a a n d Paoli ( „
+„
+9)
+.
+612
+„ divisions-of J u l a h a s
+.
+.
+.
+.
+613
+
+564
+565
+566
+567
+56S
+569
+57°
+
+305
+305
+3°5
+306
+306
+3°7
+3° 7
+3°7
+3°7
+308
+308
+310
+310
+3 "
+311
+3 "
+3"
+3'3
+313
+3'3
+3'3
+3'4
+314
+3H
+3'5
+316
+316
+31S
+317
+3'7
+3'7
+3'7
+3'7
+318
+3'9
+3>9
+3[9
+319
+320
+320
+320
+320
+322
+322
+S22
+322
+323
+323
+323
+323
+
+614
+615
+616
+617
+618
+619
+620
+621
+622
+623
+G24
+625
+626
+627
+628
+629
+630
+631
+632
+633
+S34
+635
+636
+637
+638
+639
+640
+641
+642
+643
+6+4
+645
+646
+647
+
+T h e G a d a r i a ( C a s t e N o . 73)
+.
+.
+.
+„ Kanera ( „
+„ 170)
+T h e W a t e r m e n , Boatmen, a n d Cooks
+„ Jhi'nwar ( C a s t e N o . 15)
+.
+.
+.
+„ divisions of J h m w a r , M a c h h i , a n d M a l l a h .
+„ M a c h h i a n d M e n ( C a s t e N o . 28)
+„ B h a t y a r a a n d B h a r b h u n j a ( C a s t e N o s . 92
+and 108)
+„ Mallah and Mohana (Caste No. 42) ,
+„ Dhinwar of the Jamna
+.
+.
+.
+.
+The Workers in wood, iron, stone, and clay
+„ Lohar
+(Caste No. 22) .
+• „ Siqhgar
+( „
+„ 157) .
+.
+.
+.
+„ Dhogri
+( „
+„ 153) .
+.
+.
+.
+„ Tarkhan
+( „
+„ 11) .
+„ Kamangar ( „
+„ 132)
+.
+.
+.
+.
+„ Tilavi
+( „
+„ 149) .
+.
+.
+.
+„ Raj
+( „
+„ 93) .
+„ Khumra
+( „
+„ 171) .
+„ Kumhar
+( „
+., 13)
+.
+.
+.
+.
+The Workers in other .netals a.^d -minerals
+„ Sunar
+( 0 " . _ N o . 30)
+„ Nyaria
+( „
+„ 131)
+„ Daoli
+( „
+„ 134)
+•
+„ Thathera( „
+„ 115)
+.
+„ Agari
+( „
+„ 109)
+.
+.
+.
+.
+„ N t i n g a r a n d S h o r a g a r ( C a s t e N o s . 76
+a n d .154)
+„ C h u r i g a r ( C a s t e N o . 139) .
+.
+.
+.
+T h e W a s h e r m e n , d y e r s , a n d tailors .
+„ D h o b i a n d C h h i m b a ( C a s t e N o s . 32 a n d 33)
+„ Lilari a n d R a n g r e z ( „
+„
+67 „ I I 0 )
+„ C h a r h o a ( C a s t e N o . 54)
+.
+.
+.
+„ Darzi
+( „
+„ 61) .
+T h e Miscellaneous a r t i s a n s
+.
+.
+.
+.
+„ P e n j a , Teli, a n d Q a s s a b ( C a s t e s N o s . S3,
+
+648
+649
+652
+653
+654
+S55
+656
+657
+
+„
+
+K a l a l ( C a s t e N o . 56)
+
+„
+„
+„
+„
+„
+„
+
+659
+660
+661
+662
+663
+
+„
+„
+
+B a r w a l a a n d B a t w a l ( C a s t e N o s . 49 a n d 78)
+Meg
+( C a s t e N o , 57)
+.
+.
+.
+.
+Diimna ( „
+„ 41)
+Barara ( „
+„ 137)
+.
+.
+.
+.
+Sarera ( „
+„ 97)
+. , .
+Koli a n d D a g i ( C h a n a l , H a l i , a n d S e p i )
+( C a s t e N o s . 6(5 a n d 5 0 ) .
+R e h a r ( C a s t e N o . 176)
+.
+Dosali ( „
+„ 17S)
+.
+.
+.
+.
+
+„
+
+Ghat
+
+(
+
+„
+
+„
+
+151)
+
+.
+
+.
+
+.
+
+.
+
+323
+323
+324
+325
+325
+.325
+325
+32S
+32S
+326
+327
+328
+328
+32 3
+328
+329
+329
+329
+329
+
+,,
+
+,P
+33"
+330
+330
+330
+331
+331
+333
+333
+333
+333
+333
+333
+335
+335
+333
+338
+333
+338
+339
+339
+340
+340
+340
+340
+
+
+
+===== page 14 (prose, tesseract) =====
+TABLE OF CONTENTS,
+Para, |                                      | Page. I Para, |                                os Page.
+CHAPTER VIE—AGE, SEX, AND CIVIL CONDITION.
+PART I.—THE AGES OF THE PEOPLE.
+664 | Introductory .    .    .    .    .    «| 342 |) 674 | Female age statistics     .    .    .    .    U9
+665 | Causes of error inthe figures. . » —« | 342 |] 676 | The effects of early marriage.    .    .    +) 331
+667 : The first five years of lite      .    .    .    +| 344 678 | Causcs of the high proporzion of children to !
+669 | Panjdb Ages compared with European standards| 345             adults.     .     .     .     :     .     .     “| 353
+670 ; Age Statistics for different parts of the Province | 347    679 | Average life, rates of mortality, expectation,
+672 |  ”    »    ”    ”   religions .   .   of 348      ! and probable age .   .   .   .   .   1 35+
+S
+2                                       PART I1.—THE CIVIL CONDITION OF THE PEOPLE.
+8                      680 | Introductory.    .    .    .    .    .    +) 355    691 Civil condition of the several religions.    360
+&                    681 | Marriage distinct from cohabitation «   .   .    55   693 on     ”    » the sexes compared   +. 362
+~                                        4                                          3        9.                   »                T               . 3
+Ss                        682 | Restrictions upon inter-marciage    .    .    +{ 355    6u4 ' oy      »     in towns and villages    .    wb 362
+N                     684 | Inducements to, and restrictions upon, marriage | 356    696 i Polygamy .    .    .    :    :    .    .    2 382
+$                     685 Widow Marriage.    .    -    oe    wf  357    6g8 | Polyandry .    .    .    .    .    .    .    6. 305
+°                         686 | Civil condition in Europe and the Panjab     +; 357    699 | Relations between the sexes in Kulu and Lahui 365
+e                          637 |»      »     » Various parts of the Province | 357         1                                               jl
+J
+=                                                                                 ——__——
+3
+ra                                         PART I].—THE PROPORTIONS OF THE SEXES.
+5
+>                           700 | Sex statistics in the Panjab.     :     .     . |  367     707, The proportion of the sexes among the various |
+=                         701 | Proportion of the sexes at different ages .    +} 367        | castes.     :    .    .    :     .     :    ea
+>                   702     »    no»   » 5, birth and in infancy. 368   708 | Causes of the excess of males in the Panjab !
+3                           705 | Birth rates of the sexes compared for the                  Infanticide. .     :     :     .     :     :     -' 372
+£                                   Panjab and Europe     -     .     .     :     «| 370 |] 710 | Opinions of Officers on the prevalence of [nfan-
+2                         706 |The proportion of the sexesin towns and villages                ticide    :    :    :    :    :    :    +, 323
+5                              { and in different districts      :    .    :     .' 370 Wf za | Conclusions as ta the prevalence of Infantiade.'! 375
+3
+Ee
+Ss                                                                               TO
+2                                                  CHAPTER VIII~—THE OCCUPATIONS OF THE PEOPLE.
+3
+5                                                                                  —_
+=                                           PART I.—GENERAL AND COMPARATIVE.
+z                           712 | Unsatisfactory nature of the figures for occupa: :          73t | Total agricultural population —.     .    .     2 BS3
+5                                tions     :     .     .     .     :     :     .     » 376     732 Village menia’s       :     .     :     .     .     + 353
+=                          713 : The industrial ceconomy of England and the,          735 | The workers in fabrics and dress    .    .    304
+=                        |  Panjab.    .    :    .    .    .    .    . | 376    730° 4, workers and dealers in food    .    .   *, 355
+8                          gi4 Difficulties of classification     .     :     :     .! 397    737 -Miscel'aneous industries     .    .     .     2 A835
+<                          715 , Unsuitability of the classification adopted     + 377    738 , Total industna. class .    :    .    .    .    of 385
+£                            717 | Reasons why the English system was adupted .j; 377     739 | The labouring class.     .     .     :     .     ee)
+&                          718 ' Record of occupations in the schedules.     .. 378    740 | oy Mercantile class.     .    .     :    .    2 385
+>                          739 | Arrangement of the occupation tables    .     +! 378     74a    » unproductive class    .    .    .    .     » 385
+>                            720 ' Suggestions fora future Census      .     .     » 378     742 | The occupations of women      .     :     :     ai 338
+£                           qa . General distritevion of mele orcupations       +, 379     743 Errors in the record of female occupations     » 386
+8                            922 | Government servants     .     :     .     .     |  379     744 | The agricultural occupations of women.     ~ 38?
+ro                          724 | Classification of Government servants    .    .| 379    347 + Distribution of female cuitivators    :    .    . 337
+&                            925. The agricultural and pastoral group .     .     of 381     748 Non-agricuitural occupations of females.     38g
+9                         720 | Land-owners   ‘    .    .    .    ’    ’    +, 38e    750 1 Occupations of children.    .    :    .    +, ay)
+927 .Tenants .    ’    .   .    .    .    .    +) 38t    731 - Summary of the distribution of the population |
+728 | Agricultural labourers    .    .    :    .    «| 382        i by occupations     :    :    .    .    .    . go
+729 | The pastoral class.    .    .    .    :    7  382    753 | Concluding Remarks,    .    .    .    .    +. 301
+730 ; Agriculture combined with other occupations .; 383          i                                                    !
+PART II.—DETAILED NOTES ON THE SEVERAL GROUPS OF OCCUPATIONS,
+754 | Officers of Government (I. 3, 1)     » + «| 392     772 , Packers, weighers, and measurers (ITE. 7. §} «| 304
+755 | Municipal and village Staff, and Officers of In-           773 | Porters and messengers (1IIL7. 6). | Sag
+dependent Governments (I. 1, 2. 3)     +, 392 He 774 Agricultural and pastoral group (VY. 8. t)     . |   3u4
+756 | The Army (lat). 6 6 ee 302 IP 775) Horiiculturists IV. 8. 3), 805
+757 : Priests and holy men (I. 3.1) .     .     .     +} 392     776 Persons engaged about animais (TV. 9, 1.)     ‘|   35
+758 ; Lawyers and others (1.3.2).    .    .    +! 392    777 | Mechanics iV. 10. 1 to £3)     .    :    .    + B85
+759 | Medical class (1. 3. 3)     .    .    .    .    + 203    778 , Workers and dealers in houses (WV. 10. 14)     5
+760 | Literary men (I. 3. 4)     ee ee, 393 7704»     ogy tursiture (We 10.15). 395
+761 | Artists (1. 3. 5)      .    :    .    .    .    | 393    780     »     »    ”    » Gyes, chenvicats, Xe.
+762 ,; Musicians and Bards (I. 3.6).    :    :    +: 303        |                         (V. 10. 16}     .    2) B05
+763 | Actors, conjurors, &e. (1.3.7) «    .    .    » 303    781      ”     ”    ”    py Woes (VOIR TS    el 3a5
+764 | Teachers and Pandits (I. 3.9) .    .    .    oi 308     782      ”      "     ”    vw Sk (VW. rn. 2)    .    e[ 00
+765 | Boarding-house keepers (hsar).    .    +] 393    783,    »     ”    ”    » eortorn (Vo mn 3).    + 308
+706 © Servants and menials (IT, §, 2) .     .     .     «| 393     784      »      ”     »     Mixed materiats (Varrng) 3.6
+767 | Mercantile men (THI. 6, 1)      .    .    .    «| 394    785 ‘    »     ”    -    » dress (Votre s)    ef] gu8
+768 , Shop-keepers (111.62).    .    .    .    «| 394    786      ”     a”    ”    w raw fadries We rr, 6) 61 305
+769 | Carriers by rail (IIL. 7. 1)     :    ‘    :    +} 304    787     »     ”    ”    w arimal food (Vez 1) 2° and
+770, ow    on roads ({11. 7. 2)    .    .     .    . |  304    788 :    »     ”    ”    » vegetable food (Wy12.2) 0 a7
+q71 |   ”     »» tivers (IIT. 7. 3)    ’    .    .    «| 304    789 |    »     ”    ”    w drinks, Xe. (We 12.3).  307
+viii                                             ;
+
+
+[original PDF text layer]
+TABLE
+
+Para.
+
+OF CONTENTS.
+
+Page,
+
+Para. 1
+
+| Pae=.
+
+CHAPTER VIK-AGE SEX, ANE CIVIL CONDITION.
+PART I.—THI: AGES OF TSE PEOPLE.
+66+
+66s
+667
+669
+670
+672
+
+342
+342
+344
+345
+347
+348
+
+Causes of e r r o r in t h e figures
+.
+.
+.
+.
+T h e first five y e a r s of life
+.
+.
+.
+.
+P a n j a b A g e s c o m p a r e d with E u r o p e a n s t a n d a r d s
+A g e S t a t i s t i c s for different p a r t s of t h e P r o v i n c e
+,,
+„
+.]
+»
+religions .
+
+674
+676
+678
+679
+
+349
+351
+
+T h e effects of early m a r r i a g e
+.
+.
+.
+.
+C a u s e s of the high p r o p o r t i o n of c h i l d r e n t o
+adults
+A v e r a g e life, r a t e s of m o r t a l i t y , e x p e c t a t i o n ,
+
+353
+354
+
+PART II.—THE CIVIL CONDITION OF THE PEOPLE.
+680
+681
+682
+6S4
+685
+686
+687
+
+M a r r i a g e distinct from c o h a b i t a t i o n .
+Restrictions u p o n i n t e r - m a r r i a g e
+I n d u c e m e n t s to, a n d restrictions u p o n , m a r r i a g e
+Widow Marriage
+.
+.
+. . .
+Civil c o n d i t i o n in E u r o p e a n d t h e P a n j a b
+„
+„
+„ v a r i o u s p a r t s of t h e P r o v i n c e
+
+700
+701
+702
+7°5
+
+S e x statistics in t h e P a n j a b
+.
+P r o p o r t i o n of t h e s e x e s a t different a g e s .
+„
+„ „
+„ „ b i r t h a n d in infancy.
+B i r t h r a t e s of t h e s e x e s c o m p a r e d for t h e
+
+706
+
+T h e p r o p o r t i o n of t h e s e x e s i n t o w n s a n d villages
+1 a n d in different d i s t r i c t s
+.
+.
+.
+.
+
+355
+355
+355
+356
+357
+357
+357
+
+69!
+693
+694
+696
+698
+699
+
+Civil condition of t h e several religions
+„
+„
+,, t h e sexes c o m p a r e d
+„
+„
+in t o w n s a n d v i l l a g e s
+
+.
+
+,
+
+R e l a t i o n s b e t w e e n t h e s e x e s in K u l u a n d L a h u l
+
+360
+362
+362
+362
+3«>5
+365
+
+PART III.—THE PROPORTIONS OF THE SEXES.
+367
+367
+368
+
+707
+
+T h e p r o p o r t i o n of t h e sexes a m o n g the various
+
+708
+
+37°
+
+710
+
+37°
+
+7II
+
+C a u s e s of t h e excess of m a l e s in the P a n j a b
+—Infanticide.
+.
+.
+.
+.
+.
+.
+.
+O p i n i o n s of Officers on t h e p r e v a l e n c e of I n f a n ticide
+.
+.
+.
+.
+.
+.
+.
+.
+C o n c l u s i o n s a s t o t h e p r e v a l e n c e of I n f a n t i c i d e .
+
+37'
+372
+373
+375
+
+CHAPTER VIII.-THE OCCUPATI ONS OF THE PEOPLE.
+PART I.—GEr1ERAL AND COIPARATIVE.
+712
+
+U n s a t i s f a c t o r y n a t u r e of t h e figures for o c c u p a -
+
+713
+
+T h e i n d u s t r i a l ceconomy of E n g l a n d a n d t h e
+
+7>4
+715
+717
+718
+719
+720
+721
+723
+724
+725
+726
+727
+728
+729
+730
+
+Difficulties of classification
+.
+.
+.
+.
+U n s n i t a b i l i t y of t h e classification a d o p t e d
+R e a s o n s w h y the E n g l i s h s y s t e m w a s a d o p t e d .
+R e c o r d of o c c u p a t i o n s in t h e schedules
+A r r a n g e m e n t of the o c c u p a t i o n t a b l e s
+S u g g e s t i o n s for a future C e n s u s
+G e n e r a l d i s t r i b u t i o n of m ? l e o c c u p a t i o n s
+
+754
+755
+
+Officers of G o v e r n m e n t ( 1 . 1 . 1)
+M u n i c i p a l a n d village Staff, a n d Officers of I n d e p e n d e n t ' G o v e r n m e n t s ( I . 1, 2. 3)
+T h e A r m y ( I . 2 . 1)
+.
+.
+.
+.
+P r i e s t s a n d holy m e n ( I . 3 . 1) .
+L a w y e r s a n d others ( I . 3 . 2)
+Medical class ( I . 3. 3)
+.
+L i t e r a r y m e n ( 1 . 3. 4)
+A r t i s t s (I. 3 . 5)
+.
+.
+M u s i c i a n s a n d B a r d s (I. 3. 6) .
+A c t o r s , conjurors, &c. ( I . 3, 7) .
+T e a c h e r s a n d P a n d i t s (I. 3. 9) .
+B o a r d i n g - h o u s e k e e p e r s ( I I . 5. 1)
+S e r v a n t s a n d m e n i a l s ( I I . 5. 2) .
+M e r c a n t i l e men ( I I I . 6. 1)
+S h o p - k e e p e r s ( I I I . 6. 2)
+C a r r i e r s b y rail ( I I I . 7. 1)
+„
+on r o a d s ( I I I . 7. 2)
+„
+„ r i v e r s ( I I I . 7 . 3)
+
+376
+
+Classification of G o v e r n m e n t s e r v a n t s
+T h e agricultural a n d pastoral group .
+
+A g r i c u l t u r e c o m b i n e d with other o c c u p a t i o n s
+
+.
+
+376
+377
+377
+377
+37S
+378
+378
+379
+379
+379
+33i
+33i
+381
+382
+382
+383
+
+731
+732
+735
+736
+737
+738
+739
+740
+741
+742
+743
+744
+747
+748
+75°
+751
+
+Total agricultural population
+
+.
+
+.
+
+.
+
+.
+
+3S3
+3S3
+384
+3S5
+3S5
+3S5
+385
+3S5
+
+T h e occupations of w o m e n
+E r r o r s in the r e c o r d of female o c c u p a t i o n s
+T h e a g r i c u l t u r a l occupations of w o m e n
+D i s t r i b u t i o n of female cultivators
+N o n - a g r i c u l t u r a l occupations of females .
+O c c u p a t i o n s of children
+S u m m a r y of the distribution of the p o p u l a t i o n
+
+386
+386
+0S7
+337
+3S9
+39°
+
+T h e w o r k e r s in fabrics a n d d r e s s
+,, workers a n d dealers in food
+
+„
+
+m e r c a n t i l e class .
+
+3
+
+?l
+
+390
+391
+
+753
+
+PART II.-DETAILED NOTES DN THE SEVERAL GROUPS OF OCCUPATIONS.
+
+756
+757
+758
+759
+760
+761
+762
+763
+764
+765
+766
+767
+768
+769
+770
+771
+
+viii
+
+392
+392
+392
+392
+392
+393
+393
+393
+393
+393
+393
+393
+393
+394
+394
+394
+394
+394
+
+772
+773
+774
+775
+776
+777
+77S
+779
+780
+781
+7S2
+7S3
+784
+785
+786
+787
+7SS
+789
+
+P a c k e r s , w e i g h e r s , a n d m e a s u r e r s ( I I I . 7. 5)
+P o r t e r s a n d m e s s e n g e r s ( I I I . 7. 6)
+A g r i c u l t u r a l a n d pastoral g r o u p ( I V . 8. 1)
+P e r s o n s e n g a g e d a b o u t a n i m a l s ( I V . 9. 1.)
+M e c h a n i c s (V. 10. 1 to 13)
+.
+.
+.
+.
+W o r k e r s a n d d e a l e r s in houses ( V . ro, 14)
+„
+„
+„
+„ furniture ( V . 10. 15)
+„
+„
+„
+,. d y e s ,
+chemicals, ;xx.
+"(V. 10. 16)
+„
+.,
+.,
+„ wools (V. n . 1) .
+„ silk (V. I I . 2)
+„
+,.
+,.
+,. cotton (V. I I . 3) .
+„
+„
+„
+,, m i x e d materials (V.11.4I
+„
+„
+„
+... d r e s s (Y. I I . 3)
+„
+„
+„
+„ raw fabrics ( V . n . 6) .
+„
+„
+„
+,. a n i m a l food ( V . 12. 1) .
+„
+„
+,.
+„ v e g e t a b l e food ( V . 12.2)
+„
+„
+„
+„ d r i n k s , Sec. (V. 12. 3) .
+
+394
+39+
+30+
+395
+3»5
+305
+395
+895
+395
+505
+306
+396
+396
+306
+396
+306
+597
+397
+
+
+
+===== page 15 (prose+table, pdf-layer) =====
+TABLE OF CONTENTS.
+Para.
+79°
+791
+
+797
+
+Page.
+
+Workers and dealers in dung,
+grease,
+&c.
+(V. 13- 1).
+•
+•
+„
+,,
+„
+„ hidesandleather(V.l3.2;.
+„
+„„
+•> oilsandgums(V.l4.1) .
+„
+-„
+„
+„ wood, &c. (V. 14. 2) .
+„
+„
+„
+,, leaves,
+grass,
+and
+straw (V. 14. 3-4). .
+„
+„ stone, bricks, earth,
+&c. (V. 13. 3). .
+.
+„
+„
+,,
+,, earthenware (V.15.4)
+„ glass (V. 15. 5) .
+
+397
+397
+397
+398
+398
+398
+•Wb
+398
+
+Para,
+798
+799
+800
+801
+802
+803
+804
+805
+806
+807
+
+Pajc.
+
+Workers and dealers in salt (V. 15. 6)
+„
+„
+„
+„ water (V. 15. 7) .
+„
+„
+„
+„ gold and silver(V. 15.8).
+„
+„
+„
+„ copper, tin, zinc, lead,
+brass, &c.(V. 15.9-13).
+,,
+„
+„
+„ iron (V. 15. 14) .
+General labourers (VI. 16. 1) .
+Persons of indefinite occupation (VI. 16. 2)
+„
+„ rank or property (VI. VJ. 1)
+„
+„ no true occupation (VI. 18. 1) .
+Note on the Imperial figures (Table XII)
+
+398
+398
+398
+399
+399
+399
+399
+399
+399
+
+CHAPTER IX.-EDUCATION IN THE PANJAB.
+807
+808
+
+809
+
+Introductory
+.
+.
+.
+.
+. ' •
+Figures compared with those of the Educational
+Department
+.
+.
+.
+.
+.
+.
+.
+State of education in various parts of the Province
+
+401
+40T
+
+812
+814
+
+State of education among the followers of the
+several religions
+.
+.
+.
+.
+.
+.
+Means and nature of education
+Progress of education
+.
+.
+.
+.
+.
+
+40J
+
+405
+406
+
+402
+
+CHAPTER X.-INSANITY, BLINDNESS, DEAF-DUMBNESS, AND LEPROSY.
+Introductory
+•
+Insanity in the various parts of the Panjab
+Figures
+for
+insanity
+compared
+with
+those
+of
+819
+last Census
+.
+.
+Insanity among the several religions
+„
+at the several ages
+. . . .
+822 Blindness in various parts of the Panjab .
+823 Figures for blindness compared with those of
+last Census •
+.
+.
+.
+•
+Blindness among the several religions
+„
+at the several ages
+. . . .
+825
+816
+
+408
+408
+409
+409
+410
+411
+412
+412
+412
+
+Deaf-dumbness in various parts of the Panjab .
+Figures for Deaf-dumbness compared with those
+of last Census
+. . .
+. . .
+828 Deaf-dumbness among the several religions
+„
+at the several ages .
+829
+830 Leprosy in various parts of the Panjab
+831 Figures for Leprosy compared with those of last
+Census
+832 Leprosy among the several religions
+„
+at the several ages
+. . . .
+833
+826
+827
+
+414
+414
+414
+415
+416
+417
+4<7
+
+BOOK II-THE OPERATIONS OF THE CENSUS.
+CHAPTER XL-THE CENSUS OF THE PROVINCE.
+PART I.-PRELIMINARY OPERATIONS.
+834 Territorial sub-division into Census units.
+83s The Index-register and Circle-map .
+836 House-lists and Block-maps
+Definition of a house
+. . . .
+Suggestions fof the future
+. . . .
+841 Occupied and unoccupied houses
+842 Halting-places and camping grounds entered
+in the House-lists
+S43 Entry of families
+Statistical units to be recorded
+
+421
+421
+421
+422
+424
+424
+424
+424
+42s
+
+84s
+847
+849
+850
+851
+853
+856
+857
+
+Demarcation of urban limits
+Size of Census Sub-divisions
+Statistics of Census agency
+Aid afforded by independent departments
+Preparation of the preliminary record by
+lage accountants
+Non-official agency
+.
+.
+.
+.
+.
+Characters used by the Enumerators
+Progress of the work
+. . . .
+
+430
+432
+433
+435
+
+PART II.—THE ENUMERATION OF THE PEOPLE.
+I The preliminary record
+Date of the final Census
+The final Census
+
+858 I The form of schedule , ' .
+860 The Enumerators' books .
+861 j Preliminary practice of Enumerators
+
+43S
+439
+439
+
+PART III. -SPECIAL MEASURES.
+866 Municipalities .
+867 Cantonments
+868 Military Census
+870 The Khaibar troops
+871 Public institutions and ganigs of workmen
+872 Private schedules
+874 Officers in camp
+875 European Census in general
+876 Railway Census
+
+441
+441
+441
+442
+442
+442
+443
+
+879
+880
+882
+883
+884
+
+Boat Census
+. . . .
+River turnpikes for Boat Census
+Travellers
+. . . .
+Nomad population
+The Census of Tcri and Tanawal
+Montane and Sub-montane Tracts
+Census of Lahul and Spiti
+Other special cases .
+
+443
+445
+445
+446
+446
+446
+447
+447
+
+
+
+[tesseract OCR of this page]
+TABLE OF CONTENTS.
+Para.      :                                Page. I Para,                                     j Page,
+790 | Workers and dealers in dung,    grease, &c,   :        798 | Workers and dealers in salt (V. 15. 6)     :     .  398
+G33: De evtaaan, OT 32      » oy water (V95. 7). | 398
+791      » oo» 9» hidesandleather(V.13.2)., 397 [J 800      » oo» ow yy Goldandsilver(V. 15.8). 398
+792     ”    »    ”    » oilsand gums(V.14.1) .| 397   801     ”    ”    ”    » copper, tin, zinc, lead, |
+793; »     » ow» Wood, &e. (V. 14.2) «| 398                                 rass, &C.(V.15-9-13).| 309
+794     ”     » on ow Weaves, grass, and         802     ”     » 9» iron (Veg. 14). ) 399
+straw (V. 14. 3-4). «| 398    803 | General labourers (VI. 16.1).     .     .     +) 399
+795      ”     ”    »    » stone, bricks, earth,          804 | Persons of indefinite occupation (VI. 16.2). |  399
+796                           &c. (V. 15.3). . «| 398 FE 805      » —  fank or property (VI. 17.1).     -' 309
+»     ”    »    » eatthenware (V.15.4) | 398    806      ”    » NO true occupation (VE. 18. 1).    -| 399
+797      »     »    »    » glass (V.15.5) .    «| 398    807 | Note on the Imperial figures (Table X1i)     .| 399
+~                                                      CHAPTER IX.—-EDUCATION IN THE PANJAB.                             ;
+3                 807 j Introductory .   :   .   .   :   .   -} 401   810 | State of education among the followers of the |
+N                         808 | Figures compared with those of the Educational                   several religions .  .     :     :     1 goa
+eS                                Department .     .     .     .     .    .    +] 401     812 | Means and nature of education     .     .     «| 405
+x                        80g | State of education in various parts of the Pro-           814 | Progress of education .  «.  . . Fg
+S                                 vince.     :     :     :     .     .     .     zl 402                                                          |
+N
+a
+2
+no                                                                             —
+8
+©
+°                                                         7                            ml                                              a
+3                      CHAPTER X.-INSANITY, BLINDNESS, DEAF-DUMBNESS, AND LEPROSY.
+Fd                        816 : Introductory 5 we ee    -{ 408 | 826 | Deaf-dumbness in various parts of the Panjab. [413
+3                           817 | Insanity in the various parts of the Panjab    -| 408 |} 827 | Figures for Deaf-dumbness compared with those
+z                         19 | Figures for insanity compared with those of                   of last Census     :     :     .     .     .     -| 414
+~                              |   fee Census        .     .     .     .     .     -| 409     828 | Deaf-dumbness among the several religions .| 414
+3                         820 ; Insanity among the several religions     .     -| $09} 829         »         at the several ages  .     .     rer’
+2                        821 |    ”    atthe several ages.     .    .    «| 410    830 | Leprosy in various parts of the Panjab.     2) gts
+5                           822 | Blindness in various parts of the Panjab.     «| qit     831 | Figures for Leprosy compared with those of last |
+£                  823 | Figures for blindness compared with those of              Census .   :   .   .    .   .   .   | 416
+5                               Bast Census °-    .    :    :     :     :     .| 412    832 | Leprosy among the several religions     .     .) gt
+s                        824 | Blindness among the several religions.     +) 4t2    833     ”     at the several ages.     .     .     -| gt7
+E                          825 |     ”     atthe severalages . «+ | 42                                                            |
+6
+5                                                                          ee
+2                   .
+2                                                                                           .
+=                                             BOOK IL—THE OPERATIONS OF THE CENSUS.
+5                                                                     :
+s
+5                                                                            a
+=
+§                                  CHAPTER XI.—THE CENSUS OF THE PROVINCE.
+g                                                                                  ~
+é                                               PART I.—PRELIMINARY OPERATIONS.
+>
+=                       834 ; Territorial sub-division into Census units.    «| 421    845 | Demarcation of urban limits.    .    .    olde
+I                        835 | The Index-register and Circleemap .     .    «| 421     847 | Size of Census Sub-divisions  .     .     .     toa
+8                        ase | House-lists and Block-maps .     .     .     +) 420     849 | Statistics of Census agency     .     :     .     Ly
+g                           $38 | Definition of a house      .     .     .     .     +) 422     850 | Aid afforded by independent departments      +) 43°
+8                      840 | Suggestions fot the future.    :    .    .    «| 424    851 | Preparation of the preliminary record by vil- |
+841 | Occupied and unoccupied houses.     .     «) 42g            lage accountants.     .     :     :     .     +) 430
+842 | Halting-places and camping grounds entered       853 | Non-official agency .   :   :   .   :   +} 432
+in the Prouse-lists  .     .     .     .     .     -| 424     856 | Characters used by the Enumerators      :     -| 433
+843 | Entry of families    .     .     .     :     .     «| 424    857 | Progress of the work      .     :     :     :     “1 435
+$44 | Statistical units to be recorded       .     .     «) 425                                                                   |
+_ PART I.—THE ENUMERATION OF THE PEOPLE.
+858 | The form of schedule . >.     .     ‘     .     «1 436     862 | The preliminary record     :     .     :     | $38
+860 | The Enumerators’ books .     .     :     .     «| 437    863 | Date of the final Census .     .     .     .     -) 439
+861 . Preliminary practice of Enumerators     :     «1 438    864 | The final Census    :     .     .     :     .      H  439
+PART I1].—SPECIAL MEASURES.
+866 | Municipalities .    .    .    .    .    .    «{ 441    878 | Boat Census.    .    .    :    .    :    ol 445
+867 | Cantonments .    .    .     :    :    .    «| 440    879 | River turnpikes for Boat Census    :     :     | 445
+868 | Military Census     .    .    .    .    .    «| 4at    sho  Travellers      .    .    .    .    :    :    ol 445
+870 ! The Khaibar troops .    .     .     :    .    «| 442    882 | Nomad population.     .     :     :     :     .) 446
+871 | Public institutions and gangs of workmen      +1 442     $83 | The Census of Teri and Tan4wal.     .     +) £46
+872 ; Private schedules.     .     .     :     .     «| 442     884 | Montane and Sub-montane Tracts.     .     -) 446
+874 | Officers in camp     .     :     :     :     .     «| 443     886 | Census of Lahul and Spiti     :     :     :     -) 47
+875 | European Census in general.    :    -    +] dag    887 | Other special cases.    :    :    .    :    - | 447
+876 | Railway Census              :    .    .    «| 444
+3                                                                                                 ix:
+
+
+===== page 16 (prose, tesseract) =====
+TABLE OF CONTENTS.
+a a
+Para, |                                   | el | Para. |                                    Page.
+CHAPTER XIL—THE PREPARATION OF THE FIGURES.
+PART I.—ABSTRACTING THE FIGURES.
+883 | Vilage abstracts    .     :     :     .     :     -| 448    895 | The process of abstracting     .     :    .     .) $50
+889 , Transliteration and collection of schedules     «| 448} 846 | The system of check      :     .     :     .     .) 45t
+8go | Tahsil abstracts     :    :    .    .    :    of 448    897 ] Proposed system of abstracting     :    :      | $52
+891 | Despatch of schedules to the divisional offices .| 449    898 | Cost versus Accuracy     :    :    :    :    - 452
+892 | Macbinery for abstracting and tabulating the          899  Departure from the entries in the schedules 6+ 453
+figures   .     :     .     .     .     .     .     «| 449     goo | Uulity of the preliminary and village abstracts | 453
+8                             894 | Preliminary examination of schedules     .     «| 450                                                           '     ~
+x
+5
+x                                                                PART II.—TABULATION OF THE FIGURES.
+Oo
+a                            got; The Village-tables —-     ‘     :     :     :     -| 455 f} 912 | Floating population .     :     :     .     .         360
+3                       go2 Mode of filling up the tables... «| 455 f} 913 | European chedules ©.     | eo
+f2)                            g03 { System of check     .     .     .     .     .     +} 455    g14 | Tabulation of tribal sub-divisions —.     :     . | 460
+<                             95 | Classification of entnes —.     .     .     .     -) $56    915 | Preparation of divisional tables and tahsil
+—                           go7 | Errors in classthcation    .    .    .    .     -| 487           suminaries    .    .    .    :     .    .     .) gt
+3                             gog | Units of tabulation—towns and villages.     «| 458 gt6 | Progress of the work      .     .     .     .     .) gt
+rl                             gio          ”          —village boundartes .     -| 459    gt7 | Changes in the instructions issued        :      |  Ga
+3                          gtr | Towns and villages—precautions adopted and          gS | Evil effects of those changes.    :    :     sl 362
+=                                 |   suggested.     :     .     .     .     .     «| 459                                                          t
+5
+2g                                                                                   ———_—_
+2
+3                                            PART III.—COMPILATION OF THE FIGURES.
+e
+8                              920 | The central compilation office       .     .     «| 464     927 | Classification of caste entries.     :     .     .) 467
+g                           gzt | Translation of the divisional tables      :    -{} 464    928 + Tribal sub-divisions      .     :     .     .     ry,
+E                           g22 | Compilation of the figures     .    .    .    ~f 464    929 ‘ Laborious nature of the work.     :     .     L) g68
+=                            923 \ Adjustment of errors     .     .     .     .     «fh 464    930 | Classification at the next Census.     .     ers}
+.                         925 | Classification of entries.    .    .    .    »} 366    931 | Progress and completion of the work     :    .. 469
+2                        926 | Principles of classification    :    -    -} 466                                               |
+z                                                                                —— —__—__
+2
+=
+5                                   CHAPTER XHI-—MINOR POINTS AND SUGGESTIONS.
+E                                                                                    —_
+<
+3                                                   PART I.—SUBSIDIARY MATTERS.
+x
+<                               933 | Legislation and proceedings under the Act     -) 47     943 | Translation of instructions      :     :     .     .) 477
+ca                           934 | General attitude of the people .    .    .    +] 472    944 | Printing of forms and instructions .     :     2) 478
+3                     936 , Correctness cf .esults   .   .   -   .   |) 473   945 | Distribution of    ”      ”     :   .    , 478
+g                         939 | Crugress Reports    .    .    .    .    .    «| 476    946 | Consumption of schedules     :        :    sto4r3
+2                             940 | Inspection .     :     :     .     :     .     .     -| 476 I] 948 | Expenditure     .     :     .     .     .     .     .[| 480
+2                         941 | District and Divisional Reports.    .    .    «| 477    949 | Certificates and rewards .    .    :    :    wl g8o
+8                              942 | Commissioner’s share in the work.     .     -l 477                                                           |
+PART II.—CENSUS IN NATIVE STATES.
+so | Form of schedule for Native States .     .     : |  481 I  952 Kapurthala Census, incomplete      :     .     ot g82
+gst \ Nature of work in      ”    ”    .    .    «} 481    953 | ‘Tabulation in Native States.    :    :    2. 482
+PART III.—DIFFICULTIES AND SUGGESTIONS.
+954 | Difficulties and suggestions     .     - + { 483 f} 961 | Abstracting the figures.     :     :     :     486
+955 | Preliminary operations    .    .     .    .     «| 483    g62 | Tabulation of ,,      ”     .     :     .     .     J 386
+956 | Agency    .    .     .     ‘     .     .     .     «) 484    963 | Compilation —,,     ”     .     .     :     :     2 $86
+957  the form of, and entries in, the Schedules and            964 | Issue of instructions and schedules.     .     J) g86
+the Enumerators’ Books.     .    .    .    «| 484    965 | Census in Native States      .    .    .    . aS?
+958 | Preliminary record and final enumeration     «| 485    966 | Form of final tables      :    .    .    .    .) 487
+959 | Special measures    .    .     .    .    .    -| 485    967 | Final counsel to my successor.     :    :     487
+g60 | Discretion to be allowed in enumeration .     ot 485
+PART IV.—THE LAST.
+968 | Notice of officers     .     .     :     ooo.     : |  488 ||  970 | Success of the Census-scheme .          .     » 488
+“x
+
+
+[original PDF text layer]
+TABLE O F
+
+CONTENTS.
+
+CHAPTER X I I - T H E PREPARATION OF THE FIGURES.
+PART I.—ABSTRACTING THE FIGURES.
+
+894
+
+Village abstracts
+T r a n s l i t e r a t i o n a n d collection of schedules
+Tahsil abstracts
+D e s p a t c h of schedules to the divisional offices .
+M a c h i n e r y for a b s t r a c t i n g a n d t a b u l a t i n g t h e
+figures
+P r e l i m i n a r y e x a m i n a t i o n of schedules
+
+901
+902
+9°3
+9°5
+907
+909
+910
+911
+
+The Village-tables
+Mode of filling up the tables
+System of check
+.
+.
+.
+.
+.
+Classification of entries
+. . . .
+Errors in classification
+. . . .
+Units of tabulation—towns and villages .
+„
+—village boundaries .
+Towns and villages—precautions adopted anc
+
+890
+
+448
+44»
+448
+449
+449
+450
+
+80S
+896
+»97
+898
+899
+900
+
+T h e process of a b s t r a c t i n g
+T h e s y s t e m of check
+.
+.
+.
+.
+P r o p o s e d s y s t e m of a b s t r a c t i n g
+Cost versus A c c u r a c y
+.
+.
+.
+.
+D e p a r t u r e from t h e entries in the schedules
+Utility of the p r e l i m i n a r y a n d village a b s t r a c t !
+
+450
+451
+452
+452
+453
+
+PART II.—TABULATION OF THE FIGURES.
+455
+455
+455
+456
+457
+458
+459
+
+912
+913
+914
+915
+916
+917
+918
+
+F l o a t i n g population .
+E u r o p e a n schedules .
+T a b u l a t i o n of tribal s u b - d i v i s i o n s
+P r e p a r a t i o n of divisional t a b l e s
+summaries
+.
+.
+.
+.
+P r o g r e s s of t h e work
+C h a n g e s in the i n s t r u c t i o n s issued
+Evil effects of those c h a n g e s
+
+460
+460
+460
+461
+461
+462
+462
+
+459
+
+PART III.—COMPILATION OF THE FIGURES.
+920
+921
+§22
+923
+925
+926
+
+464
+464
+464
+464
+466
+466
+
+T h e c e n t r a l c o m p i l a t i o n office
+T r a n s l a t i o n of t h e divisional t a b l e s
+C o m p i l a t i o n of the figures
+A d j u s t m e n t of e r r o r s
+Classification of e n t r i e s
+P r i n c i p l e s of classification
+
+927 I Classification of c a s t e e n t r i e s
+928 i T r i b a l s u b - d i v i s i o n s
+929 • L a b o r i o u s n a t u r e of the work .
+930 i Classification a t t h e n e x t C e n s u s .
+931 1 P r o g r e s s a n d completion of the work
+
+457
+467
+463
+469
+409
+
+CHAPTER XHI--MIN0R POINTS AND SUGGESTIONS.
+PART I.—SUBSIDIARY MATTERS.
+933
+934
+936
+939
+940
+941
+942
+
+Legislation a n d proceedings under the Act
+G e n e r a l a t t i t u d e of the p e o p l e
+C o r r e c t n e s s of . e s u l t s
+r r o g r e s s Reports
+Inspection
+.
+.
+.
+.
+District a n d Divisional R e p o r t s .
+C o m m i s s i o n e r ' s s h a r e in t h e w o r k
+
+95°
+951
+
+F o r m of schedule for N a t i v e S t a t e s
+N a t u r e of w o r k in
+„
+„
+
+47'
+472
+473
+47<5
+476
+477
+477
+
+943
+944
+945
+940
+948
+949
+
+T r a n s l a t i o n of i n s t r u c t i o n s
+P r i n t i n g of forms a n d i n s t r u c t i o n s
+D i s t r i b u t i o n of
+„
+„
+C o n s u m p t i o n of schedules
+Expenditure
+.
+.
+.
+.
+Certificates a n d r e w a r d s .
+
+477
+473
+4/S
+473
+4S0
+4Sc
+
+PART II.—CENSUS IN NATIVE STATES.
+481
+
+952 1 K a p u r t h a l a C e n s u s , i n c o m p l e t e
+953 ' T a b u l a t i o n in N a t i v e S l a t e s
+
+4? 2
+4S2
+
+PART III.—DIFFICULTIES AND SUGGESTIONS.
+954
+955
+956
+957
+958
+959
+960
+
+Difficulties a n d s u g g e s t i o n s
+.
+Preliminary operations
+.
+Agency
+.
+.
+.
+.
+.
+.
+.
+.
+T h e form of, a n d e n t r i e s in, the S c h e d u l e s a n d
+the E n u m e r a t o r s ' Books.
+.
+.
+.
+P r e l i m i n a r y record a n d final e n u m e r a t i o n
+Special m e a s u r e s
+Discretion to be allowed in e n u m e r a t i o n
+.
+
+483
+483
+4S4
+484
+485
+4S5
+4S5
+
+961
+002
+q»1
+964
+965
+966
+967
+
+A b s t r a c t i n g the figures
+T a b u l a t i o n of ,,
+„
+Compilation
+„
+,,
+Issue of instructions a n d schedu
+C e n s u s in N a t i v e S t a l e s
+F o r m of final t a b l e s
+F i n a l counsel to m y successor
+
+PART IV.—THE LAST.
+g68 I Notice of officers
+
+, I
+
+488 II
+
+070 I Success of the C e n s u s - s c h e m e
+
+4^6
+4»
+4SS
+4S6
+4S7
+4S7
+4*7
+
+
+
+===== page 17 (prose+table, pdf-layer) =====
+TABLE OF CONTENTS.
+P»ec
+
+APPENDIX C.-SUPPLEMENTARY TABLES.
+Area, population, &c, of tahsils
+Cultivation, revenue and rent, &c. .
+.
+.
+Birth-place—Distribution of residents bybirthplace.
+.
+.
+.
+.
+.
+.
+.
+.
+Birth-place—Distribution of birth-places by residence
+Birth-places—Figures for towns and villages .
+Migration—-Total gain and loss by migration
+for Districts and States
+Migration—Movement of persons between
+Districts
+.
+.
+.
+.
+.
+.
+.
+
+492
+
+496
+498
+498
+500
+502
+
+H
+
+Migration—Movement of males and females
+between Districts
+Future population—Estimate for each year from
+1882 to 1891
+K Municipal Towns—Population for 1868, 1875,
+and 1881 .
+L Death-rates—Annual Death-rates for Districts
+from 1868 to 1881 .
+.
+. . .
+M Age —Distribution by age of every 10,000
+males, females, and persons in each District .
+
+1
+
+516
+
+508
+
+APPENDIX D.-INSTRUCTIONS ISSUED IN CONNECTION WITH THE PANJAB
+CENSUS OF 1881.
+Preliminary
+.
+.
+.
+.
+.
+.
+.
+Demarcation of Blocks and selection of agency .
+House-numbering and preparation of house-lists
+Preliminary record
+Military Census
+
+522
+522
+528
+532
+536
+
+I Railway Census
+I Boat
+I Final enumeration.
+I Preliminary tabulation
+I Towns
+
+538
+539
+540
+541
+543
+
+
+
+[tesseract OCR of this page]
+                        TABLE OF CONTENTS.          ,
+ee    TS    ——   ee
+Tae |                                    | Page. Tate, |                                    | Page.
+ne
+APPENDIX C.—SUPPLEMENTARY TABLES.
+A | Area, population, &c., of tahsils    .    .   «| 492    H | Migration—Movement of males and females |
+B | Cultivation, revenue and rent, &. .  . «| 496      between Districts. . . 5 ws} 510
+C | Birth-place— Distribution of residents by birth-            J | Future population—Estimate for cach year from }
+place.  .  .  .  re es  -| 498      1882 to 1891 :  - ee  .  .  .| 512
+D | Birth-place—Distribution of birth-places by resi-       K Municipal ‘owns—Population for 1868, 1875, |
+dence   .   .   .   :   .   oe   «| 498        and 1881.   -   .   .   .   .   :   of 514
+E | Birth-places—Figures for towns and villages .} 500 ff L | Death-rates—Annual Death-rates for Districts |
+F  Migration Total gain and loss by migration           from 1868 to 1881...   _ oe   +1 516
+for Districts and States.   .   .   .   «| 502    M | Age —Distribution by age of ever:  10,000 |
+G | Migration— Movement  of persons between             males, females, and persons in each District -| §18              :
+41 Districts     .   .   . 8 ee   « §08                                        |
+n
+8
+2
+5                       .                         —_—_—————
+<
+=                     APPENDIX D.—INSTRUCTIONS ISSUED IN CONNECTION WITH THE PANJAB
+2                                                     CENSUS OF 1881.
+2                  Preliminary    oe   .   ‘   .   .   .   - | $22 |} Railway Census     oo.   o 6   .   .   -| 538
+c                     Demarcation of Blocks and selection of agency -    «| $522 {f Boat      ”       .    :    :    :    :    :    «| 539
+2                 House-numbering and preparation of house-lists . | 528 |] Final enumeration.   .   .   :   :   :   .   -| 540
+8                  Preliminary record   .   .   .   .   .   .   . | 532 }{ Preliminary tabulation    .   .   :   .   .   .) 54
+2                  Military Census     .   .   . oe ee | 536 Hf Powns     :   :   :   foo.   .   .   .   | 543
+3                                                   sp     ee
+=
+S
+8
+2
+S
+2
+©
+2
+S
+E
+£
+=
+6
+£
+2
+2
+z
+8
+z
+£
+=
+E
+&
+<
+£
+<
+3
+3
+3
+§
+5                                               SS
+8
+a
+
+
+===== page 18 (prose+table, pdf-layer) =====
+STATISTICAL ABSTRACTS.
+
+Leading. Statistics for the Natural Divisions of
+the Province .
+' .
+Urban and Rural populations of the Province .
+Classification of Towns and Villages for the
+Province
+Distribution of Population over Towns and Villages grouped according to size, for the Province
+Distribution of',population among Towns and
+Villages grouped according to size, for England and the Punjab
+.
+Average population per Village and'Town for
+Districts and major States, arranged in order
+of magnitude
+.
+.
+•
+_•
+•
+Relative sises and average population of Villages and Towns for the Provinces of India .
+Proportion of Rural to total population in
+each District in order of magnitude
+Proportion of Rural to total population for each
+Religion in each Division
+.
+•
+Prevalence of each Religion compared with its
+proportion of Rural population for each
+Division
+.
+.
+.
+.
+•
+•
+•
+•
+Distribution of the population of the Province
+among Districts and States, arranged in order
+of magnitude
+.
+.
+.
+.
+.
+.
+.
+Distribution of the urban, rural, and total
+population of British Territory among Districts and Divisions, arranged in order of
+magnitude
+.
+.
+•
+•
+Area, Population, and Density for Pan jab Divisions, Indian Provinces, and European States,
+arranged in order of density
+. . . .
+Density of rural and total population together
+with statistics of rainfall, irrigation, and
+cultivation for Districts, arranged in order of
+density
+Density of total, rural, and agricultural population on Cultivated and Culturable areas,
+together with statistics of rainfall, cultivation, and irrigation for Districts, arranged in
+order of density
+.
+.
+.
+.
+.
+.
+Average distance from village to village for
+Districts, arranged in order of magnitude
+Number of families and persons per House for
+Districts and States, arranged in order of
+40&41
+magnitude
+Number of persons per Family for Districts and
+45i& 46
+States, arranged in order of magnitude.
+Prices of grain from 1840 to 1880 .
+53
+Quinquennial statistics of Progress from 1863
+to 1880 .
+.
+.
+. _ .
+.
+.
+55
+Annual vital statistics, rainfall, and prices
+from 1862 to 1880
+55
+Proportions of the Sexes among Migrants for
+60
+Districts
+61
+Migration from and to the Punjab ,
+Urban and rural immigration from extraIndian Asia
+64
+Migration between the Panjdb and the Rdjput&na States
+65
+Urban andrural immigration from extra-Pro67
+vincial
+I n d i a . . . . . . .
+70
+Migration to and from Bahuwalpur
+„
+between British Territory and States
+oftheEastern Plains for DistrictsandStates.
+71
+Migration between certain Districts and certain
+72
+States of the Eastern Plains
+. . . .
+Migration between British Territory and Hill
+73
+States for Districts and States
+Migration between certain Districts and certain
+73
+Hill States .
+.
+.
+•
+•
+Proportion of its population Indigenous to each
+.7+
+District, arranged in order of magnitude ' .
+Proportion of its population Indigenous to each
+75
+State, arranged in order of magnitude .
+
+Gain and Loss by Exchange of papulation between Districts, arranged in order of density .
+Gain and Loss by Migration for Districts arranged in order of magnitude.
+Increase of population in Towns arranged according to size
+.
+.
+.
+.
+.
+.
+Details of migration to and from each District
+of British Territory.
+.
+.
+.
+.
+.
+Decrease in proportion of Males at successive
+enumerations for Districts, arranged in order
+of magnitude
+.
+.
+.
+.
+.
+.
+.
+Gain by migration compared with actual Increase for Districts
+.
+.
+.
+.
+.
+.
+Increase of population compared with Density
+for Districts
+.
+.
+.
+.
+.
+.
+.
+Increase of population between 1855, 1868, and
+1881 for Districts, arranged in order of magnitude
+.
+.
+.
+.
+.
+.
+.
+.
+Increase of population between 1868 and 1881
+for Districts, arranged in order of magnitude .
+Annual Death-rates from 1866 to 1SH1 for Divisions
+.
+.
+.
+.
+.
+.
+.
+.
+Increase in urban and total population for Districts
+.
+.
+.
+.
+.
+.
+.
+.
+Proportions of each Religion to total population
+for Indian Provinces, arranged in order of
+magnitude
+.
+.
+.
+.
+.
+.
+.
+Composition of the population by Religion for
+Districts and Stales, arranged in order of
+magnitude
+.
+.
+.
+.
+.
+.
+.
+Urban element in each Religion for Divisions .
+Composition of each Religion by Caste for the
+P r o v i n c e . . . . . . . .
+Progress of each Religion since 1868
+Distribution of Hindus by Districts and States,
+arranged in order of magnitude
+Distribution of male Hindus by Caste for Divisions
+.
+.
+.
+.
+,
+.
+.
+Distribution of Jains by Districts and States,
+arranged in order of magnitude
+Distribution of male Jains by Caste for Divisions
+Distribution of Sikhs by Districts and States,
+arranged in order of magnitude
+Distribution of male Sikhs by Caste for Divisions
+Sikh population at successive enumerations for
+certain Districts
+Proportions of Sects among rural and total
+Musalmdn population for Districts arranged
+in order of magnitude
+.
+.
+.
+.
+.
+Distribution of Musalmdns by Districts and
+States, arranged in order of magnitude .
+Distribution of male Musalmdns by Caste for Divisions
+Distribution of Protestant Nattve
+Christians
+by sects and Districts
+Languages of the Panjdb .
+.
+.
+. _ .
+Local distribution of Languages for Districts
+and States in order of locality
+Number of Books published in each Language
+in the Panjab, 1875 to 1880
+. . . .
+General distribution of Castes for Districts and
+Stales
+Biloches,Pathdns, and allied races for Districts
+and States
+Principal Biloch Tribes for Districts and States
+Minor Biloch Tribes
+.
+.
+.
+.
+.
+.
+Principal Biloch Clans
+Principal Divisions of the Pathdn Nation
+Distribution of the principal Pathdn Tribes for
+Districts and States
+Jats, Rajputs, and allied castes for Districts and
+States
+.
+,
+.
+*
+•
+.
+.
+.
+
+
+
+[tesseract OCR of this page]
+        STATISTICAL ABSTRACTS
+ee a ee
+No.  |                     Sunarcr,                       Page.     No.                      Suusect.                      |  Page,
+a nae | ES          ~              5    —
+1 | Leading Statistics for the Natural Divisions of          34 | Gatn and Loss by Exchange of population be-
+:           | the Province .     a     :     .     .     .      6             tween Districts, arranged in order of density .     76
+2 | Urban and Rural populations of the Province .    17     35 | Gain and Loss by Migration for Districts ar-
+nN                                    3 | Classification of Towns and Villages for the                   ranged in order of magnitude.     .     .     .     77
+3                                Province    .    .    .    .    .    .    .    17     56 | Increase of population in Towns arranged ac-
+=                                    4; Distribution of population over Towns and Vil-                   cording to size     .     .     :     .     .     :     78
+8                                       lages grouped according to size, for the Pro-            37 | Detatls of migration to and from each District
+8                                             vince.     .     .     .     .     .     .     :     20             of British Territory.     .     :     .     :     : 82 f086
+5                                   S | Distribution of population among Towns and            38 | Decrease 1n proportion of Males at successive
+g                                    |   Villages grouped according to stse, Sor Eng-                  entumerations tor Districts, arranged in order |
+2                                         land and the Panjdéb  .     .     .     .     .     21            of magnitude .     .     :     .     :     :     -, 89
+a                          6 | Average population per Village and Town for         39 | Gain by migration compared wrth actual fn- |
+sg                                              Districts and major States, arranged in order                      crease for Districts .     .     :     .     -  .[ 91
+s                                      of magnitude     .    :    soos    soe    22     40 | Increase of population compared with Density |
+S                            7 | Relative sises and average population of Vil-               for Districts.    :    :    :    :    :    -| 92
+g                                      lages and Towns for the Provinces of India .    24     41 | Increase of population between 1555, 1868, and |
+fd                         8 , Proportion of Rural to total population in              1881 for Districts, arranged in order of mag-
+3                                 {each District in order of magnitude    .    .    24           nitude.    .    ‘    +    .    :    .    . |   93
+zr                                      9 | Proportion of Rural to total population for each             42 | Lacrease of population between 1868 and 188+
+3                                   | Religion ineach Division =. ee] 2S            for Districts, arranged in order ol magnitude. { 95
+2                                  10 | Prevalence of eack Religion compared with its            43 | Aunual Death-rates from 1866 to 1886 tor Divi- |
+2                                      |   proportion of Rural population for each                   sions.     .     :     :     .          :     .     95
+3                                 | Division .    .    .    :    .    7    :    .    26     44 | Increase ta urban and total population for Dis-
+er                             ll Distribution of the population of the Province                tricls    .    .    .    .    :    .    .    97
+5                                            |    among Districts and States, arranged in order              45 | Proportions of each Religion to total population
+&                              of magnitude .   :   .   .   -   .   :   28         for Indian Provinces, arranged in order ot |
+—                                   12.) Distribution of the urban, rural, and  total                   magnitude.     .     .     i"     .     .     Lf 10g
+2                              population of British Territory among Dis-         46 | Composition of the population by Religron tor |
+s                                         iricts and Divisions, arranged in order of                   Districts and States, arranged in order vl |
+o                                         magnitude.     .     :     .     oe     :     29            magnitude.     .     .     .     .     :     2) 195
+2                                  13 | Area, Population, and Density for Panjab Divi-            47 | Urban clement in each Religion for Divisions . | 100
+2                                   |   sions, Indian Provinces, and European States,            48 | Composition of each Religion by Caste for the |
+=                                       | _ arranged in order of density .     .     .     :     32             Province.     oo.     :     :     :     .     . | 107
+€                                 14 ) Density of rural and total  opulation together            49 | Progress of each Religion since 1868     :     2 | leg
+2                                   with statistics of  painfi A irrigation, and          §0 | Distribution of Hindus by Districts and States,
+<                                       cultivation for Districts, arranged in order of                  arranged in order of magnitude.     :     errs
+2                                     density.    .    .    .    .    .    :    .    35     gt | Distribution of male Hindus by Caste for Divi |
+=                        15 ! Density of total, rural, and agricultural po-              sions   .   .   .   .   .   .   :   {|  125
+E                                    i   pulation on Cultivated and Culturable areas,            52 | Distribution of Fatus by Districts and States, ;
+<                              |   together with statistics of ratnfall, cultiva-               arranged in order of magnitude.    :    .f 132
+3                                      tion, and trrigatron {or Districts, arranged in            53 | Distribution of male Fains by Caste for Divi- j
+s                                      l   order of density .  .  . «+ |) 37            sions.     .     oo.     rer kt)
+<                        16 | Average distance from village to village for         54 | Distribution of Sikhs by Districts and States, |
+ay                                     | Districts, arranged in order of magnitude —.     39            arranged in order of magnitude.     :     .f 138
+3                                   17 | Number of familtes and persons be House for             55 | Distribution of male Stkhs by Caste for Divisians | 139
+g                                      | Districts and States, arranged in order of            56 | Sikh population at successive enumerations for
+2                                      | magnitude ©. .  .  . . -  o& qt           certain Districts...
+s                             18 | Number of persons per Family for Districts and          57 | Proportions of Sects among rural and total!
+5                                     | _ States, arranged in order of magnitude.     + 145i& 4            Musalmdn population for Districts arranged
+19 | Prices of grain from 1840 to 1880 .     .     .     53            in order of magnitude .     :     :     :     OAS
+20  Quinguennial statistics of Progress from 1863         58 | Distribution of Musaimdns by Districts and |
+| to 1880 .     .     .     :     :     :     :     :     55            States, arranged in order of magnitude .     +} 4s
+21 | Annual vital statistics, rainfall, and prices             59 | Distribution of male Musalmdns by Caste for Di- |
+-     i _from 1862 to 1880 .    :    :    .    .    :    55          visions.    :    :    :    :    :    .    “| 149
+22 { Proportions of the Sexes among Migrants for           60 | Distribution of Protestant Nattve  Christians }
+Districts. 2 0. eee] 60          by sects and Districts. .    re Sy
+23 | Migration from and tothe Panjab .     .     .     61      6x | Languages of the Panjab .     :     .     .     «1 057
+241 Drban and rural immigration from extra-            62 | Local distribution of Languages Sor Districts }
+| Indian Asta .     .     .     .     .     .     .     64             and States in order of locality     .     .     :    153
+25 | Migration between the Panjdb and the Rdjpu-          63 | Number of Books published in each Language |
+tdna Stares .    soe    eee et 65           in the Panjab, 1875 to 1880... te    -} 10
+26 | Urban and rural immigration from extra-Pro-             64 | General distribution of Castes for Districts and
+|   vinctal India.    .    .    .    .    .    .    67            States .    .     :     .    .    .     .    .| 186
+33 | Migration to and from Bahdwalpur      :     .     7o      65 | Béloches, Pathdus, aud allied races for Districts |
+28 j      x» _ between British Territory and States                    and States.     :     .     :     :     :     -| Tot
+7              of the Eastern Plains for Districts and States.      7h       66 | Principal Bilock Tribes for Districts and States | 196
+29 | Migration between certatn Otstricts and certain             67 | Afinor Biloch Tribes .     :     :     .     :     .{  tgo
+States of the Eastern Plains .    .     :    :     72     68 | Princtpal Bilock Clans.     .     .     :     +} 1y0
+30 | Migration between British Territory and Hill    .                                                ees
+'   Gates for Districts and States     .     :     :     13      69 | Principal Divisions of the Pathién Nation — .  }  x
+31 | Migration between certain Districts and certain                                                                   205
+Frat States.    .    .    .    :    :    :     73     qo | Distribution of the principal Pathén Tribes tor j
+32 | Proportion of tts population Indigenous to each                    Districts and States.     .     .     wt 206
+| District, arranged in order of magnitude —.     74      qt | Fats, Raj prits, and allied castes tor Districts and
+33 | Proportion of its population Indigenous to each                  States.    .    .    + 8    .    :    | 219
+i   State, arranged in order of magnitude .     .      73
+xu
+
+
+===== page 19 (prose, tesseract) =====
+STATISTICAL ABSTRACTS
+‘
+No.   |                         St euuce                           | Vage      Ne,                         Sersect                             Vage
+Ji Other Castes returned ay Fatsin Multan and tne|          t9s Crttlecondetian by Soran’ Mee dor Weltcrss       Or
+Derapac.    .     .    .         .    .    :   224    rea    “      .     of fie Sores canporendd ein.
+TR Jat Tribes of the Western Plains            . |  ae          ent Mites for Helter ad Donne,        ran
+i   “a   “   oa dbestera Sudementane .      223   Rep Cet Goandstrre te Pete. aed Viiv aces Lor J)
+Pie   won Shi Pract.       .    - 23d       ,o Master                     .          wey
+pel,   ”   won basteen Sabimortane .    38   WS Proportions Of Weses fo Mee taids for Keo coe
+Viv ow    "   woo Sautteusters da trrets    21 238          ens and Doyen              .    .       hy
+TS Pribes entered boticas Fat ated as Nasput      1 2a?    ty Preperteanr of tee Neves aticadis aie for Dive
+qu Rafpat Cribes ut the Basters Phavis     .    » 2ha           ses and Ae Cstenns                           1g
+Ra!   a”    .   wo Meatera ye   .    oo Mbe    tru Proportion Ph thy Noite he Bet hee vets ot
+Br    en   wow oa FANS   :   re        Ito toe Phy seas ara ores.         wey
+&:    .   .   won Bastern ys   .      230   ra Preportisef te Seats te te Cate         es
+$30 Minor Domenant Pribes tor Distrwis and States 284   p22 Occupatiere of Maccs der Vers, Pons
+Sy Gatun Trebes tor Districts    :        :     *gby          and Vilas                              280
+Ss Minor Auricuditral and Pastoral Tribes    ej 20m    p23 Comet of tie Neer ctr ard Paton,
+Sa dedi Chains.    .    .    .    .    :    JL Otay         Chae toe Divistens, Powresard \owaces       wa
+5                          S70 Fereqe: Races.         .    .    .    .    -i 274    bag Combsind doc Patiens bur nites over by stot
+©                   $8 Priestly and Ascetre Classes fur Distewts and             ob aige                   :      .   33
+WN                           Suues            :    .        .    ako    p23 OQoertatien  6f Boant oo fer Davie ens            a
+2                      80 Brakman Drvistens for Diseeicts and States. 282    pea Peepers wed ma Colter te total ob aly ce
+=                         God Menor Prafessconad castes    .    :    :    288        Sf Mean desiass fo ooerat on             ayo
+S                           yt Mercantile and Shopebepang castes     :     +) tye     p27 Barcatronnd De farticid dad Cows tearest ot
+x                          92. Divistons of Cre Khatres      .    .    .    so dub           Destrcts compar    .    .    .     ea
+8                       93!     eo elt eras      .    .    :    +, 298    v28 1 hdewated prefer n f parliton ter Oe rits
+2                           o4 Castes of Carriers, Pediars, Be.     :    .    2) Beep           and States, arrisued wa order et ging ride     43
+io                           U3 Mescefancous castes for Disteets and States 5 3u2     12g Educ teu among fac fi boters chk Bogen
+6                      oo! Wandering and Criminal Trebes tor Dustricts            , for Divismne.           :    :    .    rrr’
+g                             » and States.    :    :    :    :    .    .    309    fy Malo adiecutecs ra 19 ny and S8p for Dorcts 2 ag
+3                        97 Classes registered sander the Criminal Tribes’          3b Member of Dasa ta be0N tid S87 DS tts
+5                               Alef tor Districts     .     .     .     .     . '  al2         » and States, seranged an ecder ot mageride      yes
+>                         98 | Crpsv Trades tor Districts and States 345 P32 fisantty by Rel gran tur Dien 6 gt
+=                          QQ Ssavenger castes     :    :    :    :    :    . Bas     133     wow Aes      7      :     :    gst
+S                           too Castes of Leathersworkers and Weavers.     ot) R24     13g Member of Bids arses audrssr ves dre
+3                           fol     ow Waternien for Districts and States 6/324         * and Sunes arranged ta ordcr at magecude 2 ait
+rs                          wos» Blacksmith, Carpenter, aid Potter castes      .* 327    135 Bitandiress by Religren tor Daisies    .    4th
+EY                           ros Castes working tn other Metals and Minerals 1 331     130     *      a edge        "     »     :     :     - ate
+_                           to, Wustermen, Dyers, and Tatlors 6.     +. 332     137 ¢ Naber of Deal and Den btn iSSand asst ec
+£                            60g Uiseetlancous Aritsans     .     .     .     L334         ) Disets and States, arrarged in order ot may.
+PS                         106 Mentals of the Hells     :    :    :    .    -. 347        ;omtede 5    re    .    aS
+5                          107 | Parbia Mentais     .    .    .    .    .    oi Bal     138 Deaf-dinikness by Relgton for Divisions .        a4
+£                             103 cle fleures, and Deati-rates from 1875 to 1581            1390 -      .      4      Age       .      .     2 ans
+eo)                             . fur Districts.     .    .    .         .    J) oa    10 Niember of Lepers tn 1898 aid 2897 for Dissevets
+2                            tog dyes tn Europe and the Pacjeb     :     -. 340         | and Sistes, arranged inarder ot magmiuds 5 aie
+=                          tio Drstributten by Aye of every to,090 mates for!          wa, Leprosy by Refigren tur Divisons     .    2 4NG
+2                     "Divisions.       Se ye Pe tg dee       ae    nts,
+3                          111. Aye statistics for the males of each Religion. 348    143° Vember aid Size of Consus Blocks for Districts a2;
+5                           riz Male and Female Age pyures compared —.     | 350     ty4a) Consus Agency tor Distrets     :     :     - acy
+5                     113 Distribution by Ave of Males and Femalys!        1450 Characters written by Excumerators tor Districts 43g
+5                              under go years old .     .     :     :    :    +1 351     146 > fssue of Private Sciteduies tor Disuricts     + 483
+=                          rig Civil condition by Sex and Age for Divisions .| 358        !
+€                             !                                            !             '
+g                    -      ne     ane
+<
+g
+c
+<
+z
+S}
+3
+8
+ra
+=
+é
+fa)
+eee
+
+
+[original PDF text layer]
+STATISTICAL
+
+7-'
+
+Other
+
+73
+74
+75
+
+•Jut Tribes of Ik'
+
+77
+?8
+7o
+8,.
+81
+S2
+81
+
+si
+Ss
+So
+87
+S3
+89
+
+9°
+9>
+995
+94
+95
+90
+97
+08
+99
+too
+JOI
+102
+I O
+
+3
+
+104
+105
+106
+107
+108
+
+•
+
+lOO,
+I 10
+
+it 1
+112
+
+"3
+114
+
+Vtf.
+
+SviJicr.
+
+K„.
+
+Castes returned
+
+Menials of the Hills
+Ptirbia Mentals
+Age tie-tires, and Death-rates
+
+from
+
+18-j to
+
+234
+2:b
+2.S
+231
+-Vi
+235
+-'37
+J.'.O
+242
+246
+i.iO
+234
+l-6 4
+200
+2I'.„
+2 74
+
+11(1
+117
+
+tig
+120
+121
+122
+
+1-3
+124
+1 -^
+,20
+
+3°9
+
+130
+•3'
+
+312
+3 "5
+318
+o^'
+3-4
+327
+331
+33=
+334
+337
+341
+3+4
+346
+347
+348
+35°
+351
+35S
+
+127
+12S
+129
+
+13133
+134
+'35
+136
+'37
+138
+139
+140
+1/1
+142
+'43
+144
+•45
+146
+
+>,„.„
+
+Civil
+
+condition by So.s and Age lor Keiigions
+;
+if the Sac: c o m p a r e d at ,.<i/uVent Aires for Ifcltnons
+and D'voi..n.
+Ci-.-il Condition
+in Toscus and Villages for D . .
+virions
+
+118
+
+2S0
+282
+2SS
+292
+20t»
+298
+300
+302
+
+tSSi
+
+Ages In Europe and the
+Paujab
+Distribution
+by Age of every 70,000 males for
+Divisions.
+.'
+.
+.
+.
+.
+Age statistics
+for the males of each Religion
+.
+Male and Female Agefgttres
+compared .
+Distribution
+by Age of Males
+and
+Females
+under 30 -years old
+Civil condition
+by Sex and Age for Divisions .
+
+1 -.,
+
+as Jells in M t t l l a n a n d the
+
+Western Plains
+.
+!IV.*/erij Sub-montane
+.
+',!
+„
+., ,. Sitlt Tract
+.
+.
+.
+.
+,. ,. Eastern Sitb-montaue
+.
+SoUtli-E.islern
+Districts
+Tribes entered bath as fat and as Kdiptil
+Relihul Tribes at' the Eastern
+Plains
+Western
+Hills
+.
+.,
+,. .. Eastern
+„
+.
+.
+.
+Minor Dominant
+Tribes fur D i s t r i c t s a n d S t a l e s
+Uni.ir Tribes [nr D o t r i c t s
+Minor Agricultural
+and rust, nil Tribes
+Ardm Clans
+Foreign Races
+.
+.
+.
+.
+.
+.
+.
+rritstlv
+and Ascetic Classes for Districts a n d
+State's
+Brdlnnan
+Divisions
+for Districts a n d S l a t e s .
+Miner Pret'esstenal
+castes
+.
+.
+.
+.
+Mercantile
+and Shop-keeping
+castes .
+Divisions
+of the Kliatrls
+.
+.
+.
+.
+Aroros
+.
+.
+.
+.
+Castes'ef Carriers, Pedlars.Hfc
+Miscellaneous
+castes for Districts a n d S t a t e s
+.
+Wandering
+and Criminal
+Tribes [or Districts
+a n d States
+Classes registered
+under the Criminal
+Tribes'
+Act for Districts
+Cipsv Tribes for D i s t r i c t s a n d S t a l e s
+Scavenger castes
+Castes of Leiither-a-orkers
+and Weavers
+•
+„ ilii/errj^'j; for Districts a n d S t a t e s .
+Blacksmith,
+Carpenter,
+and Potter castes
+Castes'.corking
+In other Metals and Minerals
+.
+Washermen, 'Dyers, and
+Tailors
+
+ABSTRACTS.
+
+.
+
+!'•.)
+304
+
+Proportions
+of Wives to 1 Imbands f-r pel.•,•:"u o s a i x l DIVOIUIT,
+.
+.
+.
+'
+.
+.
+.
+Proportion
+of tin- Sens at rod: Age fur Division- ein,l Pelioions
+Proportion
+of the Sexes in the firs! fve l o i r s of
+life for Division* a m i Re.:i;l..ns
+.
+Proportions
+of the S, ces In .a. a Co,to
+Oiciif-atiCs
+'of Males lor DiM-ion*. T o w n - .
+a n d Yill.tccs
+Composition
+
+sin
+
+of
+
+the
+
+Agricultural
+
+and
+
+.V'4
+3'' 7
+3(.3
+Si2
+.So
+
+Pa-tirol
+
+Class f,.r Divisions, r , , i , n - . a n d V i l l a i n s .
+Combined occupations
+lor ilia], ~ over 15 yv:,i0! a e e
+.
+.
+.
+.
+.
+.
+.
+.
+Occupations
+of Females fur Divisions
+Proportuoi
+of malcChildeca
+tu lut.Vioi aii :10c -
+
+vSl
+S3"!
+3-'*
+
+folh'Ulug
+all It JOS'
+of eCClipO'lon
+•
+39"
+Educational
+Diparloicul
+and Casus
+teres
+l,.r
+401
+Districts c o m p a r e d
+Educated proportion
+of population
+\-r D'.s'ri, ts
+a n d S t a l e s , a r r a n c u d in o r d e r ul ni.'ic: ".u,de
+4"3
+Education
+among the fotloveers
+of each
+li./ioi,..
+4"4
+lor D i v o i o n s . "
+Male education in 106S and tXttl for Di-tricls .
+4"7
+X umber of Insane in !•-.'•••< and USUI for District
+40S
+a n d S t a l e s , a r r a n g e d in o r d e r 0! m n e n i u i d e
+410
+Insanity
+by Religion for Divisions
+."
+Afe
+,,
+.
+.
+.
+.
+.
+4tu
+Xinnber of B'liud in 1S6S and tS.st fur District
+a n d S t a t e s , a r r a n g e d in o r d e r ul m a g n i t u d e
+4'I
+Blindness
+by Religion for Divisions /
+412
+,, Ace
+4'-t
+Xuinber of Deal and Dumb in tSbSand
+J.Ml f.
+D i s t r i c t s a n d S t a l e s , a r r a n g e d in o r d e r ol m a g
+413
+nitude
+Deaf-dumbness
+by Religion for Divisions .
+414
+415
+Atje
+Number of Lepers in 1S6S and 1SS1 lor District s
+416
+a n d S t a t e s , a r r a n g e d in o r d e r of m a g n i l u d e
+Lcprosy by Religion
+for Divisions
+417
+.,
+,, Aire
+,,
+.
+.
+417
+Number and'Siee of Census Blocks [or Districts
+427
+429
+Census Agency
+for'Distncts
+Characters written by Enumerators
+for District
+434
+Issue of Private Schedules for Districts
+443
+

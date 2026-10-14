@@ -1,0 +1,86 @@
+Id,Label,type,group
+hills_generic,the hills (generic),place,hill
+sacrifice,sacrifice / offering,concept,belief
+spirits,spirits / evil eye / witchcraft,concept,belief
+lahul,Lahul,place,hill
+saint_cult,saint & snake cults (Gugga etc.),concept,deity
+deota,village deota / devta,concept,deity
+simla,Simla,place,hill
+kangra,Kangra,place,hill
+liquor,liquor / drink,concept,diet
+kulu,Kulu,place,hill
+meat,meat / beef / carrion,concept,diet
+epidemic,epidemic (generic),concept,disease
+cold,cold / climate,concept,environment
+water,water / springs / swamp,concept,environment
+rain,rain / humidity,concept,environment
+altitude,altitude / elevation,concept,environment
+forest,forest,concept,environment
+chamba,Chamba,place,hill
+spiti,Spiti,place,hill
+mandi,Mandi,place,hill
+ascetic,faqir / jogi / sadhu,concept,healer
+insanity,insanity / idiocy,concept,infirmity
+famine,famine / scarcity,concept,shock
+hazara,Hazara,place,hill
+mortality,mortality / death-rate,concept,vital
+plains_generic,the plains (generic),place,plains
+dehli,Dehli,place,plains
+ambala,Ambala,place,foothill
+jalandhar,Jalandhar,place,plains
+multan,Multan,place,plains
+lahore,Lahore,place,plains
+patiala,Patiala,place,plains
+firozpur,Firozpur,place,plains
+hushyarpur,Hushyarpur,place,foothill
+fever,fever / malaria,concept,disease
+amritsar,Amritsar,place,plains
+cholera,cholera,concept,disease
+hissar,Hissar,place,plains
+rawalpindi,Rawalpindi,place,foothill
+sirsa,Sirsa,place,plains
+jhelum,Jhelum,place,foothill
+kohat,Kohat,place,frontier
+bannu,Bannu,place,frontier
+peshawar,Peshawar,place,frontier
+rohtak,Rohtak,place,plains
+montgomery,Montgomery,place,plains
+gurdaspur,Gurdaspur,place,foothill
+charm,charm / amulet / spell,concept,healer
+karnal,Karnal,place,plains
+leprosy,leprosy,concept,infirmity
+bahawalpur,Bahawalpur,place,plains
+gurgaon,Gurgaon,place,plains
+infant,infancy / childbirth,concept,vital
+deafmute,deaf-mutism,concept,infirmity
+blindness,blindness,concept,infirmity
+smallpox,smallpox,concept,disease
+medical_officer,medical officer / sanitation,concept,state_medicine
+infanticide,female infanticide,concept,vital
+oracle,oracle / chela / exorcist,concept,healer
+wheat,wheat,concept,diet
+rice,rice,concept,diet
+dispensary,dispensary / hospital,concept,state_medicine
+railway,railway,concept,connectivity
+kanet,Kanet,concept,caste
+registration,vital registration,concept,state_medicine
+milk_ghi,milk / ghi,concept,diet
+school,school / education,concept,connectivity
+road,roads / communications,concept,connectivity
+dagi,Dagi / Koli,concept,caste
+rathi,Rathi / Thakar,concept,caste
+brahman,Brahman,concept,caste
+lohar,Lohar / Tarkhan / Barhai,concept,caste
+cultivation,cultivation / agriculture,concept,occupation
+chuhra,Chuhra / sweeper,concept,caste
+intoxicant,opium / tobacco / hemp,concept,diet
+pastoral,herding / shepherding,concept,occupation
+bhot,Bhot / Lahuli / Tibetan,concept,caste
+chamar,Chamar,concept,caste
+rajput,Rajput,concept,caste
+jat,Jat,concept,caste
+smithwork,smith / metal work,concept,occupation
+gujar,Gujar,concept,caste
+isolation,isolation / remoteness,concept,connectivity
+scavenging,scavenging,concept,occupation
+begar,porterage / begar,concept,occupation

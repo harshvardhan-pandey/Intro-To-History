@@ -1,0 +1,20 @@
+dimension,value,traditional,state,neutral (disease/diet),state_share_of_practices
+context,hill,100,1,79,0.01
+context,mixed,188,21,468,0.1
+context,no_place,71,16,115,0.18
+context,plains,124,19,263,0.13
+chapter,I Introductory,1,4,20,0.8
+chapter,II Distribution of the people,0,1,1,1.0
+chapter,III Fluctuations of population,3,11,201,0.79
+chapter,IV Religions,265,0,101,0.0
+chapter,IX Education,0,1,26,1.0
+chapter,Instructions,11,5,8,0.31
+chapter,Operations,6,4,16,0.4
+chapter,Supplementary Tables,0,1,2,1.0
+chapter,V Languages,1,1,2,0.5
+chapter,"VI Races, castes and tribes",178,17,151,0.09
+chapter,"VII Age, sex and civil condition",4,3,172,0.43
+chapter,VIII Occupations,12,3,28,0.2
+chapter,X Infirmities,2,6,197,0.75
+hill place in same sentence,yes,28,1,59,0.03
+hill place in same sentence,no,455,56,866,0.11

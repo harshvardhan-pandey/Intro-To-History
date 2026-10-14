@@ -1,0 +1,8 @@
+page,district,label,is_district_total,place_match,area_sq_miles,males,females,persons,density_computed,density_printed_last_col,density_check,sum_check,region,zone,approx_alt_m,density_final,density_source
+3,Gurgaon,Total at,1,,14938,338917,302931,641848,43.0,294,differs,verified,plains,plains,220.0,,unverified (area or printed density misread)
+4,Kangra,Total,1,,9069,380867,349978,730845,80.6,81,ok,repaired (comma read as digit),hill,outer_mid_hills,730.0,80.6,computed = printed
+4,Amritsar,Total ros Lon,1,,1574,490694,402572,893266,567.5,567,ok,verified,plains,plains,235.0,567.5,computed = printed
+4,Gurdaspur,Total lame,1,,1822,445798,377897,823695,452.1,452,ok,repaired (comma read as digit),foothill,sub_montane,260.0,452.1,computed = printed
+4,Lahore,Total,1,,3648,510353,413753,924106,253.3,253,ok,verified,plains,plains,215.0,253.3,computed = printed
+6,Bannu,Total,1,,3868,177503,155074,332577,86.0,86,ok,verified,frontier,frontier,370.0,86.0,computed = printed
+6,Hazara,Total Igor,1,,3,218616,188459,407075,,134,,verified,hill,outer_mid_hills,1250.0,,unverified (area or printed density misread)

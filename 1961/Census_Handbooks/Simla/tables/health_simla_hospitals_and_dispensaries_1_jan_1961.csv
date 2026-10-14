@@ -1,0 +1,6 @@
+type_of_hospital_or_dispensary,number,beds_male_ward,beds_female_ward,beds_total
+State Public,8,63,146,209
+State Special Railway,1,2,,2
+Local and Municipal,6,152,48,200
+Private Aided,1,125,25,150
+Private Unaided,1,29,12,41

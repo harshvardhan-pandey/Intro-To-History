@@ -1,0 +1,14 @@
+file,pdf_pages_in_original_scan,reason_included
+infant_mortality_deaths_registered_table_2_2_pdf_page_236.pdf,236,Source of the infant mortality figures in the deaths CSV (1952 value 18.71 looks anomalous - check here)
+monthly_rainfall_and_rainy_days_by_station_table_3_1_pdf_pages_237-241.pdf,237-241,"OCR too corrupted/scrambled to parse reliably (digits garbled, cells missing)"
+temperature_by_station_table_3_3_pdf_pages_244-249.pdf,244-249,OCR too corrupted/scrambled to parse reliably
+snowfall_table_3_4_pdf_page_250.pdf,250,OCR too corrupted/scrambled to parse reliably
+storms_table_3_5_pdf_page_251.pdf,251,OCR too corrupted/scrambled to parse reliably (several rows broken)
+foggy_days_and_wind_table_3_6_pdf_page_252.pdf,252,OCR too corrupted/scrambled to parse reliably
+hp_employees_by_pay_range_table_9_3_with_employment_exchange_table_9_2_pdf_page_297.pdf,297,Table 9.3 not extracted (OCR scrambled); also shows the ambiguous live-register figure in Table 9.2
+medical_and_public_health_institutions_by_village_table_10_1_pdf_pages_298-299.pdf,298-299,"Village-level list not extracted (OCR noisy, hierarchy lost)"
+list_of_markets_table_18_2_pdf_pages_375-377.pdf,375-377,Not extracted
+fairs_and_festivals_list_pdf_pages_545-568.pdf,545-568,Wide multi-column list not extracted
+general_economic_tables_b_series_workers_industry_occupation_pdf_pages_93-165.pdf,93-165,OCR too corrupted/scrambled to parse reliably (wide multi-page tables)
+social_and_cultural_tables_c_series_housing_e_series_pdf_pages_175-205.pdf,175-205,OCR too corrupted/scrambled to parse reliably
+scheduled_castes_and_tribes_tables_pdf_pages_206-231.pdf,206-231,OCR too corrupted/scrambled to parse reliably

@@ -1,0 +1,7 @@
+marital_status,total_males,total_females,rural_males,rural_females,urban_males,urban_females
+Total,1000,1000,1000,1000,1000,1000
+Never married,473,433,474,373,472,515
+Married,473,476,444,499,500,444
+Widowed,41,87,58,122,25,39
+Divorced or separated,12,3,23,5,2,1
+Unspecified status,1,1,,1,,

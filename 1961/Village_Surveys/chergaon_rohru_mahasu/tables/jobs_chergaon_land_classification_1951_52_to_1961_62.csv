@@ -1,0 +1,12 @@
+year,total_area_acres,uncultivated_area,cultivated_nehri,cultivated_barani,cultivated_total,sown_more_than_once_nehri,sown_more_than_once_barani,sown_more_than_once_total,note
+1951-52,277,95,126,56,182,,,86,
+1952-53,278,86,135,57,192,,,90,
+1953-54,278,92,129,57,186,,,82,
+1954-55,279,97,125,57,182,23,32,55,
+1955-56,279,86,136,57,193,46,35,81,
+1956-57,279,90,134,67,189,57,35,92,"nehri 134 + barani 67 = 201, not the printed total 189 (132 + 57 in the land-use table)"
+1957-58,280,92,57,131,188,38,61,99,nehri and barani columns appear swapped from this year on (57 / 131)
+1958-59,280,89,56,135,191,39,201,240,area sown more than once 240 exceeds the cultivated area: probable misprint (the land-use table gives total cropped 331)
+1959-60,280,85,58,137,195,41,108,149,
+1960-61,280,87,58,135,193,50,109,159,
+1961-62,281,76,59,146,205,34,69,103,

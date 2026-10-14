@@ -1,0 +1,6 @@
+age_group,non_workers_persons,non_workers_males,non_workers_females,students_and_children_in_school_males,students_and_children_in_school_females,household_duties_only_males,household_duties_only_females,dependents_infants_children_not_in_school_males,dependents_infants_children_not_in_school_females,retired_rentiers_males,retired_rentiers_females,beggars_vagrants_males,beggars_vagrants_females,inmates_of_institutions_males,inmates_of_institutions_females,seeking_first_employment_males,seeking_first_employment_females,previously_employed_seeking_work_males,previously_employed_seeking_work_females
+All ages,345,201,144,103,40,,,89,104,4,,,,,,5,,,
+0-14,315,177,138,93,39,,,84,99,,,,,,,,,,
+15-34,22,18,4,10,1,,,3,3,,,,,,,5,,,
+35-59,4,4,,,,,,1,,3,,,,,,,,,
+60 and over,4,2,2,,,,,1,2,1,,,,,,,,,

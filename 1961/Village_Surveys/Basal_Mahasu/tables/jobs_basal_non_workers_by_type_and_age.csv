@@ -1,0 +1,6 @@
+age_group,children_attending_school_males,children_attending_school_females,household_duties_only_males,household_duties_only_females,dependents_infants_children_not_in_school_males,dependents_infants_children_not_in_school_females
+All ages,59,25,,14,73,98
+0-14,48,23,,,60,77
+15-34,11,2,,10,4,2
+35-59,,,,4,2,7
+60 and over,,,,,7,12

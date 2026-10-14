@@ -1,0 +1,7 @@
+monthly_income_group,total_households,households_in_debt,percent_in_debt,average_debt_per_indebted_household_rs
+Rs. 25 and below,2,1,50.0,100.0
+Rs. 26 to 50,10,8,80.0,388.7
+Rs. 51 to 75,15,12,80.0,700.0
+Rs. 76 to 100,7,6,85.7,1233.3
+Rs. 101 and over,34,14,41.2,1291.4
+Total,68,41,60.3,

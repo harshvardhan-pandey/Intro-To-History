@@ -1,0 +1,6 @@
+age_group,population_persons,population_males,population_females,illiterate_males,illiterate_females,literate_without_educational_level_males,literate_without_educational_level_females,primary_or_basic_males,primary_or_basic_females,matric_or_higher_secondary_males,matric_or_higher_secondary_females,intermediate_males,intermediate_females,graduates_males,graduates_females,oriental_titles_males,oriental_titles_females,other_qualification_males,other_qualification_females
+All ages,960,502,458,156,380,198,55,85,17,45,3,2,,6,,10,3,,
+0-14,337,182,155,93,116,70,36,19,3,,,,,,,,,,
+15-34,350,172,178,31,147,42,13,48,13,43,2,2,,3,,3,3,,
+35-59,207,108,99,27,92,53,5,17,1,2,1,,,2,,7,,,
+60 and over,66,40,26,5,25,33,1,1,,,,,,1,,,,,

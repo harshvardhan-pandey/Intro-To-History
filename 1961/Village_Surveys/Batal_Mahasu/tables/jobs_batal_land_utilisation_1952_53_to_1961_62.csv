@@ -1,0 +1,11 @@
+year,total_area_acres,forest,barren_unculturable,non_agricultural_use,culturable_waste,permanent_pastures_grazing,misc_tree_crops,fallow_other_than_current,current_fallows,net_area_sown,total_cropped_area,area_sown_more_than_once,note
+1952-53,615,,3,33,,339,,37,,203,341,138,
+1953-54,615,,3,33,,339,,37,,203,359,156,
+1954-55,615,,3,33,,339,,40,,200,333,133,
+1955-56,615,,3,31,43,338,,40,,160,299,139,
+1956-57,615,,3,31,43,338,,32,,168,285,117,
+1957-58,615,,3,31,43,338,,71,,129,249,120,
+1958-59,615,,3,31,43,338,,,,200,293,93,
+1959-60,615,,3,31,43,338,,,,186,356,168,"land-use columns add to 601, not 615, and net sown 186 + sown more than once 168 = 354, not 356: source inconsistency, kept as printed"
+1960-61,615,,3,31,43,338,,,2,198,295,97,the 2 acres are printed under the current-fallows column (col. 10); land-use columns add to 615
+1961-62,615,,3,31,43,330,,2,,198,289,91,"permanent pastures printed 330 (338 in all other years); columns then add to 607, not 615"

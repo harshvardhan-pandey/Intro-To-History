@@ -1,0 +1,12 @@
+file,pdf_pages_in_original_scan,reason_included
+rainfall_and_temperature_tables_pdf_pages_13-14.pdf,"13, 14",Source of the temperature and rainfall CSVs (rainfall year labels are not printed)
+household_rooms_and_furniture_tables_5_to_7_pdf_pages_23-26.pdf,"23, 24, 25, 26",Rooms and household furniture tables (landscape pages): not converted
+food_habit_tables_8_to_13_pdf_pages_30-32.pdf,"30, 31, 32","Sugar, tea, meal and individual food-habit tables: sparse grids, not converted"
+land_possession_table_18_pdf_pages_41-41.pdf,41,"Households by land possessed (Table 18): only part legible, not converted (Table 17 land use is in the CSVs)"
+jinswar_kharif_and_rabi_statements_tables_19_20_pdf_pages_42-43.pdf,"42, 43",Kharif (rotated page) and rabi crop-area statements: not converted
+reciprocal_aid_price_of_land_nautor_tables_21_to_23_pdf_pages_46-47.pdf,"46, 47","Reciprocal aid, price of land and nautor tables: not converted"
+expenditure_tables_29_30_pdf_pages_60-63.pdf,"60, 61, 62, 63",Occupation-income and caste-wise expenditure tables (rotated and multi-line): not converted
+school_class_and_education_tables_pdf_pages_67-68.pdf,"67, 68",Class-wise school enrolment by caste (Table on p. 67) and Table 34 (source of the education CSV)
+co_operative_society_table_36_pdf_pages_75-77.pdf,"75, 76, 77",Receipts and disbursements of the co-operative society (landscape pages): not converted
+family_planning_tables_37_38_pdf_pages_78-79.pdf,"78, 79","Attitude towards family planning by caste, age of head and income: sparse grids, not converted"
+community_development_tables_39_40_pdf_pages_85-87.pdf,"85, 86, 87",Development work and agricultural activities of the Chaupal block: not converted (not on your topics)

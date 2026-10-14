@@ -1,0 +1,6 @@
+age_group,workers_persons,workers_males,workers_females,household_industry_males,household_industry_females,household_business_males,household_business_females,household_cultivation_males,household_cultivation_females,others_males,others_females,note
+All ages,205,123,82,9,2,9,,60,75,45,5,
+0-14,11,6,5,,,,,3,3,3,2,
+15-34,99,60,39,5,2,3,,22,35,30,2,household cultivation males read as 24 on the image; 22 makes the row and column add up and agrees with the occupation table
+35-59,82,47,35,3,,5,,29,34,10,1,
+60 and over,13,10,3,1,,1,,6,3,2,,

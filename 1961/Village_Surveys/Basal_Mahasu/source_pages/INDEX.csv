@@ -1,0 +1,8 @@
+file,pdf_pages_in_original_scan,reason_included
+table_ii_and_table_vii_population_and_family_pages_pdf_pages_16-24.pdf,"16, 24",Tables II and VII not extracted (OCR scrambled)
+tables_viii_ix_x_xii_furniture_utensils_and_food_pdf_pages_26-27-29-32.pdf,"26, 27, 29, 32","Household furniture, utensils and food tables: OCR scrambled, sparse caste-by-item grids"
+tables_xvi_occupation_of_households_and_xvii_expenditure_pdf_pages_59-60-61.pdf,"59, 60, 61",Household-by-household occupation list and expenditure table: too long/garbled to convert
+tables_xviii_xix_indebtedness_pdf_pages_62.pdf,62,Indebtedness tables not extracted (OCR scrambled)
+tables_xxiii_to_xxviii_land_holding_crops_and_calendar_pdf_pages_66-67-68-69.pdf,"66, 67, 68, 69","Land holding, crop and calendar tables (agriculture): OCR scrambled"
+tables_xxviii_to_xxxiii_jinswar_tools_and_cost_of_production_pdf_pages_72-73-74-75.pdf,"72, 73, 74, 75","Jinswar statements, tools and cost-of-production forms: OCR scrambled"
+mahasu_solon_station_rainfall_table_i_pdf_pages_15.pdf,15,Source of the rainfall normals CSV (also confirms Solon values in the Mahasu handbook)

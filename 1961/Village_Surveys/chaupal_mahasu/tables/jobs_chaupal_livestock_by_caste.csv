@@ -1,0 +1,10 @@
+caste,cow_households,cow_number,oxen_households,oxen_number,goat_households,goat_number,pig_households,pig_number,unlabelled_column_households,unlabelled_column_number,poultry_households,poultry_number,calf_households,calf_number,buffalo_households,buffalo_number,note
+Brahmin,2,10,2,8,1,19,,,1,20,,,2,8,,,
+Chamar,5,21,3,8,1,10,3,3,3,16,1,9,4,10,,,
+Koli,5,13,4,1,4,18,4,4,5,20,,,2,3,,,oxen: 4 households own a total of 1 as printed (source inconsistency)
+Lohar,2,8,2,4,1,1,,,2,3,,,1,4,,,
+Rajput,3,19,3,11,2,20,,,1,18,2,9,2,45,,,
+Rehar,2,5,2,4,1,12,,,1,10,,,2,6,,,
+Sunar,3,17,3,13,2,34,,,3,13,1,4,1,10,2,3,
+Tarkhan,4,12,3,4,1,12,,,1,7,1,2,3,6,1,2,
+Turi,2,4,1,2,,,,,,,1,4,2,3,,,

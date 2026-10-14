@@ -1,0 +1,10 @@
+caste,milch_cattle_households,milch_cattle_number,draught_cattle_households,draught_cattle_number,goats_sheep_households,goats_sheep_number,dog_households,dog_number,fowl_households,fowl_number
+Rajput,18,34,18,51,9,50,1,1,5,10
+Brahmin,2,3,2,6,,,,,,
+Sud,1,2,2,3,,,,,1,13
+Thakur,9,20,11,37,5,80,1,1,,
+Koli,6,8,11,26,2,13,1,1,1,1
+Badhi,1,2,,,,,,,,
+Khatri,,,,,,,,,,
+Lohar,,,,,,,,,,
+Total,37,69,44,123,16,143,3,3,7,24

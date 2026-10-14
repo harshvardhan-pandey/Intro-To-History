@@ -1,0 +1,5 @@
+caste,total_households,persons,males,females,single_hh,single_males,single_females,hh_2_3_members,males_2_3,females_2_3,hh_4_6_members,males_4_6,females_4_6,hh_7_9_members,males_7_9,females_7_9,hh_10_plus_members,males_10_plus,females_10_plus
+Rajput,4,20,10,10,1,1,,,,,1,1,4,2,8,6,,,
+Ramdasi,3,27,14,13,,,,1,1,1,,,,,,,2,13,12
+Brahman,1,4,2,2,,,,1,2,2,,,,,,,,,
+Total,8,51,26,25,1,1,,2,3,3,1,1,4,2,8,6,2,13,12

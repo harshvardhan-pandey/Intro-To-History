@@ -1,0 +1,6 @@
+age_group,population_persons,population_males,population_females,workers_persons,workers_males,workers_females,non_workers_persons,non_workers_males,non_workers_females,note
+All ages,310,175,135,178,106,72,132,69,63,"males 175 and females 135 here, but 176 and 134 in the caste table and household tables (source inconsistency, kept as printed)"
+0-14,116,63,53,8,2,6,108,61,47,
+15-34,102,62,40,90,57,33,12,5,7,
+35-59,77,41,36,71,41,30,6,,6,
+60 and over,15,9,6,9,6,3,6,3,3,

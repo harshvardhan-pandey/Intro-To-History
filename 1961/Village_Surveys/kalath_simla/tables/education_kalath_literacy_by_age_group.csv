@@ -1,0 +1,15 @@
+age_group,population_persons,population_males,population_females,illiterate_persons,illiterate_males,illiterate_females,literate_persons,literate_males,literate_females,literate_without_educational_standard_males,literate_without_educational_standard_females,primary_or_junior_basic_males,primary_or_junior_basic_females,matric_males,matric_females
+0-4,9,4,5,9,4,5,,,,,,,,,
+5-9,8,4,4,7,4,3,1,,1,,1,,,,
+10-14,7,5,2,6,4,2,1,1,,1,,,,,
+15-19,0,0,0,,,,,,,,,,,,
+20-24,5,2,3,4,1,3,1,1,,,,,,1,
+25-29,4,1,3,4,1,3,,,,,,,,,
+30-34,3,3,0,2,2,,1,1,,,,1,,,
+35-39,4,1,3,4,1,3,,,,,,,,,
+40-44,0,0,0,,,,,,,,,,,,
+45-49,1,1,0,,,,1,1,,,,1,,,
+50-54,2,0,2,2,,2,,,,,,,,,
+55-59,1,1,0,1,1,,,,,,,,,,
+60 and over,7,4,3,7,4,3,,,,,,,,,
+Total,51,26,25,46,22,24,5,4,1,1,1,2,0,1,0

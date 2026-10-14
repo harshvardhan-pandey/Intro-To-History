@@ -1,0 +1,12 @@
+caste,persons,males,females,households,note
+Rajput,351,179,172,63,
+Brahmin,37,16,21,6,
+Kumhar,11,7,4,2,
+Bhatra,27,15,12,3,
+Lohar,22,11,11,2,
+Turi,7,3,4,2,persons/females read from page image as 7 and 4 (OCR gave 3 and blank); required for printed totals to add up
+Julaha,23,15,8,3,
+Dooma,24,14,10,5,
+Koli,78,43,35,22,
+Chamar,46,25,21,10,
+Total,626,328,298,119,"printed total; household column of the castes adds to 118 (source inconsistency, kept as printed)"

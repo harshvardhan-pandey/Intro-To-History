@@ -1,0 +1,28 @@
+material,utensil,cost_rs,use,note
+Brass,Batti,10.0,For serving dals and vegetables on feasts; also used for washing hands or feet; milch cows or buffaloes are given chara in batties,
+Brass,Dabra,12.0,Used as batti,
+Brass,Karchhi,2.5,"For serving dishes, dals or vegetables",
+Brass,Patila,22.0,For cooking,
+Brass,Prat,15.0,For kneading wheat flour,price read as 15.00 on the page image (OCR text gave 15.50 in one reading)
+Bronze,Bhadu,28.0,For cooking pulses,
+Bronze,Kauli (cup),1.75,For serving vegetables and pulses,
+Bronze,Thali,7.0,For serving food,
+Muradabadi,Kauli (cup),0.5,For serving dals or vegetables,
+Muradabadi,Lota,4.0,For serving water,
+Muradabadi,Tumbler (glass),1.0,For drinking water,
+Iron,Balti,4.0,For carrying water and for bathing purposes,
+Iron,Chimta,0.4,For holding burning coal,
+Iron,Jharna,1.25,For frying vegetables,
+Iron,Karahi,6.0,"For cooking halwa, kheer, and for frying",
+Iron,Karahu,2.0,A small karahi,
+Iron,Lohdan,1.25,A sort of stand to keep patilas,
+Iron,Phuknala,0.37,For blowing into the fire,"read from OCR text, not image-checked"
+Iron,Prat,5.0,For kneading flour,"read from OCR text, not image-checked"
+Iron,Sansi,1.5,For grasping toknu or bhadu while kept on fire,"read from OCR text, not image-checked"
+Iron,Tawa,1.25,To bake chapaties,"read from OCR text, not image-checked"
+Iron,Tenthu,0.5,For baking and changing sides of loaves on a tawa,"read from OCR text, not image-checked"
+Iron,Tokru,1.25,To serve rice on occasions of feasts,"read from OCR text, not image-checked"
+Earthen,Ghara,1.25,To keep water; churning curd to produce butter,"read from OCR text, not image-checked"
+Earthen,Manghi,0.5,"To keep lassi, achar","read from OCR text, not image-checked"
+Earthen,Mangu,0.25,"To keep ghee, khiru and sour things","read from OCR text, not image-checked"
+Copper,Tambia,20.0,For heating water for bathing,"price garbled in OCR; read as 20.00, not image-checked"

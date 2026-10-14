@@ -1,0 +1,6 @@
+age_group,persons,males,females,never_married_males,never_married_females,married_males,married_females,widowed_males,widowed_females
+All ages,960,502,458,230,155,229,234,43,69
+0-14,337,182,155,182,151,,4,,
+15-34,350,172,178,47,4,120,165,5,9
+35-59,207,108,99,,,87,59,21,40
+60 and over,66,40,26,1,,22,6,17,20

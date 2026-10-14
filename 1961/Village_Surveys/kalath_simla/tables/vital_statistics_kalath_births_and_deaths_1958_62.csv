@@ -1,0 +1,8 @@
+event,sex,age,cause,note
+births (5 years),males,,,"5 males and 3 females: 4 males and 1 female to Ramdasi parents, 1 of each sex to Rajput, 1 female to Brahman"
+births (5 years),females,,,
+deaths,male,infant,,
+deaths,male,infant,,
+deaths,male,about 70 years,,
+deaths,male,about 60 years,,
+deaths,female,about 40 years,,"causes named in the text overall: fever, dysentery, diarrhoea, respiratory diseases (not matched to individual deaths)"

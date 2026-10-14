@@ -1,0 +1,9 @@
+caste,cows_households,cows_number,bullocks_households,bullocks_number,sheep_households,sheep_number,goat_households,goat_number,calf_households,calf_number,buffalo_households,buffalo_number,note
+Brahmin,105,205,66,132,8,16,10,14,33,43,51,55,
+Chamar,8,14,7,13,,,3,5,1,1,3,4,
+Doomna,1,1,1,2,,,,,1,1,,,
+Koli,1,4,1,2,1,2,1,1,,,,,
+Kumhar,2,2,2,4,,,1,1,1,1,1,1,
+Mahabrahmin,5,7,4,8,,,,,,,,2,buffalo: number given (2) but households owning left blank in the source
+Rajput,1,4,1,2,,,,,1,3,,,
+Sunyar,1,2,,,1,1,,,,,,,

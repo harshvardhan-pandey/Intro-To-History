@@ -1,0 +1,6 @@
+age_group,population_persons,population_males,population_females,workers_persons,workers_males,workers_females,non_workers_persons,non_workers_males,non_workers_females
+0-14,24,13,11,6,4,2,18,9,9
+15-34,12,6,6,12,6,6,,,
+35-59,8,3,5,7,3,4,1,,1
+60 and over,7,4,3,4,4,,3,,3
+Total,51,26,25,29,17,12,22,9,13

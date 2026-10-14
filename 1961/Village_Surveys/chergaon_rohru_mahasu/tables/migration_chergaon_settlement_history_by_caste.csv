@@ -1,0 +1,9 @@
+caste,households,before_5_generations,4_to_5_generations,2_to_4_generations,1_generation,present_generation,note
+Brahman,8,,,,1,7,
+Rajput,29,7,,11,1,10,
+Thakur,11,4,2,4,1,,
+Badhi,1,,,1,,,
+Sud,2,,,,,2,
+Khatri,1,,,,,1,
+Koli,14,1,4,4,4,1,1-generation cell read as 8 on the image; 4 makes the row add to 14
+Lohar,2,,,1,,2,row adds to 3 against 2 households as printed

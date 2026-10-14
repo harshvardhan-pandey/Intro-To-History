@@ -1,0 +1,10 @@
+caste,households,population,total_income_rs,income_per_household_rs,note
+Rajput,29,156,47135,1625,
+Thakur,11,58,31095,2826,
+Lohar,2,8,1450,725,
+Sud,2,25,21460,10730,"income per household for Sud computed (printed value cut off); table read from OCR text, not fully image-checked"
+Khatri,1,1,3000,3000,
+Badhi,1,9,1276,1275,
+Brahmin,8,29,19460,2432,
+Koli,14,66,9620,687,
+Total,68,352,134495,1977,"printed average; rough estimate as stated in the survey (sum of rows 134,496)"
